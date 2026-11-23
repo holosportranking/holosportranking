@@ -1972,54 +1972,54 @@
    }
   },
   "cejour": {
-   "q": "Q18342495",
-   "wq": "Q106807",
-   "annee": 2016,
-   "n": "Norvège",
-   "iso": "no",
+   "q": "Q2953915",
+   "wq": "Q173002",
+   "annee": 2013,
+   "n": "Royaume-Uni",
+   "iso": "gb",
    "fr": {
-    "t": "Championnat du monde d'échecs 2016",
-    "w": "Magnus Carlsen (Norvège)",
-    "date": "30 novembre 2016",
-    "x": "Classement HSR actuel en échecs : Norvège, 19e (2,2 points sur 1000).",
-    "sport": "Échecs"
+    "t": "Championnat du monde d'endurance FIA 2013",
+    "w": "Allan McNish (Royaume-Uni)",
+    "date": "30 novembre 2013",
+    "x": "Classement sportif HSR actuel : Royaume-Uni, 4e.",
+    "sport": "Endurance"
    },
    "en": {
-    "t": "World Chess Championship 2016",
-    "w": "Magnus Carlsen (Norway)",
-    "date": "30 November 2016",
-    "x": "Current HSR chess ranking: Norway, 19th (2.2 points out of 1,000).",
-    "sport": "Chess"
+    "t": "2013 FIA World Endurance Championship",
+    "w": "Allan McNish (United Kingdom)",
+    "date": "30 November 2013",
+    "x": "Current HSR sporting ranking: United Kingdom, 4th.",
+    "sport": "Endurance racing"
    },
-   "lien": "#sport/echecs",
-   "src": "https://www.wikidata.org/wiki/Q18342495",
+   "lien": "#nation/royaume-uni",
+   "src": "https://www.wikidata.org/wiki/Q2953915",
    "es": {
-    "t": "Campeonato Mundial de Ajedrez 2016",
-    "w": "Magnus Carlsen (Noruega)",
-    "date": "30 de noviembre de 2016",
-    "x": "Clasificación HSR actual de ajedrez: Noruega, 19.ª (2,2 puntos sobre 1000).",
-    "sport": "Ajedrez"
+    "t": "2013 FIA World Endurance Championship",
+    "w": "Allan McNish (Reino Unido)",
+    "date": "30 de noviembre de 2013",
+    "x": "Clasificación deportiva HSR actual: Reino Unido, 4.ª.",
+    "sport": "Carrera de resistencia"
    },
    "de": {
-    "t": "Schachweltmeisterschaft 2016",
-    "w": "Magnus Carlsen (Norwegen)",
-    "date": "30. November 2016",
-    "x": "Aktuelle HSR-Rangliste Schach: Norwegen, 19. (2,2 Punkte von 1000).",
-    "sport": "Schach"
+    "t": "FIA-Langstrecken-Weltmeisterschaft 2013",
+    "w": "Allan McNish (Vereinigtes Königreich)",
+    "date": "30. November 2013",
+    "x": "Aktuelle HSR-Sportrangliste: Vereinigtes Königreich, 4.",
+    "sport": "Langstreckenrennen"
    },
    "pt": {
-    "t": "Campeonato Mundial de Xadrez de 2016",
-    "w": "Magnus Carlsen (Noruega)",
-    "date": "30 de novembro de 2016",
-    "x": "Classificação HSR atual de xadrez: Noruega, 19.ª (2,2 pontos em 1000).",
-    "sport": "Xadrez"
+    "t": "2013 FIA World Endurance Championship",
+    "w": "Allan McNish (Reino Unido)",
+    "date": "30 de novembro de 2013",
+    "x": "Classificação esportiva HSR atual: Reino Unido, 4.ª.",
+    "sport": "Endurance racing"
    },
    "it": {
-    "t": "Campionato del mondo di scacchi 2016",
-    "w": "Magnus Carlsen (Norvegia)",
-    "date": "30 novembre 2016",
-    "x": "Classifica HSR attuale – scacchi: Norvegia, 19ª (2,2 punti su 1000).",
-    "sport": "Scacchi"
+    "t": "Campionato del mondo endurance 2013",
+    "w": "Allan McNish (Regno Unito)",
+    "date": "30 novembre 2013",
+    "x": "Classifica sportiva HSR attuale: Regno Unito, 4ª.",
+    "sport": "Endurance"
    }
   },
   "share": {
@@ -2049,27 +2049,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-11-30/cejour/",
-    "bsky": "Ce jour-là, le 30 novembre 2016 : Championnat du monde d'échecs 2016. Vainqueur : Magnus Carlsen (Norvège).\nhttps://holosportranking.com/jour/2026-11-30/cejour/"
+    "bsky": "Ce jour-là, le 30 novembre 2013 : Championnat du monde d'endurance FIA 2013. Vainqueur : Allan McNish (Royaume-Uni).\nhttps://holosportranking.com/jour/2026-11-30/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-11-30/cejour/",
-    "bsky": "On this day, 30 November 2016: World Chess Championship 2016. Winner: Magnus Carlsen (Norway).\nhttps://holosportranking.com/en/jour/2026-11-30/cejour/"
+    "bsky": "On this day, 30 November 2013: 2013 FIA World Endurance Championship. Winner: Allan McNish (United Kingdom).\nhttps://holosportranking.com/en/jour/2026-11-30/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-11-30/cejour/",
-    "bsky": "Un día como hoy, el 30 de noviembre de 2016: Campeonato Mundial de Ajedrez 2016. Ganador: Magnus Carlsen (Noruega).\nhttps://holosportranking.com/es/jour/2026-11-30/cejour/"
+    "bsky": "Un día como hoy, el 30 de noviembre de 2013: 2013 FIA World Endurance Championship. Ganador: Allan McNish (Reino Unido).\nhttps://holosportranking.com/es/jour/2026-11-30/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-11-30/cejour/",
-    "bsky": "An diesem Tag, 30. November 2016: Schachweltmeisterschaft 2016. Sieger: Magnus Carlsen (Norwegen).\nhttps://holosportranking.com/de/jour/2026-11-30/cejour/"
+    "bsky": "An diesem Tag, 30. November 2013: FIA-Langstrecken-Weltmeisterschaft 2013. Sieger: Allan McNish (Vereinigtes Königreich).\nhttps://holosportranking.com/de/jour/2026-11-30/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-11-30/cejour/",
-    "bsky": "Neste dia, 30 de novembro de 2016: Campeonato Mundial de Xadrez de 2016. Vencedor: Magnus Carlsen (Noruega).\nhttps://holosportranking.com/pt/jour/2026-11-30/cejour/"
+    "bsky": "Neste dia, 30 de novembro de 2013: 2013 FIA World Endurance Championship. Vencedor: Allan McNish (Reino Unido).\nhttps://holosportranking.com/pt/jour/2026-11-30/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-11-30/cejour/",
-    "bsky": "Accadde oggi, 30 novembre 2016: Campionato del mondo di scacchi 2016. Vincitore: Magnus Carlsen (Norvegia).\nhttps://holosportranking.com/it/jour/2026-11-30/cejour/"
+    "bsky": "Accadde oggi, 30 novembre 2013: Campionato del mondo endurance 2013. Vincitore: Allan McNish (Regno Unito).\nhttps://holosportranking.com/it/jour/2026-11-30/cejour/"
    }
   }
  },
@@ -2145,53 +2145,53 @@
    }
   },
   "cejour": {
-   "q": "Q16839223",
-   "wq": "Q847623",
-   "annee": 2018,
-   "n": "Espagne",
-   "iso": "es",
+   "q": "Q258301",
+   "wq": "Q172014",
+   "annee": 1963,
+   "n": "Ghana",
+   "iso": "gh",
    "fr": {
-    "t": "Coupe du monde féminine de football des moins de 17 ans 2018",
-    "w": "Équipe d'Espagne féminine de football",
-    "date": "1er décembre 2018",
-    "x": "Classement HSR actuel en football : Espagne, 1re (120,3 points sur 1000).",
+    "t": "Coupe d'Afrique des nations de football 1963",
+    "w": "Équipe du Ghana de football",
+    "date": "1er décembre 1963",
+    "x": "Classement HSR actuel en football : Ghana, 47e (1,9 points sur 1000).",
     "sport": "Football"
    },
    "en": {
-    "t": "2018 FIFA U-17 Women's World Cup",
-    "w": "Spain women's national association football team",
-    "date": "1 December 2018",
-    "x": "Current HSR football ranking: Spain, 1st (120.3 points out of 1,000).",
+    "t": "1963 African Cup of Nations",
+    "w": "Ghana men's national football team",
+    "date": "1 December 1963",
+    "x": "Current HSR football ranking: Ghana, 47th (1.9 points out of 1,000).",
     "sport": "Association football"
    },
    "lien": "#sport/football",
-   "src": "https://www.wikidata.org/wiki/Q16839223",
+   "src": "https://www.wikidata.org/wiki/Q258301",
    "es": {
-    "t": "Copa Mundial Femenina de Fútbol Sub-17 de 2018",
-    "w": "España",
-    "date": "1 de diciembre de 2018",
-    "x": "Clasificación HSR actual de fútbol: España, 1.ª (120,3 puntos sobre 1000).",
+    "t": "Copa Africana de Naciones 1963",
+    "w": "Ghana",
+    "date": "1 de diciembre de 1963",
+    "x": "Clasificación HSR actual de fútbol: Ghana, 47.ª (1,9 puntos sobre 1000).",
     "sport": "Fútbol"
    },
    "de": {
-    "t": "U-17-Fußball-Weltmeisterschaft der Frauen 2018",
-    "w": "Spanien",
-    "date": "1. Dezember 2018",
-    "x": "Aktuelle HSR-Rangliste Fußball: Spanien, 1. (120,3 Punkte von 1000).",
+    "t": "Fußball-Afrikameisterschaft 1963",
+    "w": "Ghana",
+    "date": "1. Dezember 1963",
+    "x": "Aktuelle HSR-Rangliste Fußball: Ghana, 47. (1,9 Punkte von 1000).",
     "sport": "Fußball"
    },
    "pt": {
-    "t": "Copa do Mundo de Futebol Feminino Sub-17 de 2018",
-    "w": "Espanha",
-    "date": "1 de dezembro de 2018",
-    "x": "Classificação HSR atual de futebol: Espanha, 1.ª (120,3 pontos em 1000).",
+    "t": "Campeonato Africano das Nações de 1963",
+    "w": "Gana",
+    "date": "1 de dezembro de 1963",
+    "x": "Classificação HSR atual de futebol: Gana, 47.ª (1,9 pontos em 1000).",
     "sport": "Futebol"
    },
    "it": {
-    "t": "Campionato mondiale di calcio femminile Under-17 2018",
-    "w": "Spagna",
-    "date": "1º dicembre 2018",
-    "x": "Classifica HSR attuale – calcio: Spagna, 1ª (120,3 punti su 1000).",
+    "t": "Coppa delle Nazioni Africane 1963",
+    "w": "Ghana",
+    "date": "1º dicembre 1963",
+    "x": "Classifica HSR attuale – calcio: Ghana, 47ª (1,9 punti su 1000).",
     "sport": "Calcio"
    }
   },
@@ -2222,27 +2222,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-01/cejour/",
-    "bsky": "Ce jour-là, le 1er décembre 2018 : Coupe du monde féminine de football des moins de 17 ans 2018. Vainqueur : Équipe d'Espagne féminine de football.\nhttps://holosportranking.com/jour/2026-12-01/cejour/"
+    "bsky": "Ce jour-là, le 1er décembre 1963 : Coupe d'Afrique des nations de football 1963. Vainqueur : Équipe du Ghana de football.\nhttps://holosportranking.com/jour/2026-12-01/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-01/cejour/",
-    "bsky": "On this day, 1 December 2018: 2018 FIFA U-17 Women's World Cup. Winner: Spain women's national association football team.\nhttps://holosportranking.com/en/jour/2026-12-01/cejour/"
+    "bsky": "On this day, 1 December 1963: 1963 African Cup of Nations. Winner: Ghana men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-01/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-01/cejour/",
-    "bsky": "Un día como hoy, el 1 de diciembre de 2018: Copa Mundial Femenina de Fútbol Sub-17 de 2018. Ganador: España.\nhttps://holosportranking.com/es/jour/2026-12-01/cejour/"
+    "bsky": "Un día como hoy, el 1 de diciembre de 1963: Copa Africana de Naciones 1963. Ganador: Ghana.\nhttps://holosportranking.com/es/jour/2026-12-01/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-01/cejour/",
-    "bsky": "An diesem Tag, 1. Dezember 2018: U-17-Fußball-Weltmeisterschaft der Frauen 2018. Sieger: Spanien.\nhttps://holosportranking.com/de/jour/2026-12-01/cejour/"
+    "bsky": "An diesem Tag, 1. Dezember 1963: Fußball-Afrikameisterschaft 1963. Sieger: Ghana.\nhttps://holosportranking.com/de/jour/2026-12-01/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-01/cejour/",
-    "bsky": "Neste dia, 1 de dezembro de 2018: Copa do Mundo de Futebol Feminino Sub-17 de 2018. Vencedor: Espanha.\nhttps://holosportranking.com/pt/jour/2026-12-01/cejour/"
+    "bsky": "Neste dia, 1 de dezembro de 1963: Campeonato Africano das Nações de 1963. Vencedor: Gana.\nhttps://holosportranking.com/pt/jour/2026-12-01/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-01/cejour/",
-    "bsky": "Accadde oggi, 1º dicembre 2018: Campionato mondiale di calcio femminile Under-17 2018. Vincitore: Spagna.\nhttps://holosportranking.com/it/jour/2026-12-01/cejour/"
+    "bsky": "Accadde oggi, 1º dicembre 1963: Coppa delle Nazioni Africane 1963. Vincitore: Ghana.\nhttps://holosportranking.com/it/jour/2026-12-01/cejour/"
    }
   }
  },
@@ -3282,54 +3282,54 @@
    }
   },
   "cejour": {
-   "q": "Q123118447",
-   "wq": "Q107209779",
-   "annee": 2024,
-   "n": "Royaume-Uni",
-   "iso": "gb",
+   "q": "Q1024039",
+   "wq": "Q194387",
+   "annee": 1969,
+   "n": "Costa Rica",
+   "iso": "cr",
    "fr": {
-    "t": "F1 Academy 2024",
-    "w": "Abbi Pulling (Royaume-Uni)",
-    "date": "8 décembre 2024",
-    "x": "Classement sportif HSR actuel : Royaume-Uni, 4e.",
-    "sport": "Course automobile"
+    "t": "Championnat de la CONCACAF 1969",
+    "w": "Équipe du Costa Rica de football",
+    "date": "8 décembre 1969",
+    "x": "Classement HSR actuel en football : Costa Rica, 66e (0,5 points sur 1000).",
+    "sport": "Football"
    },
    "en": {
-    "t": "2024 F1 Academy season",
-    "w": "Abbi Pulling (United Kingdom)",
-    "date": "8 December 2024",
-    "x": "Current HSR sporting ranking: United Kingdom, 4th.",
-    "sport": "Auto racing"
+    "t": "1969 CONCACAF Championship",
+    "w": "Costa Rica men's national football team",
+    "date": "8 December 1969",
+    "x": "Current HSR football ranking: Costa Rica, 66th (0.5 points out of 1,000).",
+    "sport": "Association football"
    },
-   "lien": "#nation/royaume-uni",
-   "src": "https://www.wikidata.org/wiki/Q123118447",
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q1024039",
    "es": {
-    "t": "Temporada 2024 de F1 Academy",
-    "w": "Abbi Pulling (Reino Unido)",
-    "date": "8 de diciembre de 2024",
-    "x": "Clasificación deportiva HSR actual: Reino Unido, 4.ª.",
-    "sport": "Automovilismo"
+    "t": "Campeonato Concacaf de 1969",
+    "w": "Costa Rica",
+    "date": "8 de diciembre de 1969",
+    "x": "Clasificación HSR actual de fútbol: Costa Rica, 66.ª (0,5 puntos sobre 1000).",
+    "sport": "Fútbol"
    },
    "de": {
-    "t": "F1 Academy 2024",
-    "w": "Abbi Pulling (Vereinigtes Königreich)",
-    "date": "8. Dezember 2024",
-    "x": "Aktuelle HSR-Sportrangliste: Vereinigtes Königreich, 4.",
-    "sport": "Automobilsport"
+    "t": "CONCACAF-Nations-Cup 1969",
+    "w": "Costa Rica",
+    "date": "8. Dezember 1969",
+    "x": "Aktuelle HSR-Rangliste Fußball: Costa Rica, 66. (0,5 Punkte von 1000).",
+    "sport": "Fußball"
    },
    "pt": {
-    "t": "Campeonato da F1 Academy de 2024",
-    "w": "Abbi Pulling (Reino Unido)",
-    "date": "8 de dezembro de 2024",
-    "x": "Classificação esportiva HSR atual: Reino Unido, 4.ª.",
-    "sport": "Automobilismo"
+    "t": "1969 CONCACAF Championship",
+    "w": "Costa Rica",
+    "date": "8 de dezembro de 1969",
+    "x": "Classificação HSR atual de futebol: Costa Rica, 66.ª (0,5 pontos em 1000).",
+    "sport": "Futebol"
    },
    "it": {
-    "t": "F1 Academy 2024",
-    "w": "Abbi Pulling (Regno Unito)",
-    "date": "8 dicembre 2024",
-    "x": "Classifica sportiva HSR attuale: Regno Unito, 4ª.",
-    "sport": "Corsa automobilistica"
+    "t": "Campionato CONCACAF 1969",
+    "w": "Costa Rica",
+    "date": "8 dicembre 1969",
+    "x": "Classifica HSR attuale – calcio: Costa Rica, 66ª (0,5 punti su 1000).",
+    "sport": "Calcio"
    }
   },
   "share": {
@@ -3359,27 +3359,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-08/cejour/",
-    "bsky": "Ce jour-là, le 8 décembre 2024 : F1 Academy 2024. Vainqueur : Abbi Pulling (Royaume-Uni).\nhttps://holosportranking.com/jour/2026-12-08/cejour/"
+    "bsky": "Ce jour-là, le 8 décembre 1969 : Championnat de la CONCACAF 1969. Vainqueur : Équipe du Costa Rica de football.\nhttps://holosportranking.com/jour/2026-12-08/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-08/cejour/",
-    "bsky": "On this day, 8 December 2024: 2024 F1 Academy season. Winner: Abbi Pulling (United Kingdom).\nhttps://holosportranking.com/en/jour/2026-12-08/cejour/"
+    "bsky": "On this day, 8 December 1969: 1969 CONCACAF Championship. Winner: Costa Rica men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-08/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-08/cejour/",
-    "bsky": "Un día como hoy, el 8 de diciembre de 2024: Temporada 2024 de F1 Academy. Ganador: Abbi Pulling (Reino Unido).\nhttps://holosportranking.com/es/jour/2026-12-08/cejour/"
+    "bsky": "Un día como hoy, el 8 de diciembre de 1969: Campeonato Concacaf de 1969. Ganador: Costa Rica.\nhttps://holosportranking.com/es/jour/2026-12-08/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-08/cejour/",
-    "bsky": "An diesem Tag, 8. Dezember 2024: F1 Academy 2024. Sieger: Abbi Pulling (Vereinigtes Königreich).\nhttps://holosportranking.com/de/jour/2026-12-08/cejour/"
+    "bsky": "An diesem Tag, 8. Dezember 1969: CONCACAF-Nations-Cup 1969. Sieger: Costa Rica.\nhttps://holosportranking.com/de/jour/2026-12-08/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-08/cejour/",
-    "bsky": "Neste dia, 8 de dezembro de 2024: Campeonato da F1 Academy de 2024. Vencedor: Abbi Pulling (Reino Unido).\nhttps://holosportranking.com/pt/jour/2026-12-08/cejour/"
+    "bsky": "Neste dia, 8 de dezembro de 1969: 1969 CONCACAF Championship. Vencedor: Costa Rica.\nhttps://holosportranking.com/pt/jour/2026-12-08/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-08/cejour/",
-    "bsky": "Accadde oggi, 8 dicembre 2024: F1 Academy 2024. Vincitore: Abbi Pulling (Regno Unito).\nhttps://holosportranking.com/it/jour/2026-12-08/cejour/"
+    "bsky": "Accadde oggi, 8 dicembre 1969: Campionato CONCACAF 1969. Vincitore: Costa Rica.\nhttps://holosportranking.com/it/jour/2026-12-08/cejour/"
    }
   }
  },
@@ -3900,54 +3900,54 @@
    }
   },
   "cejour": {
-   "q": "Q573148",
-   "wq": "Q172020",
-   "annee": 1979,
-   "n": "Paraguay",
-   "iso": "py",
+   "q": "Q69118",
+   "wq": "Q2125",
+   "annee": 1959,
+   "n": "Australie",
+   "iso": "au",
    "fr": {
-    "t": "Copa América 1979",
-    "w": "Équipe du Paraguay de football",
-    "date": "12 décembre 1979",
-    "x": "Classement HSR actuel en football : Paraguay, 35e (4,6 points sur 1000).",
-    "sport": "Football"
+    "t": "Championnat du monde de Formule 1 1959",
+    "w": "Jack Brabham (Australie)",
+    "date": "12 décembre 1959",
+    "x": "Classement sportif HSR actuel : Australie, 8e.",
+    "sport": "Course automobile"
    },
    "en": {
-    "t": "1979 Copa América",
-    "w": "Paraguay men's national football team",
-    "date": "12 December 1979",
-    "x": "Current HSR football ranking: Paraguay, 35th (4.6 points out of 1,000).",
-    "sport": "Association football"
+    "t": "1959 Formula One season",
+    "w": "Jack Brabham (Australia)",
+    "date": "12 December 1959",
+    "x": "Current HSR sporting ranking: Australia, 8th.",
+    "sport": "Auto racing"
    },
-   "lien": "#sport/football",
-   "src": "https://www.wikidata.org/wiki/Q573148",
+   "lien": "#nation/australie",
+   "src": "https://www.wikidata.org/wiki/Q69118",
    "es": {
-    "t": "Copa América 1979",
-    "w": "Paraguay",
-    "date": "12 de diciembre de 1979",
-    "x": "Clasificación HSR actual de fútbol: Paraguay, 35.ª (4,6 puntos sobre 1000).",
-    "sport": "Fútbol"
+    "t": "1959 Formula One season",
+    "w": "Jack Brabham (Australia)",
+    "date": "12 de diciembre de 1959",
+    "x": "Clasificación deportiva HSR actual: Australia, 8.ª.",
+    "sport": "Automovilismo"
    },
    "de": {
-    "t": "Copa América 1979",
-    "w": "Paraguay",
-    "date": "12. Dezember 1979",
-    "x": "Aktuelle HSR-Rangliste Fußball: Paraguay, 35. (4,6 Punkte von 1000).",
-    "sport": "Fußball"
+    "t": "1959 Formula One season",
+    "w": "Jack Brabham (Australien)",
+    "date": "12. Dezember 1959",
+    "x": "Aktuelle HSR-Sportrangliste: Australien, 8.",
+    "sport": "Automobilsport"
    },
    "pt": {
-    "t": "Copa América de 1979",
-    "w": "Paraguai",
-    "date": "12 de dezembro de 1979",
-    "x": "Classificação HSR atual de futebol: Paraguai, 35.ª (4,6 pontos em 1000).",
-    "sport": "Futebol"
+    "t": "1959 Formula One season",
+    "w": "Jack Brabham (Austrália)",
+    "date": "12 de dezembro de 1959",
+    "x": "Classificação esportiva HSR atual: Austrália, 8.ª.",
+    "sport": "Automobilismo"
    },
    "it": {
-    "t": "Copa América 1979",
-    "w": "Paraguay",
-    "date": "12 dicembre 1979",
-    "x": "Classifica HSR attuale – calcio: Paraguay, 35ª (4,6 punti su 1000).",
-    "sport": "Calcio"
+    "t": "1959 Formula One season",
+    "w": "Jack Brabham (Australia)",
+    "date": "12 dicembre 1959",
+    "x": "Classifica sportiva HSR attuale: Australia, 8ª.",
+    "sport": "Corsa automobilistica"
    }
   },
   "share": {
@@ -3977,27 +3977,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-12/cejour/",
-    "bsky": "Ce jour-là, le 12 décembre 1979 : Copa América 1979. Vainqueur : Équipe du Paraguay de football.\nhttps://holosportranking.com/jour/2026-12-12/cejour/"
+    "bsky": "Ce jour-là, le 12 décembre 1959 : Championnat du monde de Formule 1 1959. Vainqueur : Jack Brabham (Australie).\nhttps://holosportranking.com/jour/2026-12-12/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-12/cejour/",
-    "bsky": "On this day, 12 December 1979: 1979 Copa América. Winner: Paraguay men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-12/cejour/"
+    "bsky": "On this day, 12 December 1959: 1959 Formula One season. Winner: Jack Brabham (Australia).\nhttps://holosportranking.com/en/jour/2026-12-12/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-12/cejour/",
-    "bsky": "Un día como hoy, el 12 de diciembre de 1979: Copa América 1979. Ganador: Paraguay.\nhttps://holosportranking.com/es/jour/2026-12-12/cejour/"
+    "bsky": "Un día como hoy, el 12 de diciembre de 1959: 1959 Formula One season. Ganador: Jack Brabham (Australia).\nhttps://holosportranking.com/es/jour/2026-12-12/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-12/cejour/",
-    "bsky": "An diesem Tag, 12. Dezember 1979: Copa América 1979. Sieger: Paraguay.\nhttps://holosportranking.com/de/jour/2026-12-12/cejour/"
+    "bsky": "An diesem Tag, 12. Dezember 1959: 1959 Formula One season. Sieger: Jack Brabham (Australien).\nhttps://holosportranking.com/de/jour/2026-12-12/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-12/cejour/",
-    "bsky": "Neste dia, 12 de dezembro de 1979: Copa América de 1979. Vencedor: Paraguai.\nhttps://holosportranking.com/pt/jour/2026-12-12/cejour/"
+    "bsky": "Neste dia, 12 de dezembro de 1959: 1959 Formula One season. Vencedor: Jack Brabham (Austrália).\nhttps://holosportranking.com/pt/jour/2026-12-12/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-12/cejour/",
-    "bsky": "Accadde oggi, 12 dicembre 1979: Copa América 1979. Vincitore: Paraguay.\nhttps://holosportranking.com/it/jour/2026-12-12/cejour/"
+    "bsky": "Accadde oggi, 12 dicembre 1959: 1959 Formula One season. Vincitore: Jack Brabham (Australia).\nhttps://holosportranking.com/it/jour/2026-12-12/cejour/"
    }
   }
  },
@@ -4095,7 +4095,7 @@
    "lien": "#nation/suisse",
    "src": "https://www.wikidata.org/wiki/Q18622933",
    "es": {
-    "t": "Anexo:Punta del Este ePrix de 2014",
+    "t": "Punta del Este ePrix de 2014",
     "w": "Sébastien Buemi (Suiza)",
     "date": "13 de diciembre de 2014",
     "x": "Clasificación deportiva HSR actual: Suiza, 14.ª.",
@@ -4158,7 +4158,7 @@
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-13/cejour/",
-    "bsky": "Un día como hoy, el 13 de diciembre de 2014: Anexo:Punta del Este ePrix de 2014. Ganador: Sébastien Buemi (Suiza).\nhttps://holosportranking.com/es/jour/2026-12-13/cejour/"
+    "bsky": "Un día como hoy, el 13 de diciembre de 2014: Punta del Este ePrix de 2014. Ganador: Sébastien Buemi (Suiza).\nhttps://holosportranking.com/es/jour/2026-12-13/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-13/cejour/",
@@ -4938,54 +4938,54 @@
    }
   },
   "cejour": {
-   "q": "Q594254",
-   "wq": "Q236006",
-   "annee": 1973,
-   "n": "Haïti",
-   "iso": "ht",
+   "q": "Q2558488",
+   "wq": "Q319008",
+   "annee": 2005,
+   "n": "Chine",
+   "iso": "cn",
    "fr": {
-    "t": "Championnat de la CONCACAF 1973",
-    "w": "Équipe d'Haïti de football",
-    "date": "18 décembre 1973",
-    "x": "Classement HSR actuel en football : Haïti, 75e (0,0 points sur 1000).",
-    "sport": "Football"
+    "t": "Championnat du Royaume-Uni 2005",
+    "w": "Ding Junhui (Chine)",
+    "date": "18 décembre 2005",
+    "x": "Classement HSR actuel en snooker : Chine, 2e (341,8 points sur 1000).",
+    "sport": "Snooker"
    },
    "en": {
-    "t": "1973 CONCACAF Championship",
-    "w": "Haiti men's national football team",
-    "date": "18 December 1973",
-    "x": "Current HSR football ranking: Haiti, 75th (0.0 points out of 1,000).",
-    "sport": "Association football"
+    "t": "2005 UK Championship",
+    "w": "Ding Junhui (China)",
+    "date": "18 December 2005",
+    "x": "Current HSR snooker ranking: China, 2nd (341.8 points out of 1,000).",
+    "sport": "Snooker"
    },
-   "lien": "#sport/football",
-   "src": "https://www.wikidata.org/wiki/Q594254",
+   "lien": "#sport/snooker",
+   "src": "https://www.wikidata.org/wiki/Q2558488",
    "es": {
-    "t": "Clasificación de Concacaf para la Copa Mundial de Fútbol de 1974",
-    "w": "Haití",
-    "date": "18 de diciembre de 1973",
-    "x": "Clasificación HSR actual de fútbol: Haití, 75.ª (0,0 puntos sobre 1000).",
-    "sport": "Fútbol"
+    "t": "Campeonato del Reino Unido de 2005",
+    "w": "Ding Junhui (China)",
+    "date": "18 de diciembre de 2005",
+    "x": "Clasificación HSR actual de snooker: China, 2.ª (341,8 puntos sobre 1000).",
+    "sport": "Snooker"
    },
    "de": {
-    "t": "CONCACAF-Nations-Cup 1973",
-    "w": "Haiti",
-    "date": "18. Dezember 1973",
-    "x": "Aktuelle HSR-Rangliste Fußball: Haiti, 75. (0,0 Punkte von 1000).",
-    "sport": "Fußball"
+    "t": "UK Championship 2005",
+    "w": "Ding Junhui (China)",
+    "date": "18. Dezember 2005",
+    "x": "Aktuelle HSR-Rangliste Snooker: China, 2. (341,8 Punkte von 1000).",
+    "sport": "Snooker"
    },
    "pt": {
-    "t": "1973 CONCACAF Championship",
-    "w": "Haiti",
-    "date": "18 de dezembro de 1973",
-    "x": "Classificação HSR atual de futebol: Haiti, 75.ª (0,0 pontos em 1000).",
-    "sport": "Futebol"
+    "t": "2005 UK Championship",
+    "w": "Ding Junhui (China)",
+    "date": "18 de dezembro de 2005",
+    "x": "Classificação HSR atual de snooker: China, 2.ª (341,8 pontos em 1000).",
+    "sport": "Sinuca inglesa"
    },
    "it": {
-    "t": "Campionato CONCACAF 1973",
-    "w": "Haiti",
-    "date": "18 dicembre 1973",
-    "x": "Classifica HSR attuale – calcio: Haiti, 75ª (0,0 punti su 1000).",
-    "sport": "Calcio"
+    "t": "2005 UK Championship",
+    "w": "Ding Junhui (Cina)",
+    "date": "18 dicembre 2005",
+    "x": "Classifica HSR attuale – snooker: Cina, 2ª (341,8 punti su 1000).",
+    "sport": "Snooker"
    }
   },
   "share": {
@@ -5015,27 +5015,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-18/cejour/",
-    "bsky": "Ce jour-là, le 18 décembre 1973 : Championnat de la CONCACAF 1973. Vainqueur : Équipe d'Haïti de football.\nhttps://holosportranking.com/jour/2026-12-18/cejour/"
+    "bsky": "Ce jour-là, le 18 décembre 2005 : Championnat du Royaume-Uni 2005. Vainqueur : Ding Junhui (Chine).\nhttps://holosportranking.com/jour/2026-12-18/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-18/cejour/",
-    "bsky": "On this day, 18 December 1973: 1973 CONCACAF Championship. Winner: Haiti men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-18/cejour/"
+    "bsky": "On this day, 18 December 2005: 2005 UK Championship. Winner: Ding Junhui (China).\nhttps://holosportranking.com/en/jour/2026-12-18/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-18/cejour/",
-    "bsky": "Un día como hoy, el 18 de diciembre de 1973: Clasificación de Concacaf para la Copa Mundial de Fútbol de 1974. Ganador: Haití.\nhttps://holosportranking.com/es/jour/2026-12-18/cejour/"
+    "bsky": "Un día como hoy, el 18 de diciembre de 2005: Campeonato del Reino Unido de 2005. Ganador: Ding Junhui (China).\nhttps://holosportranking.com/es/jour/2026-12-18/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-18/cejour/",
-    "bsky": "An diesem Tag, 18. Dezember 1973: CONCACAF-Nations-Cup 1973. Sieger: Haiti.\nhttps://holosportranking.com/de/jour/2026-12-18/cejour/"
+    "bsky": "An diesem Tag, 18. Dezember 2005: UK Championship 2005. Sieger: Ding Junhui (China).\nhttps://holosportranking.com/de/jour/2026-12-18/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-18/cejour/",
-    "bsky": "Neste dia, 18 de dezembro de 1973: 1973 CONCACAF Championship. Vencedor: Haiti.\nhttps://holosportranking.com/pt/jour/2026-12-18/cejour/"
+    "bsky": "Neste dia, 18 de dezembro de 2005: 2005 UK Championship. Vencedor: Ding Junhui (China).\nhttps://holosportranking.com/pt/jour/2026-12-18/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-18/cejour/",
-    "bsky": "Accadde oggi, 18 dicembre 1973: Campionato CONCACAF 1973. Vincitore: Haiti.\nhttps://holosportranking.com/it/jour/2026-12-18/cejour/"
+    "bsky": "Accadde oggi, 18 dicembre 2005: 2005 UK Championship. Vincitore: Ding Junhui (Cina).\nhttps://holosportranking.com/it/jour/2026-12-18/cejour/"
    }
   }
  },
@@ -6000,6 +6000,377 @@
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-24/cejour/",
     "bsky": "Accadde oggi, 24 dicembre 2000: Campionato del mondo di scacchi FIDE 2000. Vincitore: Viswanathan Anand (India).\nhttps://holosportranking.com/it/jour/2026-12-24/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-25",
+  "defi": {
+   "type": "q_count",
+   "opts": [
+    {
+     "fr": "9",
+     "en": "9",
+     "n": null,
+     "es": "9",
+     "de": "9",
+     "pt": "9",
+     "it": "9"
+    },
+    {
+     "fr": "20",
+     "en": "20",
+     "n": null,
+     "es": "20",
+     "de": "20",
+     "pt": "20",
+     "it": "20"
+    },
+    {
+     "fr": "14",
+     "en": "14",
+     "n": null,
+     "es": "14",
+     "de": "14",
+     "pt": "14",
+     "it": "14"
+    },
+    {
+     "fr": "5",
+     "en": "5",
+     "n": null,
+     "es": "5",
+     "de": "5",
+     "pt": "5",
+     "it": "5"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Ouzbékistan : dans combien de fédérations sportives cette nation marque-t-elle des points ?",
+    "x": "14 fédérations sur les 80 dont HSR répartit les points. Rang au classement sportif : 29e."
+   },
+   "en": {
+    "q": "Uzbekistan: in how many sports federations does this nation score points?",
+    "x": "14 federations out of the 80 whose points HSR distributes. Rank in the sporting ranking: 29th."
+   },
+   "lien": "#nation/ouzbekistan",
+   "edition": "novembre 2026",
+   "k": "num",
+   "es": {
+    "q": "Uzbekistán: ¿en cuántas federaciones deportivas puntúa esta nación?",
+    "x": "14 federaciones de las 80 cuyos puntos reparte HSR. Puesto en la clasificación deportiva: 29.º."
+   },
+   "de": {
+    "q": "Usbekistan: In wie vielen Sportverbänden punktet diese Nation?",
+    "x": "14 von 80 Verbänden, deren Punkte HSR verteilt. Rang in der Sportrangliste: 29."
+   },
+   "pt": {
+    "q": "Uzbequistão: em quantas federações esportivas esta nação marca pontos?",
+    "x": "14 federações das 80 cujos pontos a HSR distribui. Posição na classificação esportiva: 29.º."
+   },
+   "it": {
+    "q": "Uzbekistan: in quante federazioni sportive questa nazione fa punti?",
+    "x": "14 federazioni sulle 80 di cui HSR ripartisce i punti. Posizione nella classifica sportiva: 29º."
+   }
+  },
+  "cejour": {
+   "q": "Q918415",
+   "wq": "Q134916",
+   "annee": 1959,
+   "n": "Uruguay",
+   "iso": "uy",
+   "fr": {
+    "t": "Championnat sud-américain de football de 1959",
+    "w": "Équipe d'Uruguay de football",
+    "date": "25 décembre 1959",
+    "x": "Classement HSR actuel en football : Uruguay, 26e (7,9 points sur 1000).",
+    "sport": "Football"
+   },
+   "en": {
+    "t": "1959 South American Championship",
+    "w": "Uruguay men's national football team",
+    "date": "25 December 1959",
+    "x": "Current HSR football ranking: Uruguay, 26th (7.9 points out of 1,000).",
+    "sport": "Association football"
+   },
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q918415",
+   "es": {
+    "t": "Campeonato Sudamericano 1959",
+    "w": "Uruguay",
+    "date": "25 de diciembre de 1959",
+    "x": "Clasificación HSR actual de fútbol: Uruguay, 26.ª (7,9 puntos sobre 1000).",
+    "sport": "Fútbol"
+   },
+   "de": {
+    "t": "Campeonato Sudamericano 1959",
+    "w": "Uruguay",
+    "date": "25. Dezember 1959",
+    "x": "Aktuelle HSR-Rangliste Fußball: Uruguay, 26. (7,9 Punkte von 1000).",
+    "sport": "Fußball"
+   },
+   "pt": {
+    "t": "Campeonato Sul-Americano de Futebol de 1959",
+    "w": "Uruguai",
+    "date": "25 de dezembro de 1959",
+    "x": "Classificação HSR atual de futebol: Uruguai, 26.ª (7,9 pontos em 1000).",
+    "sport": "Futebol"
+   },
+   "it": {
+    "t": "Campeonato Sudamericano de Football 1959",
+    "w": "Uruguay",
+    "date": "25 dicembre 1959",
+    "x": "Classifica HSR attuale – calcio: Uruguay, 26ª (7,9 punti su 1000).",
+    "sport": "Calcio"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-25/defi/",
+    "bsky": "Le défi du jour HSR : Ouzbékistan : dans combien de fédérations sportives cette nation marque-t-elle des points ?\nA) 9 B) 20 C) 14 D) 5\nRéponse : https://holosportranking.com/jour/2026-12-25/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-25/defi/",
+    "bsky": "Daily challenge HSR: Uzbekistan: in how many sports federations does this nation score points?\nA) 9 B) 20 C) 14 D) 5\nAnswer: https://holosportranking.com/en/jour/2026-12-25/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-25/defi/",
+    "bsky": "El reto del día HSR: Uzbekistán: ¿en cuántas federaciones deportivas puntúa esta nación?\nA) 9 B) 20 C) 14 D) 5\nRespuesta: https://holosportranking.com/es/jour/2026-12-25/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-25/defi/",
+    "bsky": "Die Frage des Tages HSR: Usbekistan: In wie vielen Sportverbänden punktet diese Nation?\nA) 9 B) 20 C) 14 D) 5\nAntwort: https://holosportranking.com/de/jour/2026-12-25/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-25/defi/",
+    "bsky": "O desafio do dia HSR: Uzbequistão: em quantas federações esportivas esta nação marca pontos?\nA) 9 B) 20 C) 14 D) 5\nResposta: https://holosportranking.com/pt/jour/2026-12-25/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-25/defi/",
+    "bsky": "La sfida del giorno HSR: Uzbekistan: in quante federazioni sportive questa nazione fa punti?\nA) 9 B) 20 C) 14 D) 5\nRisposta: https://holosportranking.com/it/jour/2026-12-25/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-25/cejour/",
+    "bsky": "Ce jour-là, le 25 décembre 1959 : Championnat sud-américain de football de 1959. Vainqueur : Équipe d'Uruguay de football.\nhttps://holosportranking.com/jour/2026-12-25/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-25/cejour/",
+    "bsky": "On this day, 25 December 1959: 1959 South American Championship. Winner: Uruguay men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-25/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-25/cejour/",
+    "bsky": "Un día como hoy, el 25 de diciembre de 1959: Campeonato Sudamericano 1959. Ganador: Uruguay.\nhttps://holosportranking.com/es/jour/2026-12-25/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-25/cejour/",
+    "bsky": "An diesem Tag, 25. Dezember 1959: Campeonato Sudamericano 1959. Sieger: Uruguay.\nhttps://holosportranking.com/de/jour/2026-12-25/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-25/cejour/",
+    "bsky": "Neste dia, 25 de dezembro de 1959: Campeonato Sul-Americano de Futebol de 1959. Vencedor: Uruguai.\nhttps://holosportranking.com/pt/jour/2026-12-25/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-25/cejour/",
+    "bsky": "Accadde oggi, 25 dicembre 1959: Campeonato Sudamericano de Football 1959. Vincitore: Uruguay.\nhttps://holosportranking.com/it/jour/2026-12-25/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-26",
+  "defi": {
+   "type": "q_fem",
+   "opts": [
+    {
+     "fr": "Indonésie",
+     "en": "Indonesia",
+     "n": "Indonésie",
+     "es": "Indonesia",
+     "de": "Indonesien",
+     "pt": "Indonésia",
+     "it": "Indonesia"
+    },
+    {
+     "fr": "Mexique",
+     "en": "Mexico",
+     "n": "Mexique",
+     "es": "México",
+     "de": "Mexiko",
+     "pt": "México",
+     "it": "Messico"
+    },
+    {
+     "fr": "Japon",
+     "en": "Japan",
+     "n": "Japon",
+     "es": "Japón",
+     "de": "Japan",
+     "pt": "Japão",
+     "it": "Giappone"
+    },
+    {
+     "fr": "Tchéquie",
+     "en": "Czechia",
+     "n": "Tchéquie",
+     "es": "Chequia",
+     "de": "Tschechien",
+     "pt": "Chéquia",
+     "it": "Cechia"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?",
+    "x": "Classement féminin : Japon 3e, Tchéquie 25e, Mexique 30e, Indonésie 37e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in the HSR women's ranking?",
+    "x": "Women's ranking: Japan 3rd, Czechia 25th, Mexico 30th, Indonesia 37th."
+   },
+   "lien": "#genre",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?",
+    "x": "Clasificación femenina: Japón 3.ª, Chequia 25.ª, México 30.ª, Indonesia 37.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?",
+    "x": "Frauenrangliste: Japan 3., Tschechien 25., Mexiko 30., Indonesien 37."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada na classificação feminina HSR?",
+    "x": "Classificação feminina: Japão 3.ª, Chéquia 25.ª, México 30.ª, Indonésia 37.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella classifica femminile HSR?",
+    "x": "Classifica femminile: Giappone 3ª, Cechia 25ª, Messico 30ª, Indonesia 37ª."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-26/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?\nA) Indonésie B) Mexique C) Japon D) Tchéquie\nRéponse : https://holosportranking.com/jour/2026-12-26/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-26/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in the HSR women's ranking?\nA) Indonesia B) Mexico C) Japan D) Czechia\nAnswer: https://holosportranking.com/en/jour/2026-12-26/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-26/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?\nA) Indonesia B) México C) Japón D) Chequia\nRespuesta: https://holosportranking.com/es/jour/2026-12-26/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-26/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?\nA) Indonesien B) Mexiko C) Japan D) Tschechien\nAntwort: https://holosportranking.com/de/jour/2026-12-26/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-26/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada na classificação feminina HSR?\nA) Indonésia B) México C) Japão D) Chéquia\nResposta: https://holosportranking.com/pt/jour/2026-12-26/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-26/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella classifica femminile HSR?\nA) Indonesia B) Messico C) Giappone D) Cechia\nRisposta: https://holosportranking.com/it/jour/2026-12-26/defi/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-27",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Royaume-Uni",
+     "en": "United Kingdom",
+     "n": "Royaume-Uni",
+     "es": "Reino Unido",
+     "de": "Vereinigtes Königreich",
+     "pt": "Reino Unido",
+     "it": "Regno Unito"
+    },
+    {
+     "fr": "États-Unis",
+     "en": "United States",
+     "n": "États-Unis",
+     "es": "Estados Unidos",
+     "de": "Vereinigte Staaten",
+     "pt": "Estados Unidos",
+     "it": "Stati Uniti"
+    },
+    {
+     "fr": "Allemagne",
+     "en": "Germany",
+     "n": "Allemagne",
+     "es": "Alemania",
+     "de": "Deutschland",
+     "pt": "Alemanha",
+     "it": "Germania"
+    },
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en athlétisme dans le classement HSR ?",
+    "x": "Classement HSR en athlétisme : 1re États-Unis (180,4 points sur 1000), 2e Kenya (64,7), 3e Jamaïque (48,0)."
+   },
+   "en": {
+    "q": "Which nation is world number one in athletics in the HSR ranking?",
+    "x": "HSR athletics ranking: 1st United States (180.4 points out of 1,000), 2nd Kenya (64.7), 3rd Jamaica (48.0)."
+   },
+   "lien": "#sport/athletisme",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en atletismo en la clasificación HSR?",
+    "x": "Clasificación HSR de atletismo: 1.ª Estados Unidos (180,4 puntos sobre 1000), 2.ª Kenia (64,7), 3.ª Jamaica (48,0)."
+   },
+   "de": {
+    "q": "Leichtathletik: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Leichtathletik: 1. Vereinigte Staaten (180,4 Punkte von 1000), 2. Kenia (64,7), 3. Jamaika (48,0)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em atletismo na classificação HSR?",
+    "x": "Classificação HSR de atletismo: 1.ª Estados Unidos (180,4 pontos em 1000), 2.ª Quênia (64,7), 3.ª Jamaica (48,0)."
+   },
+   "it": {
+    "q": "Atletica leggera: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – atletica leggera: 1ª Stati Uniti (180,4 punti su 1000), 2ª Kenya (64,7), 3ª Giamaica (48,0)."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-27/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en athlétisme dans le classement HSR ?\nA) Royaume-Uni B) États-Unis C) Allemagne D) Italie\nRéponse : https://holosportranking.com/jour/2026-12-27/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-27/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in athletics in the HSR ranking?\nA) United Kingdom B) United States C) Germany D) Italy\nAnswer: https://holosportranking.com/en/jour/2026-12-27/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-27/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en atletismo en la clasificación HSR?\nA) Reino Unido B) Estados Unidos C) Alemania D) Italia\nRespuesta: https://holosportranking.com/es/jour/2026-12-27/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-27/defi/",
+    "bsky": "Die Frage des Tages HSR: Leichtathletik: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Vereinigtes Königreich B) Vereinigte Staaten C) Deutschland D) Italien\nAntwort: https://holosportranking.com/de/jour/2026-12-27/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-27/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em atletismo na classificação HSR?\nA) Reino Unido B) Estados Unidos C) Alemanha D) Itália\nResposta: https://holosportranking.com/pt/jour/2026-12-27/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-27/defi/",
+    "bsky": "La sfida del giorno HSR: Atletica leggera: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Regno Unito B) Stati Uniti C) Germania D) Italia\nRisposta: https://holosportranking.com/it/jour/2026-12-27/defi/"
    }
   }
  }
