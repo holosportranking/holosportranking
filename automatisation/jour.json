@@ -2291,7 +2291,7 @@
    "ok": 2,
    "fr": {
     "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
-    "x": "Efficience démographique : Norvège 6e, Hongrie 11e, Canada 20e, Turquie 62e. Indice de Norvège : 538 (100 = ce qu'on attend d'un pays de cette population)."
+    "x": "Efficience démographique : Norvège 6e, Hongrie 11e, Canada 20e, Turquie 62e. Norvège : indice 538 (100 = ce qu'on attend d'un pays de cette population)."
    },
    "en": {
     "q": "Which of these nations achieves the most relative to its population?",
@@ -2310,11 +2310,11 @@
    },
    "pt": {
     "q": "Qual destas nações obtém mais resultados em relação à sua população?",
-    "x": "Eficiência demográfica: Noruega 6.ª, Hungria 11.ª, Canadá 20.ª, Turquia 62.ª. Índice de Noruega: 538 (100 = o esperado de um país com essa população)."
+    "x": "Eficiência demográfica: Noruega 6.ª, Hungria 11.ª, Canadá 20.ª, Turquia 62.ª. Noruega: índice 538 (100 = o esperado de um país com essa população)."
    },
    "it": {
     "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
-    "x": "Efficienza demografica: Norvegia 6ª, Ungheria 11ª, Canada 20ª, Turchia 62ª. Indice di Norvegia: 538 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+    "x": "Efficienza demografica: Norvegia 6ª, Ungheria 11ª, Canada 20ª, Turchia 62ª. Norvegia: indice 538 (100 = quanto ci si aspetta da un paese con questa popolazione)."
    }
   },
   "cejour": {
@@ -3428,7 +3428,7 @@
    "ok": 2,
    "fr": {
     "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
-    "x": "Efficience démographique : Slovénie 3e, Suède 12e, Tunisie 55e, Colombie 69e. Indice de Slovénie : 596 (100 = ce qu'on attend d'un pays de cette population)."
+    "x": "Efficience démographique : Slovénie 3e, Suède 12e, Tunisie 55e, Colombie 69e. Slovénie : indice 596 (100 = ce qu'on attend d'un pays de cette population)."
    },
    "en": {
     "q": "Which of these nations achieves the most relative to its population?",
@@ -3447,11 +3447,11 @@
    },
    "pt": {
     "q": "Qual destas nações obtém mais resultados em relação à sua população?",
-    "x": "Eficiência demográfica: Eslovênia 3.ª, Suécia 12.ª, Tunísia 55.ª, Colômbia 69.ª. Índice de Eslovênia: 596 (100 = o esperado de um país com essa população)."
+    "x": "Eficiência demográfica: Eslovênia 3.ª, Suécia 12.ª, Tunísia 55.ª, Colômbia 69.ª. Eslovênia: índice 596 (100 = o esperado de um país com essa população)."
    },
    "it": {
     "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
-    "x": "Efficienza demografica: Slovenia 3ª, Svezia 12ª, Tunisia 55ª, Colombia 69ª. Indice di Slovenia: 596 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+    "x": "Efficienza demografica: Slovenia 3ª, Svezia 12ª, Tunisia 55ª, Colombia 69ª. Slovenia: indice 596 (100 = quanto ci si aspetta da un paese con questa popolazione)."
    }
   },
   "cejour": {
@@ -4565,7 +4565,7 @@
    "ok": 0,
    "fr": {
     "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
-    "x": "Efficience démographique : Norvège 6e, Porto Rico 32e, Azerbaïdjan 40e, Islande 67e. Indice de Norvège : 538 (100 = ce qu'on attend d'un pays de cette population)."
+    "x": "Efficience démographique : Norvège 6e, Porto Rico 32e, Azerbaïdjan 40e, Islande 67e. Norvège : indice 538 (100 = ce qu'on attend d'un pays de cette population)."
    },
    "en": {
     "q": "Which of these nations achieves the most relative to its population?",
@@ -4584,11 +4584,11 @@
    },
    "pt": {
     "q": "Qual destas nações obtém mais resultados em relação à sua população?",
-    "x": "Eficiência demográfica: Noruega 6.ª, Porto Rico 32.ª, Azerbaijão 40.ª, Islândia 67.ª. Índice de Noruega: 538 (100 = o esperado de um país com essa população)."
+    "x": "Eficiência demográfica: Noruega 6.ª, Porto Rico 32.ª, Azerbaijão 40.ª, Islândia 67.ª. Noruega: índice 538 (100 = o esperado de um país com essa população)."
    },
    "it": {
     "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
-    "x": "Efficienza demografica: Norvegia 6ª, Porto Rico 32ª, Azerbaigian 40ª, Islanda 67ª. Indice di Norvegia: 538 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+    "x": "Efficienza demografica: Norvegia 6ª, Porto Rico 32ª, Azerbaigian 40ª, Islanda 67ª. Norvegia: indice 538 (100 = quanto ci si aspetta da un paese con questa popolazione)."
    }
   },
   "cejour": {
@@ -5776,7 +5776,7 @@
    "ok": 3,
    "fr": {
     "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
-    "x": "Efficience démographique : Arménie 28e, Porto Rico 32e, Afrique du Sud 59e, Colombie 69e. Indice de Arménie : 201 (100 = ce qu'on attend d'un pays de cette population)."
+    "x": "Efficience démographique : Arménie 28e, Porto Rico 32e, Afrique du Sud 59e, Colombie 69e. Arménie : indice 201 (100 = ce qu'on attend d'un pays de cette population)."
    },
    "en": {
     "q": "Which of these nations achieves the most relative to its population?",
@@ -5795,11 +5795,11 @@
    },
    "pt": {
     "q": "Qual destas nações obtém mais resultados em relação à sua população?",
-    "x": "Eficiência demográfica: Armênia 28.ª, Porto Rico 32.ª, África do Sul 59.ª, Colômbia 69.ª. Índice de Armênia: 201 (100 = o esperado de um país com essa população)."
+    "x": "Eficiência demográfica: Armênia 28.ª, Porto Rico 32.ª, África do Sul 59.ª, Colômbia 69.ª. Armênia: índice 201 (100 = o esperado de um país com essa população)."
    },
    "it": {
     "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
-    "x": "Efficienza demografica: Armenia 28ª, Porto Rico 32ª, Sudafrica 59ª, Colombia 69ª. Indice di Armenia: 201 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+    "x": "Efficienza demografica: Armenia 28ª, Porto Rico 32ª, Sudafrica 59ª, Colombia 69ª. Armenia: indice 201 (100 = quanto ci si aspetta da un paese con questa popolazione)."
    }
   },
   "cejour": null,
@@ -6371,6 +6371,921 @@
    "defi_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-27/defi/",
     "bsky": "La sfida del giorno HSR: Atletica leggera: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Regno Unito B) Stati Uniti C) Germania D) Italia\nRisposta: https://holosportranking.com/it/jour/2026-12-27/defi/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-28",
+  "defi": {
+   "type": "q_perf",
+   "opts": [
+    {
+     "fr": "Portugal",
+     "en": "Portugal",
+     "n": "Portugal",
+     "es": "Portugal",
+     "de": "Portugal",
+     "pt": "Portugal",
+     "it": "Portogallo"
+    },
+    {
+     "fr": "Tunisie",
+     "en": "Tunisia",
+     "n": "Tunisie",
+     "es": "Túnez",
+     "de": "Tunesien",
+     "pt": "Tunísia",
+     "it": "Tunisia"
+    },
+    {
+     "fr": "Bulgarie",
+     "en": "Bulgaria",
+     "n": "Bulgarie",
+     "es": "Bulgaria",
+     "de": "Bulgarien",
+     "pt": "Bulgária",
+     "it": "Bulgaria"
+    },
+    {
+     "fr": "Kazakhstan",
+     "en": "Kazakhstan",
+     "n": "Kazakhstan",
+     "es": "Kazajistán",
+     "de": "Kasachstan",
+     "pt": "Cazaquistão",
+     "it": "Kazakistan"
+    }
+   ],
+   "ok": 3,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée en performance réelle ?",
+    "x": "Performance réelle (50 % résultats sportifs, 25 % efficience économique, 25 % efficience démographique) : Kazakhstan 32e, Portugal 40e, Tunisie 43e, Bulgarie 50e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in overall performance?",
+    "x": "Overall performance (50% sporting results, 25% economic efficiency, 25% demographic efficiency): Kazakhstan 32nd, Portugal 40th, Tunisia 43rd, Bulgaria 50th."
+   },
+   "lien": "#performance",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en rendimiento real?",
+    "x": "Rendimiento real (50 % resultados deportivos, 25 % eficiencia económica, 25 % eficiencia demográfica): Kazajistán 32.ª, Portugal 40.ª, Túnez 43.ª, Bulgaria 50.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen liegt in der tatsächlichen Leistung am weitesten vorn?",
+    "x": "Tatsächliche Leistung (50 % sportliche Ergebnisse, 25 % wirtschaftliche Effizienz, 25 % demografische Effizienz): Kasachstan 32., Portugal 40., Tunesien 43., Bulgarien 50."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada no desempenho real?",
+    "x": "Desempenho real (50 % resultados esportivos, 25 % eficiência econômica, 25 % eficiência demográfica): Cazaquistão 32.ª, Portugal 40.ª, Tunísia 43.ª, Bulgária 50.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella prestazione reale?",
+    "x": "Prestazione reale (50 % risultati sportivi, 25 % efficienza economica, 25 % efficienza demografica): Kazakistan 32ª, Portogallo 40ª, Tunisia 43ª, Bulgaria 50ª."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-28/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée en performance réelle ?\nA) Portugal B) Tunisie C) Bulgarie D) Kazakhstan\nRéponse : https://holosportranking.com/jour/2026-12-28/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-28/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in overall performance?\nA) Portugal B) Tunisia C) Bulgaria D) Kazakhstan\nAnswer: https://holosportranking.com/en/jour/2026-12-28/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-28/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en rendimiento real?\nA) Portugal B) Túnez C) Bulgaria D) Kazajistán\nRespuesta: https://holosportranking.com/es/jour/2026-12-28/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-28/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen liegt in der tatsächlichen Leistung am weitesten vorn?\nA) Portugal B) Tunesien C) Bulgarien D) Kasachstan\nAntwort: https://holosportranking.com/de/jour/2026-12-28/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-28/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada no desempenho real?\nA) Portugal B) Tunísia C) Bulgária D) Cazaquistão\nResposta: https://holosportranking.com/pt/jour/2026-12-28/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-28/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella prestazione reale?\nA) Portogallo B) Tunisia C) Bulgaria D) Kazakistan\nRisposta: https://holosportranking.com/it/jour/2026-12-28/defi/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-29",
+  "defi": {
+   "type": "q_best_sport",
+   "opts": [
+    {
+     "fr": "Baseball",
+     "en": "Baseball",
+     "n": null,
+     "es": "Béisbol",
+     "de": "Baseball",
+     "pt": "Beisebol",
+     "it": "Baseball"
+    },
+    {
+     "fr": "Haltérophilie",
+     "en": "Weightlifting",
+     "n": null,
+     "es": "Halterofilia",
+     "de": "Gewichtheben",
+     "pt": "Levantamento de peso",
+     "it": "Sollevamento pesi"
+    },
+    {
+     "fr": "Taekwondo",
+     "en": "Taekwondo",
+     "n": null,
+     "es": "Taekwondo",
+     "de": "Taekwondo",
+     "pt": "Taekwondo",
+     "it": "Taekwondo"
+    },
+    {
+     "fr": "Boxe",
+     "en": "Boxing",
+     "n": null,
+     "es": "Boxeo",
+     "de": "Boxen",
+     "pt": "Boxe",
+     "it": "Pugilato"
+    }
+   ],
+   "ok": 0,
+   "fr": {
+    "q": "Taipei chinois : quel sport rapporte le plus de points au score de cette nation ?",
+    "x": "Baseball : 170 points de score, devant tennis de table (158) et badminton (119)."
+   },
+   "en": {
+    "q": "Chinese Taipei: which sport brings the most points to this nation's score?",
+    "x": "Baseball: 170 score points, ahead of table tennis (158) and badminton (119)."
+   },
+   "lien": "#nation/taipei-chinois",
+   "edition": "novembre 2026",
+   "k": "sport",
+   "es": {
+    "q": "China Taipéi: ¿qué deporte aporta más puntos a la puntuación de esta nación?",
+    "x": "Béisbol: 170 puntos de puntuación, por delante de tenis de mesa (158) y bádminton (119)."
+   },
+   "de": {
+    "q": "Chinesisch Taipeh: Welche Sportart bringt dieser Nation die meisten Punkte?",
+    "x": "Baseball: 170 Punkte, vor Tischtennis (158) und Badminton (119)."
+   },
+   "pt": {
+    "q": "Taipé Chinês: qual esporte rende mais pontos à pontuação desta nação?",
+    "x": "Beisebol: 170 pontos de pontuação, à frente de tênis de mesa (158) e badminton (119)."
+   },
+   "it": {
+    "q": "Taipei Cinese: quale sport porta più punti al punteggio di questa nazione?",
+    "x": "Baseball: 170 punti di punteggio, davanti a tennistavolo (158) e badminton (119)."
+   }
+  },
+  "cejour": {
+   "q": "Q1400194",
+   "wq": "Q782909",
+   "annee": 1971,
+   "n": "Australie",
+   "iso": "au",
+   "fr": {
+    "t": "Coupe de la Fédération 1971",
+    "w": "Équipe d'Australie de Fed Cup",
+    "date": "29 décembre 1971",
+    "x": "Classement HSR actuel en tennis : Australie, 7e (49,0 points sur 1000).",
+    "sport": "Tennis"
+   },
+   "en": {
+    "t": "1971 Federation Cup",
+    "w": "Australia Billie Jean King Cup team",
+    "date": "29 December 1971",
+    "x": "Current HSR tennis ranking: Australia, 7th (49.0 points out of 1,000).",
+    "sport": "Tennis"
+   },
+   "lien": "#sport/tennis",
+   "src": "https://www.wikidata.org/wiki/Q1400194",
+   "es": {
+    "t": "Copa Federación 1971",
+    "w": "Australia",
+    "date": "29 de diciembre de 1971",
+    "x": "Clasificación HSR actual de tenis: Australia, 7.ª (49,0 puntos sobre 1000).",
+    "sport": "Tenis"
+   },
+   "de": {
+    "t": "Federation Cup 1971",
+    "w": "Australien",
+    "date": "29. Dezember 1971",
+    "x": "Aktuelle HSR-Rangliste Tennis: Australien, 7. (49,0 Punkte von 1000).",
+    "sport": "Tennis"
+   },
+   "pt": {
+    "t": "Fed Cup de 1971",
+    "w": "Austrália",
+    "date": "29 de dezembro de 1971",
+    "x": "Classificação HSR atual de tênis: Austrália, 7.ª (49,0 pontos em 1000).",
+    "sport": "Ténis"
+   },
+   "it": {
+    "t": "Federation Cup 1971",
+    "w": "Australia",
+    "date": "29 dicembre 1971",
+    "x": "Classifica HSR attuale – tennis: Australia, 7ª (49,0 punti su 1000).",
+    "sport": "Tennis"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-29/defi/",
+    "bsky": "Le défi du jour HSR : Taipei chinois : quel sport rapporte le plus de points au score de cette nation ?\nA) Baseball B) Haltérophilie C) Taekwondo D) Boxe\nRéponse : https://holosportranking.com/jour/2026-12-29/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-29/defi/",
+    "bsky": "Daily challenge HSR: Chinese Taipei: which sport brings the most points to this nation's score?\nA) Baseball B) Weightlifting C) Taekwondo D) Boxing\nAnswer: https://holosportranking.com/en/jour/2026-12-29/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-29/defi/",
+    "bsky": "El reto del día HSR: China Taipéi: ¿qué deporte aporta más puntos a la puntuación de esta nación?\nA) Béisbol B) Halterofilia C) Taekwondo D) Boxeo\nRespuesta: https://holosportranking.com/es/jour/2026-12-29/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-29/defi/",
+    "bsky": "Die Frage des Tages HSR: Chinesisch Taipeh: Welche Sportart bringt dieser Nation die meisten Punkte?\nA) Baseball B) Gewichtheben C) Taekwondo D) Boxen\nAntwort: https://holosportranking.com/de/jour/2026-12-29/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-29/defi/",
+    "bsky": "O desafio do dia HSR: Taipé Chinês: qual esporte rende mais pontos à pontuação desta nação?\nA) Beisebol B) Levantamento de peso C) Taekwondo D) Boxe\nResposta: https://holosportranking.com/pt/jour/2026-12-29/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-29/defi/",
+    "bsky": "La sfida del giorno HSR: Taipei Cinese: quale sport porta più punti al punteggio di questa nazione?\nA) Baseball B) Sollevamento pesi C) Taekwondo D) Pugilato\nRisposta: https://holosportranking.com/it/jour/2026-12-29/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-29/cejour/",
+    "bsky": "Ce jour-là, le 29 décembre 1971 : Coupe de la Fédération 1971. Vainqueur : Équipe d'Australie de Fed Cup.\nhttps://holosportranking.com/jour/2026-12-29/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-29/cejour/",
+    "bsky": "On this day, 29 December 1971: 1971 Federation Cup. Winner: Australia Billie Jean King Cup team.\nhttps://holosportranking.com/en/jour/2026-12-29/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-29/cejour/",
+    "bsky": "Un día como hoy, el 29 de diciembre de 1971: Copa Federación 1971. Ganador: Australia.\nhttps://holosportranking.com/es/jour/2026-12-29/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-29/cejour/",
+    "bsky": "An diesem Tag, 29. Dezember 1971: Federation Cup 1971. Sieger: Australien.\nhttps://holosportranking.com/de/jour/2026-12-29/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-29/cejour/",
+    "bsky": "Neste dia, 29 de dezembro de 1971: Fed Cup de 1971. Vencedor: Austrália.\nhttps://holosportranking.com/pt/jour/2026-12-29/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-29/cejour/",
+    "bsky": "Accadde oggi, 29 dicembre 1971: Federation Cup 1971. Vincitore: Australia.\nhttps://holosportranking.com/it/jour/2026-12-29/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-30",
+  "defi": {
+   "type": "q_demo",
+   "opts": [
+    {
+     "fr": "Croatie",
+     "en": "Croatia",
+     "n": "Croatie",
+     "es": "Croacia",
+     "de": "Kroatien",
+     "pt": "Croácia",
+     "it": "Croazia"
+    },
+    {
+     "fr": "Chine",
+     "en": "China",
+     "n": "Chine",
+     "es": "China",
+     "de": "China",
+     "pt": "China",
+     "it": "Cina"
+    },
+    {
+     "fr": "Arménie",
+     "en": "Armenia",
+     "n": "Arménie",
+     "es": "Armenia",
+     "de": "Armenien",
+     "pt": "Armênia",
+     "it": "Armenia"
+    },
+    {
+     "fr": "Thaïlande",
+     "en": "Thailand",
+     "n": "Thaïlande",
+     "es": "Tailandia",
+     "de": "Thailand",
+     "pt": "Tailândia",
+     "it": "Thailandia"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
+    "x": "Efficience démographique : Arménie 28e, Croatie 31e, Chine 45e, Thaïlande 50e. Arménie : indice 201 (100 = ce qu'on attend d'un pays de cette population)."
+   },
+   "en": {
+    "q": "Which of these nations achieves the most relative to its population?",
+    "x": "Demographic efficiency: Armenia 28th, Croatia 31st, China 45th, Thailand 50th. Index of Armenia: 201 (100 = what is expected from a country of this population)."
+   },
+   "lien": "#demographie",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones obtiene más resultados en relación con su población?",
+    "x": "Eficiencia demográfica: Armenia 28.ª, Croacia 31.ª, China 45.ª, Tailandia 50.ª. Índice de Armenia: 201 (100 = lo esperado de un país con esa población)."
+   },
+   "de": {
+    "q": "Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?",
+    "x": "Demografische Effizienz: Armenien 28., Kroatien 31., China 45., Thailand 50. Index von Armenien: 201 (100 = was man von einem Land dieser Bevölkerungsgröße erwartet)."
+   },
+   "pt": {
+    "q": "Qual destas nações obtém mais resultados em relação à sua população?",
+    "x": "Eficiência demográfica: Armênia 28.ª, Croácia 31.ª, China 45.ª, Tailândia 50.ª. Armênia: índice 201 (100 = o esperado de um país com essa população)."
+   },
+   "it": {
+    "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
+    "x": "Efficienza demografica: Armenia 28ª, Croazia 31ª, Cina 45ª, Thailandia 50ª. Armenia: indice 201 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-30/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?\nA) Croatie B) Chine C) Arménie D) Thaïlande\nRéponse : https://holosportranking.com/jour/2026-12-30/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-30/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations achieves the most relative to its population?\nA) Croatia B) China C) Armenia D) Thailand\nAnswer: https://holosportranking.com/en/jour/2026-12-30/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-30/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones obtiene más resultados en relación con su población?\nA) Croacia B) China C) Armenia D) Tailandia\nRespuesta: https://holosportranking.com/es/jour/2026-12-30/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-30/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?\nA) Kroatien B) China C) Armenien D) Thailand\nAntwort: https://holosportranking.com/de/jour/2026-12-30/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-30/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações obtém mais resultados em relação à sua população?\nA) Croácia B) China C) Armênia D) Tailândia\nResposta: https://holosportranking.com/pt/jour/2026-12-30/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-30/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?\nA) Croazia B) Cina C) Armenia D) Thailandia\nRisposta: https://holosportranking.com/it/jour/2026-12-30/defi/"
+   }
+  }
+ },
+ {
+  "d": "2026-12-31",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Slovénie",
+     "en": "Slovenia",
+     "n": "Slovénie",
+     "es": "Eslovenia",
+     "de": "Slowenien",
+     "pt": "Eslovênia",
+     "it": "Slovenia"
+    },
+    {
+     "fr": "Chine",
+     "en": "China",
+     "n": "Chine",
+     "es": "China",
+     "de": "China",
+     "pt": "China",
+     "it": "Cina"
+    },
+    {
+     "fr": "Thaïlande",
+     "en": "Thailand",
+     "n": "Thaïlande",
+     "es": "Tailandia",
+     "de": "Thailand",
+     "pt": "Tailândia",
+     "it": "Thailandia"
+    },
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en sports de boules dans le classement HSR ?",
+    "x": "Classement HSR en sports de boules : 1re Chine (178,4 points sur 1000), 2e Italie (166,7), 3e France (155,0)."
+   },
+   "en": {
+    "q": "Which nation is world number one in boules sports in the HSR ranking?",
+    "x": "HSR boules sports ranking: 1st China (178.4 points out of 1,000), 2nd Italy (166.7), 3rd France (155.0)."
+   },
+   "lien": "#sport/sports-de-boules",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en deportes de bolas en la clasificación HSR?",
+    "x": "Clasificación HSR de deportes de bolas: 1.ª China (178,4 puntos sobre 1000), 2.ª Italia (166,7), 3.ª Francia (155,0)."
+   },
+   "de": {
+    "q": "Kugelsport: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Kugelsport: 1. China (178,4 Punkte von 1000), 2. Italien (166,7), 3. Frankreich (155,0)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em esportes de bocha na classificação HSR?",
+    "x": "Classificação HSR de esportes de bocha: 1.ª China (178,4 pontos em 1000), 2.ª Itália (166,7), 3.ª França (155,0)."
+   },
+   "it": {
+    "q": "Bocce: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – bocce: 1ª Cina (178,4 punti su 1000), 2ª Italia (166,7), 3ª Francia (155,0)."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2026-12-31/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en sports de boules dans le classement HSR ?\nA) Slovénie B) Chine C) Thaïlande D) Italie\nRéponse : https://holosportranking.com/jour/2026-12-31/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2026-12-31/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in boules sports in the HSR ranking?\nA) Slovenia B) China C) Thailand D) Italy\nAnswer: https://holosportranking.com/en/jour/2026-12-31/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2026-12-31/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en deportes de bolas en la clasificación HSR?\nA) Eslovenia B) China C) Tailandia D) Italia\nRespuesta: https://holosportranking.com/es/jour/2026-12-31/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2026-12-31/defi/",
+    "bsky": "Die Frage des Tages HSR: Kugelsport: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Slowenien B) China C) Thailand D) Italien\nAntwort: https://holosportranking.com/de/jour/2026-12-31/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2026-12-31/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em esportes de bocha na classificação HSR?\nA) Eslovênia B) China C) Tailândia D) Itália\nResposta: https://holosportranking.com/pt/jour/2026-12-31/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2026-12-31/defi/",
+    "bsky": "La sfida del giorno HSR: Bocce: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Slovenia B) Cina C) Thailandia D) Italia\nRisposta: https://holosportranking.com/it/jour/2026-12-31/defi/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-01",
+  "defi": {
+   "type": "q_count",
+   "opts": [
+    {
+     "fr": "31",
+     "en": "31",
+     "n": null,
+     "es": "31",
+     "de": "31",
+     "pt": "31",
+     "it": "31"
+    },
+    {
+     "fr": "12",
+     "en": "12",
+     "n": null,
+     "es": "12",
+     "de": "12",
+     "pt": "12",
+     "it": "12"
+    },
+    {
+     "fr": "21",
+     "en": "21",
+     "n": null,
+     "es": "21",
+     "de": "21",
+     "pt": "21",
+     "it": "21"
+    },
+    {
+     "fr": "36",
+     "en": "36",
+     "n": null,
+     "es": "36",
+     "de": "36",
+     "pt": "36",
+     "it": "36"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Taipei chinois : dans combien de fédérations sportives cette nation marque-t-elle des points ?",
+    "x": "21 fédérations sur les 80 dont HSR répartit les points. Rang au classement sportif : 24e."
+   },
+   "en": {
+    "q": "Chinese Taipei: in how many sports federations does this nation score points?",
+    "x": "21 federations out of the 80 whose points HSR distributes. Rank in the sporting ranking: 24th."
+   },
+   "lien": "#nation/taipei-chinois",
+   "edition": "novembre 2026",
+   "k": "num",
+   "es": {
+    "q": "China Taipéi: ¿en cuántas federaciones deportivas puntúa esta nación?",
+    "x": "21 federaciones de las 80 cuyos puntos reparte HSR. Puesto en la clasificación deportiva: 24.º."
+   },
+   "de": {
+    "q": "Chinesisch Taipeh: In wie vielen Sportverbänden punktet diese Nation?",
+    "x": "21 von 80 Verbänden, deren Punkte HSR verteilt. Rang in der Sportrangliste: 24."
+   },
+   "pt": {
+    "q": "Taipé Chinês: em quantas federações esportivas esta nação marca pontos?",
+    "x": "21 federações das 80 cujos pontos a HSR distribui. Posição na classificação esportiva: 24.º."
+   },
+   "it": {
+    "q": "Taipei Cinese: in quante federazioni sportive questa nazione fa punti?",
+    "x": "21 federazioni sulle 80 di cui HSR ripartisce i punti. Posizione nella classifica sportiva: 24º."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-01/defi/",
+    "bsky": "Le défi du jour HSR : Taipei chinois : dans combien de fédérations sportives cette nation marque-t-elle des points ?\nA) 31 B) 12 C) 21 D) 36\nRéponse : https://holosportranking.com/jour/2027-01-01/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-01/defi/",
+    "bsky": "Daily challenge HSR: Chinese Taipei: in how many sports federations does this nation score points?\nA) 31 B) 12 C) 21 D) 36\nAnswer: https://holosportranking.com/en/jour/2027-01-01/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-01/defi/",
+    "bsky": "El reto del día HSR: China Taipéi: ¿en cuántas federaciones deportivas puntúa esta nación?\nA) 31 B) 12 C) 21 D) 36\nRespuesta: https://holosportranking.com/es/jour/2027-01-01/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-01/defi/",
+    "bsky": "Die Frage des Tages HSR: Chinesisch Taipeh: In wie vielen Sportverbänden punktet diese Nation?\nA) 31 B) 12 C) 21 D) 36\nAntwort: https://holosportranking.com/de/jour/2027-01-01/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-01/defi/",
+    "bsky": "O desafio do dia HSR: Taipé Chinês: em quantas federações esportivas esta nação marca pontos?\nA) 31 B) 12 C) 21 D) 36\nResposta: https://holosportranking.com/pt/jour/2027-01-01/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-01/defi/",
+    "bsky": "La sfida del giorno HSR: Taipei Cinese: in quante federazioni sportive questa nazione fa punti?\nA) 31 B) 12 C) 21 D) 36\nRisposta: https://holosportranking.com/it/jour/2027-01-01/defi/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-02",
+  "defi": {
+   "type": "q_fem",
+   "opts": [
+    {
+     "fr": "Kazakhstan",
+     "en": "Kazakhstan",
+     "n": "Kazakhstan",
+     "es": "Kazajistán",
+     "de": "Kasachstan",
+     "pt": "Cazaquistão",
+     "it": "Kazakistan"
+    },
+    {
+     "fr": "Canada",
+     "en": "Canada",
+     "n": "Canada",
+     "es": "Canadá",
+     "de": "Kanada",
+     "pt": "Canadá",
+     "it": "Canada"
+    },
+    {
+     "fr": "Turquie",
+     "en": "Türkiye",
+     "n": "Turquie",
+     "es": "Turquía",
+     "de": "Türkei",
+     "pt": "Turquia",
+     "it": "Turchia"
+    },
+    {
+     "fr": "Roumanie",
+     "en": "Romania",
+     "n": "Roumanie",
+     "es": "Rumanía",
+     "de": "Rumänien",
+     "pt": "Romênia",
+     "it": "Romania"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?",
+    "x": "Classement féminin : Canada 11e, Turquie 24e, Kazakhstan 27e, Roumanie 36e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in the HSR women's ranking?",
+    "x": "Women's ranking: Canada 11th, Türkiye 24th, Kazakhstan 27th, Romania 36th."
+   },
+   "lien": "#genre",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?",
+    "x": "Clasificación femenina: Canadá 11.ª, Turquía 24.ª, Kazajistán 27.ª, Rumanía 36.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?",
+    "x": "Frauenrangliste: Kanada 11., Türkei 24., Kasachstan 27., Rumänien 36."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada na classificação feminina HSR?",
+    "x": "Classificação feminina: Canadá 11.ª, Turquia 24.ª, Cazaquistão 27.ª, Romênia 36.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella classifica femminile HSR?",
+    "x": "Classifica femminile: Canada 11ª, Turchia 24ª, Kazakistan 27ª, Romania 36ª."
+   }
+  },
+  "cejour": {
+   "q": "Q171895",
+   "wq": "Q171452",
+   "annee": 1967,
+   "n": "Mexique",
+   "iso": "mx",
+   "fr": {
+    "t": "Grand Prix automobile d'Afrique du Sud 1967",
+    "w": "Pedro Rodríguez de la Vega (Mexique)",
+    "date": "2 janvier 1967",
+    "x": "Classement sportif HSR actuel : Mexique, 36e.",
+    "sport": "Course automobile"
+   },
+   "en": {
+    "t": "1967 South African Grand Prix",
+    "w": "Pedro Rodríguez (Mexico)",
+    "date": "2 January 1967",
+    "x": "Current HSR sporting ranking: Mexico, 36th.",
+    "sport": "Auto racing"
+   },
+   "lien": "#nation/mexique",
+   "src": "https://www.wikidata.org/wiki/Q171895",
+   "es": {
+    "t": "Gran Premio de Sudáfrica de 1967",
+    "w": "Pedro Rodríguez de la Vega (México)",
+    "date": "2 de enero de 1967",
+    "x": "Clasificación deportiva HSR actual: México, 36.ª.",
+    "sport": "Automovilismo"
+   },
+   "de": {
+    "t": "Großer Preis von Südafrika 1967",
+    "w": "Pedro Rodríguez (Mexiko)",
+    "date": "2. Januar 1967",
+    "x": "Aktuelle HSR-Sportrangliste: Mexiko, 36.",
+    "sport": "Automobilsport"
+   },
+   "pt": {
+    "t": "Grande Prémio da África do Sul de 1967",
+    "w": "Pedro Rodríguez de la Vega (México)",
+    "date": "2 de janeiro de 1967",
+    "x": "Classificação esportiva HSR atual: México, 36.ª.",
+    "sport": "Automobilismo"
+   },
+   "it": {
+    "t": "Gran Premio del Sudafrica 1967",
+    "w": "Pedro Rodríguez de la Vega (Messico)",
+    "date": "2 gennaio 1967",
+    "x": "Classifica sportiva HSR attuale: Messico, 36ª.",
+    "sport": "Corsa automobilistica"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-02/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?\nA) Kazakhstan B) Canada C) Turquie D) Roumanie\nRéponse : https://holosportranking.com/jour/2027-01-02/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-02/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in the HSR women's ranking?\nA) Kazakhstan B) Canada C) Türkiye D) Romania\nAnswer: https://holosportranking.com/en/jour/2027-01-02/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-02/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?\nA) Kazajistán B) Canadá C) Turquía D) Rumanía\nRespuesta: https://holosportranking.com/es/jour/2027-01-02/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-02/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?\nA) Kasachstan B) Kanada C) Türkei D) Rumänien\nAntwort: https://holosportranking.com/de/jour/2027-01-02/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-02/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada na classificação feminina HSR?\nA) Cazaquistão B) Canadá C) Turquia D) Romênia\nResposta: https://holosportranking.com/pt/jour/2027-01-02/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-02/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella classifica femminile HSR?\nA) Kazakistan B) Canada C) Turchia D) Romania\nRisposta: https://holosportranking.com/it/jour/2027-01-02/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-02/cejour/",
+    "bsky": "Ce jour-là, le 2 janvier 1967 : Grand Prix automobile d'Afrique du Sud 1967. Vainqueur : Pedro Rodríguez de la Vega (Mexique).\nhttps://holosportranking.com/jour/2027-01-02/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-02/cejour/",
+    "bsky": "On this day, 2 January 1967: 1967 South African Grand Prix. Winner: Pedro Rodríguez (Mexico).\nhttps://holosportranking.com/en/jour/2027-01-02/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-02/cejour/",
+    "bsky": "Un día como hoy, el 2 de enero de 1967: Gran Premio de Sudáfrica de 1967. Ganador: Pedro Rodríguez de la Vega (México).\nhttps://holosportranking.com/es/jour/2027-01-02/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-02/cejour/",
+    "bsky": "An diesem Tag, 2. Januar 1967: Großer Preis von Südafrika 1967. Sieger: Pedro Rodríguez (Mexiko).\nhttps://holosportranking.com/de/jour/2027-01-02/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-02/cejour/",
+    "bsky": "Neste dia, 2 de janeiro de 1967: Grande Prémio da África do Sul de 1967. Vencedor: Pedro Rodríguez de la Vega (México).\nhttps://holosportranking.com/pt/jour/2027-01-02/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-02/cejour/",
+    "bsky": "Accadde oggi, 2 gennaio 1967: Gran Premio del Sudafrica 1967. Vincitore: Pedro Rodríguez de la Vega (Messico).\nhttps://holosportranking.com/it/jour/2027-01-02/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-03",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    },
+    {
+     "fr": "Israël",
+     "en": "Israel",
+     "n": "Israël",
+     "es": "Israel",
+     "de": "Israel",
+     "pt": "Israel",
+     "it": "Israele"
+    },
+    {
+     "fr": "France",
+     "en": "France",
+     "n": "France",
+     "es": "Francia",
+     "de": "Frankreich",
+     "pt": "França",
+     "it": "Francia"
+    },
+    {
+     "fr": "Pays-Bas",
+     "en": "Netherlands",
+     "n": "Pays-Bas",
+     "es": "Países Bajos",
+     "de": "Niederlande",
+     "pt": "Países Baixos",
+     "it": "Paesi Bassi"
+    }
+   ],
+   "ok": 3,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en voile dans le classement HSR ?",
+    "x": "Classement HSR en voile : 1re Pays-Bas (111,0 points sur 1000), 2e Italie (88,3), 3e Royaume-Uni (85,6)."
+   },
+   "en": {
+    "q": "Which nation is world number one in sailing in the HSR ranking?",
+    "x": "HSR sailing ranking: 1st Netherlands (111.0 points out of 1,000), 2nd Italy (88.3), 3rd United Kingdom (85.6)."
+   },
+   "lien": "#sport/voile",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en vela en la clasificación HSR?",
+    "x": "Clasificación HSR de vela: 1.ª Países Bajos (111,0 puntos sobre 1000), 2.ª Italia (88,3), 3.ª Reino Unido (85,6)."
+   },
+   "de": {
+    "q": "Segeln: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Segeln: 1. Niederlande (111,0 Punkte von 1000), 2. Italien (88,3), 3. Vereinigtes Königreich (85,6)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em vela na classificação HSR?",
+    "x": "Classificação HSR de vela: 1.ª Países Baixos (111,0 pontos em 1000), 2.ª Itália (88,3), 3.ª Reino Unido (85,6)."
+   },
+   "it": {
+    "q": "Vela: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – vela: 1ª Paesi Bassi (111,0 punti su 1000), 2ª Italia (88,3), 3ª Regno Unito (85,6)."
+   }
+  },
+  "cejour": {
+   "q": "Q124126744",
+   "wq": "Q110970104",
+   "annee": 2025,
+   "n": "Royaume-Uni",
+   "iso": "gb",
+   "fr": {
+    "t": "Championnat du monde de fléchettes 2025",
+    "w": "Luke Littler (Royaume-Uni)",
+    "date": "3 janvier 2025",
+    "x": "Classement HSR actuel en fléchettes : Royaume-Uni, 1re (561,1 points sur 1000).",
+    "sport": "Fléchettes"
+   },
+   "en": {
+    "t": "2025 PDC World Darts Championship",
+    "w": "Luke Littler (United Kingdom)",
+    "date": "3 January 2025",
+    "x": "Current HSR darts ranking: United Kingdom, 1st (561.1 points out of 1,000).",
+    "sport": "Darts"
+   },
+   "lien": "#sport/flechettes",
+   "src": "https://www.wikidata.org/wiki/Q124126744",
+   "es": {
+    "t": "Campeonato Mundial de Dardos de la PDC 2025",
+    "w": "Luke Littler (Reino Unido)",
+    "date": "3 de enero de 2025",
+    "x": "Clasificación HSR actual de dardos: Reino Unido, 1.ª (561,1 puntos sobre 1000).",
+    "sport": "Dardos"
+   },
+   "de": {
+    "t": "PDC World Darts Championship 2025",
+    "w": "Luke Littler (Vereinigtes Königreich)",
+    "date": "3. Januar 2025",
+    "x": "Aktuelle HSR-Rangliste Darts: Vereinigtes Königreich, 1. (561,1 Punkte von 1000).",
+    "sport": "Darts"
+   },
+   "pt": {
+    "t": "2025 PDC World Darts Championship",
+    "w": "Luke Littler (Reino Unido)",
+    "date": "3 de janeiro de 2025",
+    "x": "Classificação HSR atual de dardos: Reino Unido, 1.ª (561,1 pontos em 1000).",
+    "sport": "Dardos"
+   },
+   "it": {
+    "t": "Campionato del mondo PDC 2025",
+    "w": "Luke Littler (Regno Unito)",
+    "date": "3 gennaio 2025",
+    "x": "Classifica HSR attuale – freccette: Regno Unito, 1ª (561,1 punti su 1000).",
+    "sport": "Freccette"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-03/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en voile dans le classement HSR ?\nA) Italie B) Israël C) France D) Pays-Bas\nRéponse : https://holosportranking.com/jour/2027-01-03/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-03/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in sailing in the HSR ranking?\nA) Italy B) Israel C) France D) Netherlands\nAnswer: https://holosportranking.com/en/jour/2027-01-03/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-03/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en vela en la clasificación HSR?\nA) Italia B) Israel C) Francia D) Países Bajos\nRespuesta: https://holosportranking.com/es/jour/2027-01-03/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-03/defi/",
+    "bsky": "Die Frage des Tages HSR: Segeln: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Italien B) Israel C) Frankreich D) Niederlande\nAntwort: https://holosportranking.com/de/jour/2027-01-03/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-03/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em vela na classificação HSR?\nA) Itália B) Israel C) França D) Países Baixos\nResposta: https://holosportranking.com/pt/jour/2027-01-03/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-03/defi/",
+    "bsky": "La sfida del giorno HSR: Vela: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Italia B) Israele C) Francia D) Paesi Bassi\nRisposta: https://holosportranking.com/it/jour/2027-01-03/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-03/cejour/",
+    "bsky": "Ce jour-là, le 3 janvier 2025 : Championnat du monde de fléchettes 2025. Vainqueur : Luke Littler (Royaume-Uni).\nhttps://holosportranking.com/jour/2027-01-03/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-03/cejour/",
+    "bsky": "On this day, 3 January 2025: 2025 PDC World Darts Championship. Winner: Luke Littler (United Kingdom).\nhttps://holosportranking.com/en/jour/2027-01-03/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-03/cejour/",
+    "bsky": "Un día como hoy, el 3 de enero de 2025: Campeonato Mundial de Dardos de la PDC 2025. Ganador: Luke Littler (Reino Unido).\nhttps://holosportranking.com/es/jour/2027-01-03/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-03/cejour/",
+    "bsky": "An diesem Tag, 3. Januar 2025: PDC World Darts Championship 2025. Sieger: Luke Littler (Vereinigtes Königreich).\nhttps://holosportranking.com/de/jour/2027-01-03/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-03/cejour/",
+    "bsky": "Neste dia, 3 de janeiro de 2025: 2025 PDC World Darts Championship. Vencedor: Luke Littler (Reino Unido).\nhttps://holosportranking.com/pt/jour/2027-01-03/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-03/cejour/",
+    "bsky": "Accadde oggi, 3 gennaio 2025: Campionato del mondo PDC 2025. Vincitore: Luke Littler (Regno Unito).\nhttps://holosportranking.com/it/jour/2027-01-03/cejour/"
    }
   }
  }

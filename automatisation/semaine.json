@@ -1,5 +1,398 @@
 [
  {
+  "id": "2026-11-30",
+  "publie": "2026-11-30",
+  "du": "2026-11-30",
+  "au": "2026-12-06",
+  "chiffre": {
+   "v": "690",
+   "fr": {
+    "t": "points d'indice : la Nouvelle-Zélande, 1re en efficience démographique",
+    "x": "Avec 5,3 millions d'habitants, la Nouvelle-Zélande est 1re de l'efficience démographique de HSR, avec un indice de 690,5 (100 = le score attendu pour sa population). Son score réel, 1 331,7 points, vaut près de sept fois ce score attendu (192,8), alors qu'elle n'est que 17e du classement sportif. Le cricket (21,1 % de son score), le rugby (14,8 %) et le sauvetage sportif (10,4 %) en sont les premières sources. Les 147,8 points qu'elle tient des championnats du monde de sauvetage sportif par équipes nationales sont remis en jeu à Gqeberha (Afrique du Sud) du 2 au 6 décembre. L'Australie (614,7) et la Slovénie (595,8) complètent le podium."
+   },
+   "en": {
+    "t": "index points: New Zealand, 1st in demographic efficiency",
+    "x": "With 5.3 million inhabitants, New Zealand is 1st in HSR's demographic efficiency, with an index of 690.5 (100 = the score expected for its population). Its actual score, 1,331.7 points, is almost seven times that expected score (192.8), even though it is only 17th in the sporting ranking. Cricket (21.1% of its score), rugby (14.8%) and lifesaving (10.4%) are its largest sources. The 147.8 points it holds from the Lifesaving World Championships national team events are back at stake in Gqeberha (South Africa) from 2 to 6 December. Australia (614.7) and Slovenia (595.8) complete the podium."
+   },
+   "es": {
+    "t": "puntos de índice: Nueva Zelanda, 1.ª en eficiencia demográfica",
+    "x": "Con 5,3 millones de habitantes, Nueva Zelanda es 1.ª en la eficiencia demográfica de HSR, con un índice de 690,5 (100 = la puntuación esperada para su población). Su puntuación real, 1.331,7 puntos, es casi siete veces esa puntuación esperada (192,8), aunque solo es 17.ª en la clasificación deportiva. El críquet (21,1 % de su puntuación), el rugby (14,8 %) y el salvamento (10,4 %) son sus principales fuentes. Los 147,8 puntos que obtiene de las pruebas de selecciones nacionales de los Campeonatos del Mundo de salvamento vuelven a estar en juego en Gqeberha (Sudáfrica) del 2 al 6 de diciembre. Australia (614,7) y Eslovenia (595,8) completan el podio."
+   },
+   "de": {
+    "t": "Indexpunkte: Neuseeland, Erster der demografischen Effizienz",
+    "x": "Mit 5,3 Millionen Einwohnern ist Neuseeland Erster der demografischen Effizienz von HSR, mit einem Index von 690,5 (100 = die für seine Bevölkerung erwartete Punktzahl). Seine tatsächliche Punktzahl, 1.331,7 Punkte, ist fast siebenmal so hoch wie diese erwartete Punktzahl (192,8), obwohl es in der Sportrangliste nur 17. ist. Cricket (21,1 % seiner Punktzahl), Rugby (14,8 %) und Rettungsschwimmen (10,4 %) sind seine größten Quellen. Die 147,8 Punkte aus den Nationalmannschaftswettbewerben der Weltmeisterschaften im Rettungsschwimmen stehen vom 2. bis 6. Dezember in Gqeberha (Südafrika) erneut auf dem Spiel. Australien (614,7) und Slowenien (595,8) komplettieren das Podium."
+   },
+   "pt": {
+    "t": "pontos de índice: a Nova Zelândia, 1.ª em eficiência demográfica",
+    "x": "Com 5,3 milhões de habitantes, a Nova Zelândia é 1.ª na eficiência demográfica da HSR, com um índice de 690,5 (100 = a pontuação esperada para sua população). Sua pontuação real, 1.331,7 pontos, é quase sete vezes essa pontuação esperada (192,8), embora seja apenas 17.ª na classificação esportiva. O críquete (21,1% de sua pontuação), o rúgbi (14,8%) e o salvamento aquático (10,4%) são suas principais fontes. Os 147,8 pontos que ela detém das provas de seleções nacionais dos Campeonatos Mundiais de salvamento aquático voltam a estar em jogo em Gqeberha (África do Sul) de 2 a 6 de dezembro. A Austrália (614,7) e a Eslovênia (595,8) completam o pódio."
+   },
+   "it": {
+    "t": "punti di indice: la Nuova Zelanda, 1ª per efficienza demografica",
+    "x": "Con 5,3 milioni di abitanti, la Nuova Zelanda è 1ª nell'efficienza demografica di HSR, con un indice di 690,5 (100 = il punteggio atteso per la sua popolazione). Il suo punteggio reale, 1.331,7 punti, è quasi sette volte questo punteggio atteso (192,8), anche se è solo 17ª nella classifica sportiva. Il cricket (21,1% del suo punteggio), il rugby (14,8%) e il salvamento (10,4%) ne sono le fonti principali. I 147,8 punti che detiene grazie alle gare delle squadre nazionali dei Campionati del mondo di salvamento tornano in palio a Gqeberha (Sudafrica) dal 2 al 6 dicembre. Australia (614,7) e Slovenia (595,8) completano il podio."
+   },
+   "lien": "#efficience",
+   "lien_fr": "Voir les efficiences économique et démographique",
+   "lien_en": "See economic and demographic efficiency",
+   "lien_es": "Ver las eficiencias económica y demográfica",
+   "lien_de": "Wirtschaftliche und demografische Effizienz ansehen",
+   "lien_pt": "Ver as eficiências econômica e demográfica",
+   "lien_it": "Vedi le efficienze economica e demografica",
+   "sources": [
+    {
+     "fr": "HSR, édition de novembre 2026 (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "en": "HSR, November 2026 edition (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "es": "HSR, edición de noviembre de 2026 (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "de": "HSR, Ausgabe November 2026 (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "pt": "HSR, edição de novembro de 2026 (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "it": "HSR, edizione di novembre 2026 (efficience_demographique.csv, classement_nations.csv, competitions.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    },
+    {
+     "fr": "Programme des championnats du monde 2026 (sous réserve de modification) : ILS",
+     "en": "2026 World Championships programme (subject to change): ILS",
+     "es": "Programa de los Campeonatos del Mundo 2026 (sujeto a cambios): ILS",
+     "de": "Programm der Weltmeisterschaften 2026 (Änderungen vorbehalten): ILS",
+     "pt": "Programa dos Campeonatos Mundiais de 2026 (sujeito a alterações): ILS",
+     "it": "Programma dei Campionati del mondo 2026 (soggetto a modifiche): ILS",
+     "u": "https://www.ilsf.org/wp-content/uploads/2025/10/Overall-Programme-V5-PDF.pdf"
+    }
+   ]
+  },
+  "agenda": [
+   {
+    "debut": "2026-12-02",
+    "fin": "2026-12-06",
+    "c": "SAU-WC",
+    "fr": {
+     "nom": "Championnats du monde de sauvetage sportif, équipes nationales",
+     "sport": "Sauvetage sportif",
+     "lieu": "Gqeberha (Afrique du Sud)",
+     "x": "Les épreuves des équipes nationales open s'ouvrent le mercredi 2 décembre par la SERC (intervention de secours simulée) à la piscine de Newton Park ; suivent deux journées de piscine les 3 et 4 décembre, puis deux journées en mer à King's Beach les 5 et 6 décembre (programme sous réserve de modification). Dans HSR, cette compétition pèse 800 des 1000 points de la fédération internationale (ILSF) : l'édition 2024 les répartit aujourd'hui entre l'Italie (225,9), la Nouvelle-Zélande (147,8), l'Allemagne (147,2), l'Australie (126,4) et cinq autres nations. L'Australie défend le titre open gagné à domicile en 2024. Sans ces points, elle passerait de la 4e à la 5e place de la performance réelle, et la Nouvelle-Zélande reculerait de la 17e à la 19e place du classement sportif. L'édition 2026 devrait remplacer celle de 2024 dans l'édition de décembre."
+    },
+    "en": {
+     "nom": "Lifesaving World Championships, national teams",
+     "sport": "Lifesaving",
+     "lieu": "Gqeberha (South Africa)",
+     "x": "The open national team events start on Wednesday 2 December with the SERC (simulated emergency response) at Newton Park Pool; two pool days follow on 3 and 4 December, then two ocean days at King's Beach on 5 and 6 December (programme subject to change). In HSR, this competition carries 800 of the international federation's (ILSF) 1,000 points: the 2024 edition currently shares them between Italy (225.9), New Zealand (147.8), Germany (147.2), Australia (126.4) and five other nations. Australia defends the Open title won at home in 2024. Without those points, it would drop from 4th to 5th in overall performance, and New Zealand would fall from 17th to 19th in the sporting ranking. The 2026 edition should replace the 2024 one in the December edition."
+    },
+    "es": {
+     "nom": "Campeonatos del Mundo de salvamento, selecciones nacionales",
+     "sport": "Salvamento",
+     "lieu": "Gqeberha (Sudáfrica)",
+     "x": "Las pruebas de selecciones nacionales open empiezan el miércoles 2 de diciembre con la SERC (respuesta a una emergencia simulada) en la piscina de Newton Park; siguen dos jornadas de piscina el 3 y el 4 de diciembre y dos jornadas en el mar en King's Beach el 5 y el 6 (programa sujeto a cambios). En HSR, esta competición pesa 800 de los 1000 puntos de la federación internacional (ILSF): la edición de 2024 los reparte hoy entre Italia (225,9), Nueva Zelanda (147,8), Alemania (147,2), Australia (126,4) y otras cinco naciones. Australia defiende el título open ganado en casa en 2024. Sin esos puntos, pasaría del 4.º al 5.º puesto del rendimiento real, y Nueva Zelanda caería del 17.º al 19.º puesto de la clasificación deportiva. La edición 2026 debería sustituir a la de 2024 en la edición de diciembre."
+    },
+    "de": {
+     "nom": "Weltmeisterschaften im Rettungsschwimmen, Nationalmannschaften",
+     "sport": "Rettungsschwimmen",
+     "lieu": "Gqeberha (Südafrika)",
+     "x": "Die offenen Nationalmannschaftswettbewerbe beginnen am Mittwoch, dem 2. Dezember, mit dem SERC (simulierter Rettungseinsatz) im Newton Park Pool; es folgen zwei Beckentage am 3. und 4. Dezember und zwei Tage im Meer am King's Beach am 5. und 6. Dezember (Programm unter Vorbehalt). In HSR macht dieser Wettbewerb 800 der 1000 Punkte des internationalen Verbands (ILSF) aus: Die Ausgabe 2024 verteilt sie derzeit auf Italien (225,9), Neuseeland (147,8), Deutschland (147,2), Australien (126,4) und fünf weitere Nationen. Australien verteidigt den 2024 im eigenen Land gewonnenen Open-Titel. Ohne diese Punkte fiele es in der tatsächlichen Leistung vom 4. auf den 5. Platz, und Neuseeland würde in der Sportrangliste von Platz 17 auf 19 zurückfallen. Die Ausgabe 2026 dürfte in der Dezember-Ausgabe die von 2024 ersetzen."
+    },
+    "pt": {
+     "nom": "Campeonatos Mundiais de salvamento aquático, seleções nacionais",
+     "sport": "Salvamento aquático",
+     "lieu": "Gqeberha (África do Sul)",
+     "x": "As provas de seleções nacionais open começam na quarta-feira, 2 de dezembro, com a SERC (resposta a uma emergência simulada) na piscina de Newton Park; seguem-se dois dias de piscina em 3 e 4 de dezembro e dois dias no mar em King's Beach em 5 e 6 de dezembro (programação sujeita a alterações). Na HSR, esta competição vale 800 dos 1000 pontos da federação internacional (ILSF): a edição de 2024 os divide hoje entre a Itália (225,9), a Nova Zelândia (147,8), a Alemanha (147,2), a Austrália (126,4) e outras cinco nações. A Austrália defende o título open conquistado em casa em 2024. Sem esses pontos, passaria do 4.º para o 5.º lugar no desempenho real, e a Nova Zelândia cairia do 17.º para o 19.º lugar na classificação esportiva. A edição de 2026 deve substituir a de 2024 na edição de dezembro."
+    },
+    "it": {
+     "nom": "Campionati del mondo di salvamento, squadre nazionali",
+     "sport": "Salvamento",
+     "lieu": "Gqeberha (Sudafrica)",
+     "x": "Le gare open delle squadre nazionali si aprono mercoledì 2 dicembre con la SERC (intervento di soccorso simulato) alla piscina di Newton Park; seguono due giornate in piscina il 3 e 4 dicembre e due giornate in mare a King's Beach il 5 e 6 dicembre (programma soggetto a modifiche). In HSR questa competizione vale 800 dei 1000 punti della federazione internazionale (ILSF): l'edizione 2024 li divide oggi tra Italia (225,9), Nuova Zelanda (147,8), Germania (147,2), Australia (126,4) e altre cinque nazioni. L'Australia difende il titolo open vinto in casa nel 2024. Senza questi punti passerebbe dal 4º al 5º posto della performance reale, e la Nuova Zelanda scenderebbe dal 17º al 19º posto della classifica sportiva. L'edizione 2026 dovrebbe sostituire quella del 2024 nell'edizione di dicembre."
+    },
+    "sources": [
+     {
+      "fr": "Programme des championnats du monde 2026 (sous réserve de modification) : ILS",
+      "en": "2026 World Championships programme (subject to change): ILS",
+      "es": "Programa de los Campeonatos del Mundo 2026 (sujeto a cambios): ILS",
+      "de": "Programm der Weltmeisterschaften 2026 (Änderungen vorbehalten): ILS",
+      "pt": "Programa dos Campeonatos Mundiais de 2026 (sujeito a alterações): ILS",
+      "it": "Programma dei Campionati del mondo 2026 (soggetto a modifiche): ILS",
+      "u": "https://www.ilsf.org/wp-content/uploads/2025/10/Overall-Programme-V5-PDF.pdf"
+     },
+     {
+      "fr": "Fiche de la compétition : ILS",
+      "en": "Competition page: ILS",
+      "es": "Ficha de la competición: ILS",
+      "de": "Wettbewerbsseite: ILS",
+      "pt": "Página da competição: ILS",
+      "it": "Scheda della competizione: ILS",
+      "u": "https://sport.ilsf.org/competitions/2026-lifesaving-world-championships-2026"
+     },
+     {
+      "fr": "Équipe d'Australie et titre 2024 : Royal Life Saving Australia (13 août 2026)",
+      "en": "Australian team and 2024 title: Royal Life Saving Australia (13 August 2026)",
+      "es": "Equipo de Australia y título de 2024: Royal Life Saving Australia (13 de agosto de 2026)",
+      "de": "Australisches Team und Titel 2024: Royal Life Saving Australia (13. August 2026)",
+      "pt": "Equipe da Austrália e título de 2024: Royal Life Saving Australia (13 de agosto de 2026)",
+      "it": "Squadra australiana e titolo 2024: Royal Life Saving Australia (13 agosto 2026)",
+      "u": "https://www.royallifesaving.com.au/about/news-and-updates/news/2026/august/australian-life-saving-team-named-for-2026-world-championships"
+     }
+    ],
+    "fed": "ILSF",
+    "pts": 800.0,
+    "tenant": [
+     "Italie"
+    ]
+   }
+  ],
+  "ensuite": [
+   {
+    "debut": "2026-12-11",
+    "fin": "2027-01-03",
+    "c": "DARH-WC",
+    "fr": {
+     "nom": "Championnat du monde PDC de fléchettes",
+     "sport": "Fléchettes",
+     "lieu": "Londres (Royaume-Uni)"
+    },
+    "en": {
+     "nom": "PDC World Darts Championship",
+     "sport": "Darts",
+     "lieu": "London (United Kingdom)"
+    },
+    "sources": [
+     {
+      "fr": "LiveScore",
+      "en": "LiveScore",
+      "es": "LiveScore",
+      "de": "LiveScore",
+      "pt": "LiveScore",
+      "it": "LiveScore",
+      "u": "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/"
+     },
+     {
+      "fr": "Sky Sports",
+      "en": "Sky Sports",
+      "es": "Sky Sports",
+      "de": "Sky Sports",
+      "pt": "Sky Sports",
+      "it": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time"
+     }
+    ],
+    "es": {
+     "nom": "Campeonato del Mundo PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)"
+    },
+    "de": {
+     "nom": "PDC-Darts-Weltmeisterschaft",
+     "sport": "Darts",
+     "lieu": "London (Vereinigtes Königreich)"
+    },
+    "pt": {
+     "nom": "Campeonato Mundial PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)"
+    },
+    "it": {
+     "nom": "Campionato del mondo PDC di freccette",
+     "sport": "Freccette",
+     "lieu": "Londra (Regno Unito)"
+    },
+    "fed": "WDF",
+    "pts": 250.0,
+    "tenant": [
+     "Royaume-Uni"
+    ]
+   },
+   {
+    "debut": "2026-12-14",
+    "fin": "2026-12-19",
+    "c": "SQH-WT",
+    "c2": "SQF-WT",
+    "fr": {
+     "nom": "Championnats du monde de squash par équipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corée du Sud)"
+    },
+    "en": {
+     "nom": "World Team Squash Championships",
+     "sport": "Squash",
+     "lieu": "Cheongju (South Korea)"
+    },
+    "sources": [
+     {
+      "fr": "US Squash",
+      "en": "US Squash",
+      "es": "US Squash",
+      "de": "US Squash",
+      "pt": "US Squash",
+      "it": "US Squash",
+      "u": "https://teamusasquash.com/wp-content/uploads/2026/01/2026-Mens-and-Womens-World-Team-Chamionships.pdf"
+     },
+     {
+      "fr": "Squash Mad",
+      "en": "Squash Mad",
+      "es": "Squash Mad",
+      "de": "Squash Mad",
+      "pt": "Squash Mad",
+      "it": "Squash Mad",
+      "u": "https://squashmad.com/breaking-news/korea-to-host-world-squash-team-championships"
+     }
+    ],
+    "es": {
+     "nom": "Campeonatos del Mundo de squash por equipos",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sur)"
+    },
+    "de": {
+     "nom": "Squash-Mannschaftsweltmeisterschaften",
+     "sport": "Squash",
+     "lieu": "Cheongju (Südkorea)"
+    },
+    "pt": {
+     "nom": "Campeonatos Mundiais de squash por equipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Coreia do Sul)"
+    },
+    "it": {
+     "nom": "Campionati del mondo di squash a squadre",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sud)"
+    },
+    "fed": "World Squash",
+    "pts": 400.0,
+    "tenant": [
+     "Égypte"
+    ]
+   }
+  ],
+  "duel": {
+   "a": "Australie",
+   "b": "Italie",
+   "fr": {
+    "x": "Du 2 au 6 décembre, les championnats du monde de sauvetage sportif par équipes nationales, à Gqeberha (Afrique du Sud), réunissent l'Australie, qui défend le titre open gagné en 2024 sur la Gold Coast, et l'Italie, nation qui détient le plus de points de sauvetage sportif dans HSR. Au classement sportif, l'Italie devance l'Australie (7e contre 8e ; 3 595 points de score contre 3 123) et marque plus qu'elle dans 34 sports, contre 20. Mais l'Australie est 4e de la performance réelle, devant l'Italie (6e), grâce à son efficience démographique (2e contre 10e). Son avance vient du cricket, du surf, des sports aquatiques, du basketball, du skateboard et du roller ; l'Italie reprend l'avantage en volleyball, en moto, en tennis, dans les sports de boules et en cyclisme."
+   },
+   "en": {
+    "x": "From 2 to 6 December, the Lifesaving World Championships national team events in Gqeberha (South Africa) bring together Australia, defending the Open title won on the Gold Coast in 2024, and Italy, the nation holding the most lifesaving points in HSR. In the sporting ranking, Italy is ahead of Australia (7th against 8th; 3,595 score points against 3,123) and scores more than Australia in 34 sports, against 20. But Australia is 4th in overall performance, ahead of Italy (6th), thanks to its demographic efficiency (2nd against 10th). Its lead comes from cricket, surfing, aquatics, basketball and skateboarding; Italy takes the upper hand in volleyball, motorcycling, tennis, boules sports and cycling."
+   },
+   "es": {
+    "x": "Del 2 al 6 de diciembre, las pruebas de selecciones nacionales de los Campeonatos del Mundo de salvamento, en Gqeberha (Sudáfrica), reúnen a Australia, que defiende el título open ganado en 2024 en la Gold Coast, y a Italia, la nación con más puntos de salvamento en HSR. En la clasificación deportiva, Italia supera a Australia (7.ª frente a 8.ª; 3.595 puntos de puntuación frente a 3.123) y suma más que ella en 34 deportes, frente a 20. Pero Australia es 4.ª del rendimiento real, por delante de Italia (6.ª), gracias a su eficiencia demográfica (2.ª frente a 10.ª). Su ventaja viene del críquet, el surf, los deportes acuáticos, el baloncesto y el skateboard; Italia toma la delantera en voleibol, motociclismo, tenis, deportes de bolas y ciclismo."
+   },
+   "de": {
+    "x": "Vom 2. bis 6. Dezember treffen bei den Nationalmannschaftswettbewerben der Weltmeisterschaften im Rettungsschwimmen in Gqeberha (Südafrika) Australien, das den 2024 an der Gold Coast gewonnenen Open-Titel verteidigt, und Italien aufeinander, die Nation mit den meisten Punkten im Rettungsschwimmen in HSR. In der Sportrangliste liegt Italien vor Australien (7. gegenüber 8.; 3.595 Punkte gegenüber 3.123) und punktet in 34 Sportarten stärker, gegenüber 20. Doch Australien ist 4. der tatsächlichen Leistung, vor Italien (6.), dank seiner demografischen Effizienz (2. gegenüber 10.). Sein Vorsprung kommt aus Cricket, Surfen, Wassersport, Basketball und Skateboarding; Italien liegt im Volleyball, Motorradsport, Tennis, Kugelsport und Radsport vorn."
+   },
+   "pt": {
+    "x": "De 2 a 6 de dezembro, as provas de seleções nacionais dos Campeonatos Mundiais de salvamento aquático, em Gqeberha (África do Sul), reúnem a Austrália, que defende o título open conquistado em 2024 na Gold Coast, e a Itália, a nação com mais pontos de salvamento aquático na HSR. Na classificação esportiva, a Itália está à frente da Austrália (7.ª contra 8.ª; 3.595 pontos de pontuação contra 3.123) e pontua mais que ela em 34 esportes, contra 20. Mas a Austrália é 4.ª no desempenho real, à frente da Itália (6.ª), graças à sua eficiência demográfica (2.ª contra 10.ª). Sua vantagem vem do críquete, do surfe, dos esportes aquáticos, do basquete e do skate; a Itália leva a melhor no vôlei, no motociclismo, no tênis, nos esportes de bocha e no ciclismo."
+   },
+   "it": {
+    "x": "Dal 2 al 6 dicembre, le gare delle squadre nazionali dei Campionati del mondo di salvamento, a Gqeberha (Sudafrica), mettono di fronte l'Australia, che difende il titolo open vinto nel 2024 sulla Gold Coast, e l'Italia, la nazione con più punti di salvamento in HSR. Nella classifica sportiva l'Italia precede l'Australia (7ª contro 8ª; 3.595 punti di punteggio contro 3.123) e fa più punti in 34 sport, contro 20. Ma l'Australia è 4ª nella performance reale, davanti all'Italia (6ª), grazie alla sua efficienza demografica (2ª contro 10ª). Il suo vantaggio viene da cricket, surf, sport acquatici, basket e skateboard; l'Italia torna avanti in pallavolo, motociclismo, tennis, sport di bocce e ciclismo."
+   },
+   "sources": [
+    {
+     "fr": "Équipe d'Australie et titre 2024 : Royal Life Saving Australia (13 août 2026)",
+     "en": "Australian team and 2024 title: Royal Life Saving Australia (13 August 2026)",
+     "es": "Equipo de Australia y título de 2024: Royal Life Saving Australia (13 de agosto de 2026)",
+     "de": "Australisches Team und Titel 2024: Royal Life Saving Australia (13. August 2026)",
+     "pt": "Equipe da Austrália e título de 2024: Royal Life Saving Australia (13 de agosto de 2026)",
+     "it": "Squadra australiana e titolo 2024: Royal Life Saving Australia (13 agosto 2026)",
+     "u": "https://www.royallifesaving.com.au/about/news-and-updates/news/2026/august/australian-life-saving-team-named-for-2026-world-championships"
+    },
+    {
+     "fr": "HSR, édition de novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "en": "HSR, November 2026 edition (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "es": "HSR, edición de noviembre de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "de": "HSR, Ausgabe November 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "pt": "HSR, edição de novembro de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "it": "HSR, edizione di novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    }
+   ],
+   "ia": {
+    "pr": 4,
+    "pri": 95.6,
+    "s": 8,
+    "sc": 3123,
+    "ee": 12,
+    "ed": 2,
+    "rf": 9,
+    "rh": 8,
+    "nf": 37,
+    "lead": 1
+   },
+   "ib": {
+    "pr": 6,
+    "pri": 95.24,
+    "s": 7,
+    "sc": 3594.9,
+    "ee": 8,
+    "ed": 10,
+    "rf": 6,
+    "rh": 7,
+    "nf": 46,
+    "lead": 3
+   },
+   "wa": 20,
+   "wb": 34,
+   "eq": 1,
+   "fa": [
+    {
+     "f": "ICC",
+     "pa": 150.9,
+     "pb": 0,
+     "ds": 277.8
+    },
+    {
+     "f": "ISA",
+     "pa": 203.9,
+     "pb": 0,
+     "ds": 199.8
+    },
+    {
+     "f": "World Aquatics",
+     "pa": 135.9,
+     "pb": 50.8,
+     "ds": 188.5
+    },
+    {
+     "f": "FIBA",
+     "pa": 67.2,
+     "pb": 21.3,
+     "ds": 165.8
+    },
+    {
+     "f": "World Skate",
+     "pa": 109.7,
+     "pb": 0,
+     "ds": 141.3
+    }
+   ],
+   "fb": [
+    {
+     "f": "FIVB",
+     "pa": 10.1,
+     "pb": 89.3,
+     "ds": 228.2
+    },
+    {
+     "f": "FIM",
+     "pa": 17.9,
+     "pb": 300,
+     "ds": 216.7
+    },
+    {
+     "f": "ITF",
+     "pa": 49.0,
+     "pb": 129.6,
+     "ds": 179.0
+    },
+    {
+     "f": "WPBF",
+     "pa": 0,
+     "pb": 166.7,
+     "ds": 172.7
+    },
+    {
+     "f": "UCI",
+     "pa": 49.5,
+     "pb": 114.8,
+     "ds": 154.9
+    }
+   ]
+  }
+ },
+ {
   "id": "2026-11-23",
   "publie": "2026-11-23",
   "du": "2026-11-23",
