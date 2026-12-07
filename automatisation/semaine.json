@@ -1,5 +1,501 @@
 [
  {
+  "id": "2026-12-07",
+  "publie": "2026-12-07",
+  "du": "2026-12-07",
+  "au": "2026-12-13",
+  "chiffre": {
+   "v": "85 %",
+   "fr": {
+    "t": "des points des fléchettes sont détenus par le Royaume-Uni et les Pays-Bas",
+    "x": "Dans HSR, 13 nations marquent des points à la fédération des fléchettes (WDF), mais deux en concentrent 85,1 % : le Royaume-Uni (561,1 points sur 1 000, soit 56,1 %) et les Pays-Bas (290,4 points, soit 29,0 %). Suivent l'Allemagne, l'Irlande et la Lettonie (21,2 points chacune), puis huit nations à 10,6 points ; les États-Unis sont la seule nation hors d'Europe à marquer. Pondérées par le poids de la fédération (0,53), les fléchettes apportent 299,2 points de score au Royaume-Uni, soit 6,9 % de son score (4 358 points). Le championnat du monde PDC, qui s'ouvre le 11 décembre à Londres, remet une partie de ces points en jeu."
+   },
+   "en": {
+    "t": "of darts points are held by the United Kingdom and the Netherlands",
+    "x": "In HSR, 13 nations score points in the darts federation (WDF), but two hold 85.1% of them: the United Kingdom (561.1 points out of 1,000, or 56.1%) and the Netherlands (290.4 points, or 29.0%). Germany, Ireland and Latvia follow (21.2 points each), then eight nations on 10.6 points; the United States is the only nation outside Europe to score. Weighted by the federation's weight (0.53), darts bring the United Kingdom 299.2 score points, or 6.9% of its score (4,358 points). The PDC World Championship, which opens in London on 11 December, puts part of these points back at stake."
+   },
+   "es": {
+    "t": "de los puntos de dardos están en manos del Reino Unido y los Países Bajos",
+    "x": "En HSR, 13 naciones suman puntos en la federación de dardos (WDF), pero dos concentran el 85,1 %: el Reino Unido (561,1 puntos de 1.000, es decir, el 56,1 %) y los Países Bajos (290,4 puntos, el 29,0 %). Les siguen Alemania, Irlanda y Letonia (21,2 puntos cada una) y después ocho naciones con 10,6 puntos; Estados Unidos es la única nación fuera de Europa que puntúa. Ponderados por el peso de la federación (0,53), los dardos aportan 299,2 puntos de puntuación al Reino Unido, el 6,9 % de su puntuación (4.358 puntos). El Campeonato del Mundo PDC, que arranca el 11 de diciembre en Londres, vuelve a poner en juego parte de estos puntos."
+   },
+   "de": {
+    "t": "der Darts-Punkte halten das Vereinigte Königreich und die Niederlande",
+    "x": "In HSR punkten 13 Nationen beim Darts-Verband (WDF), doch zwei vereinen 85,1 % der Punkte auf sich: das Vereinigte Königreich (561,1 von 1.000 Punkten, also 56,1 %) und die Niederlande (290,4 Punkte, also 29,0 %). Es folgen Deutschland, Irland und Lettland (je 21,2 Punkte), dann acht Nationen mit 10,6 Punkten; die Vereinigten Staaten sind die einzige Nation außerhalb Europas, die punktet. Gewichtet mit dem Gewicht des Verbands (0,53) bringt Darts dem Vereinigten Königreich 299,2 Punkte ein, 6,9 % seiner Punktzahl (4.358 Punkte). Die PDC-Weltmeisterschaft, die am 11. Dezember in London beginnt, stellt einen Teil dieser Punkte erneut zur Disposition."
+   },
+   "pt": {
+    "t": "dos pontos de dardos estão com o Reino Unido e os Países Baixos",
+    "x": "Na HSR, 13 nações pontuam na federação de dardos (WDF), mas duas concentram 85,1% dos pontos: o Reino Unido (561,1 pontos de 1.000, ou seja, 56,1%) e os Países Baixos (290,4 pontos, ou seja, 29,0%). Seguem-se a Alemanha, a Irlanda e a Letônia (21,2 pontos cada) e depois oito nações com 10,6 pontos; os Estados Unidos são a única nação fora da Europa a pontuar. Ponderados pelo peso da federação (0,53), os dardos rendem ao Reino Unido 299,2 pontos de pontuação, ou seja, 6,9% de sua pontuação (4.358 pontos). O Campeonato Mundial PDC, que começa em 11 de dezembro em Londres, volta a colocar parte desses pontos em jogo."
+   },
+   "it": {
+    "t": "dei punti delle freccette sono di Regno Unito e Paesi Bassi",
+    "x": "In HSR, 13 nazioni fanno punti nella federazione delle freccette (WDF), ma due ne concentrano l'85,1%: il Regno Unito (561,1 punti su 1.000, cioè il 56,1%) e i Paesi Bassi (290,4 punti, cioè il 29,0%). Seguono Germania, Irlanda e Lettonia (21,2 punti ciascuna), poi otto nazioni a 10,6 punti; gli Stati Uniti sono l'unica nazione fuori dall'Europa a fare punti. Ponderate con il peso della federazione (0,53), le freccette portano al Regno Unito 299,2 punti di punteggio, cioè il 6,9% del suo punteggio (4.358 punti). Il Campionato del mondo PDC, che si apre l'11 dicembre a Londra, rimette in palio una parte di questi punti."
+   },
+   "lien": "#sports",
+   "lien_fr": "Voir le détail par sport",
+   "lien_en": "See the breakdown by sport",
+   "lien_es": "Ver el detalle por deporte",
+   "lien_de": "Details nach Sportart ansehen",
+   "lien_pt": "Ver o detalhe por esporte",
+   "lien_it": "Vedi il dettaglio per sport",
+   "sources": [
+    {
+     "fr": "HSR, édition de novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "en": "HSR, November 2026 edition (classement_nations.csv, resultats_competitions.csv)",
+     "es": "HSR, edición de noviembre de 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "de": "HSR, Ausgabe November 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "pt": "HSR, edição de novembro de 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "it": "HSR, edizione di novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    },
+    {
+     "fr": "Calendrier du championnat du monde PDC 2026-2027 : LiveScore",
+     "en": "2026/27 PDC World Championship schedule: LiveScore",
+     "es": "Calendario del Campeonato del Mundo PDC 2026-2027: LiveScore",
+     "de": "Spielplan der PDC-Weltmeisterschaft 2026/27: LiveScore",
+     "pt": "Calendário do Campeonato Mundial PDC 2026-2027: LiveScore",
+     "it": "Calendario del Campionato del mondo PDC 2026-2027: LiveScore",
+     "u": "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/"
+    }
+   ]
+  },
+  "agenda": [
+   {
+    "debut": "2026-12-11",
+    "fin": "2027-01-03",
+    "c": "DARH-WC",
+    "nations": [
+     "Royaume-Uni",
+     "Pays-Bas"
+    ],
+    "fr": {
+     "nom": "Championnat du monde PDC de fléchettes",
+     "sport": "Fléchettes",
+     "lieu": "Londres (Royaume-Uni)",
+     "x": "Le championnat du monde PDC, disputé par 128 joueurs, commence le vendredi 11 décembre à l'Alexandra Palace, dont le Great Hall l'accueille pour la première fois ; après une pause du 24 au 27 décembre, la finale se jouera le dimanche 3 janvier 2027. Dans HSR, l'édition 2026 rapporte aujourd'hui 257,4 points de la fédération des fléchettes (WDF) au Royaume-Uni, nation du tenant du titre, et 92,7 aux Pays-Bas, nation du finaliste battu 7-1 en janvier. La victoire vaut 91,9 points de la fédération, soit 49,0 points de score. Sans ces points, le Royaume-Uni garderait sa 4e place du classement sportif, et les Pays-Bas reculeraient de la 8e à la 9e place de la performance réelle. L'édition 2026-2027 devrait remplacer celle de 2026 une fois la finale jouée."
+    },
+    "en": {
+     "nom": "PDC World Darts Championship",
+     "sport": "Darts",
+     "lieu": "London (United Kingdom)",
+     "x": "The PDC World Championship, contested by 128 players, starts on Friday 11 December at Alexandra Palace, whose Great Hall hosts it for the first time; after a break from 24 to 27 December, the final will be played on Sunday 3 January 2027. In HSR, the 2026 edition currently gives 257.4 darts federation (WDF) points to the United Kingdom, nation of the defending champion, and 92.7 to the Netherlands, nation of the runner-up beaten 7-1 in January. Victory is worth 91.9 federation points, or 49.0 score points. Without those points, the United Kingdom would keep its 4th place in the sporting ranking, and the Netherlands would drop from 8th to 9th in overall performance. The 2026/27 edition should replace the 2026 one once the final has been played."
+    },
+    "es": {
+     "nom": "Campeonato del Mundo PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "El Campeonato del Mundo PDC, con 128 jugadores, empieza el viernes 11 de diciembre en el Alexandra Palace, cuyo Great Hall lo acoge por primera vez; tras una pausa del 24 al 27 de diciembre, la final se jugará el domingo 3 de enero de 2027. En HSR, la edición de 2026 da hoy 257,4 puntos de la federación de dardos (WDF) al Reino Unido, nación del vigente campeón, y 92,7 a los Países Bajos, nación del finalista derrotado por 7-1 en enero. La victoria vale 91,9 puntos de la federación, es decir, 49,0 puntos de puntuación. Sin esos puntos, el Reino Unido mantendría su 4.º puesto en la clasificación deportiva, y los Países Bajos bajarían del 8.º al 9.º puesto del rendimiento real. La edición 2026-2027 debería sustituir a la de 2026 una vez jugada la final."
+    },
+    "de": {
+     "nom": "PDC-Darts-Weltmeisterschaft",
+     "sport": "Darts",
+     "lieu": "London (Vereinigtes Königreich)",
+     "x": "Die PDC-Weltmeisterschaft mit 128 Spielern beginnt am Freitag, dem 11. Dezember, im Alexandra Palace, dessen Great Hall sie zum ersten Mal ausrichtet; nach einer Pause vom 24. bis 27. Dezember wird das Finale am Sonntag, dem 3. Januar 2027, gespielt. In HSR bringt die Ausgabe 2026 derzeit dem Vereinigten Königreich, der Nation des Titelverteidigers, 257,4 Punkte des Darts-Verbands (WDF) und den Niederlanden, der Nation des im Januar mit 1:7 unterlegenen Finalisten, 92,7 Punkte. Der Sieg ist 91,9 Verbandspunkte wert, also 49,0 Punkte. Ohne diese Punkte bliebe das Vereinigte Königreich 4. der Sportrangliste, und die Niederlande fielen in der tatsächlichen Leistung vom 8. auf den 9. Platz zurück. Die Ausgabe 2026/27 dürfte die von 2026 ersetzen, sobald das Finale gespielt ist."
+    },
+    "pt": {
+     "nom": "Campeonato Mundial PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "O Campeonato Mundial PDC, disputado por 128 jogadores, começa na sexta-feira, 11 de dezembro, no Alexandra Palace, cujo Great Hall o recebe pela primeira vez; depois de uma pausa de 24 a 27 de dezembro, a final será disputada no domingo, 3 de janeiro de 2027. Na HSR, a edição de 2026 dá hoje 257,4 pontos da federação de dardos (WDF) ao Reino Unido, nação do atual campeão, e 92,7 aos Países Baixos, nação do finalista derrotado por 7-1 em janeiro. A vitória vale 91,9 pontos da federação, ou seja, 49,0 pontos de pontuação. Sem esses pontos, o Reino Unido manteria o 4.º lugar na classificação esportiva, e os Países Baixos cairiam do 8.º para o 9.º lugar no desempenho real. A edição 2026-2027 deverá substituir a de 2026 assim que a final for disputada."
+    },
+    "it": {
+     "nom": "Campionato del mondo PDC di freccette",
+     "sport": "Freccette",
+     "lieu": "Londra (Regno Unito)",
+     "x": "Il Campionato del mondo PDC, con 128 giocatori, inizia venerdì 11 dicembre all'Alexandra Palace, la cui Great Hall lo ospita per la prima volta; dopo una pausa dal 24 al 27 dicembre, la finale si giocherà domenica 3 gennaio 2027. In HSR, l'edizione 2026 vale oggi 257,4 punti della federazione delle freccette (WDF) per il Regno Unito, nazione del campione in carica, e 92,7 per i Paesi Bassi, nazione del finalista battuto 7-1 a gennaio. La vittoria vale 91,9 punti della federazione, cioè 49,0 punti di punteggio. Senza questi punti, il Regno Unito manterrebbe il 4º posto nella classifica sportiva, mentre i Paesi Bassi scenderebbero dall'8º al 9º posto nella prestazione reale. L'edizione 2026-2027 dovrebbe sostituire quella del 2026 una volta giocata la finale."
+    },
+    "sources": [
+     {
+      "fr": "Calendrier du championnat du monde PDC 2026-2027 : LiveScore",
+      "en": "2026/27 PDC World Championship schedule: LiveScore",
+      "es": "Calendario del Campeonato del Mundo PDC 2026-2027: LiveScore",
+      "de": "Spielplan der PDC-Weltmeisterschaft 2026/27: LiveScore",
+      "pt": "Calendário do Campeonato Mundial PDC 2026-2027: LiveScore",
+      "it": "Calendario del Campionato del mondo PDC 2026-2027: LiveScore",
+      "u": "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/"
+     },
+     {
+      "fr": "Tirage au sort du championnat du monde : VAVEL (1er décembre 2026)",
+      "en": "World Championship draw: VAVEL (1 December 2026)",
+      "es": "Sorteo del Campeonato del Mundo: VAVEL (1 de diciembre de 2026)",
+      "de": "Auslosung der Weltmeisterschaft: VAVEL (1. Dezember 2026)",
+      "pt": "Sorteio do Campeonato Mundial: VAVEL (1 de dezembro de 2026)",
+      "it": "Sorteggio del Campionato del mondo: VAVEL (1 dicembre 2026)",
+      "u": "https://www.vavel.com/en/more-sport/2026/12/01/1281636-world-darts-championship-draw-james-wade-handed-beau-greaves-showdown.html"
+     },
+     {
+      "fr": "Tirage du premier tour : Flashscore",
+      "en": "First-round draw: Flashscore",
+      "es": "Sorteo de la primera ronda: Flashscore",
+      "de": "Auslosung der ersten Runde: Flashscore",
+      "pt": "Sorteio da primeira rodada: Flashscore",
+      "it": "Sorteggio del primo turno: Flashscore",
+      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-draw-littler-to-face-kist-in-first-round-at-ally-pally/ppQVxkLH/"
+     }
+    ],
+    "enjeux": {
+     "c": "DARH-WC",
+     "comp": "Championnat du monde PDC 2026 – hommes",
+     "f": "WDF",
+     "pts": 250,
+     "p1": 91.9,
+     "val": 49.0,
+     "w": 0.53,
+     "nations": [
+      {
+       "n": "Royaume-Uni",
+       "engage": true,
+       "pts": 257.4,
+       "s0": 4,
+       "p0": 2,
+       "s_win": 4,
+       "p_win": 2,
+       "s_zero": 4,
+       "p_zero": 2,
+       "ds_win": -87.7,
+       "ds_zero": -136.4
+      },
+      {
+       "n": "Pays-Bas",
+       "engage": true,
+       "pts": 92.7,
+       "s0": 11,
+       "p0": 8,
+       "s_win": 11,
+       "p_win": 8,
+       "s_zero": 11,
+       "p_zero": 9,
+       "ds_win": -0.4,
+       "ds_zero": -49.1
+      }
+     ]
+    },
+    "fed": "WDF",
+    "pts": 250.0,
+    "tenant": [
+     "Royaume-Uni"
+    ]
+   }
+  ],
+  "ensuite": [
+   {
+    "debut": "2026-12-14",
+    "fin": "2026-12-19",
+    "c": "SQH-WT",
+    "c2": "SQF-WT",
+    "fr": {
+     "nom": "Championnats du monde de squash par équipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corée du Sud)"
+    },
+    "en": {
+     "nom": "World Team Squash Championships",
+     "sport": "Squash",
+     "lieu": "Cheongju (South Korea)"
+    },
+    "sources": [
+     {
+      "fr": "Eyewitness News",
+      "en": "Eyewitness News",
+      "es": "Eyewitness News",
+      "de": "Eyewitness News",
+      "pt": "Eyewitness News",
+      "it": "Eyewitness News",
+      "u": "https://www.ewn.co.za/sa-squash-stars-ready-to-take-on-the-world-in-south-korea/"
+     },
+     {
+      "fr": "US Squash",
+      "en": "US Squash",
+      "es": "US Squash",
+      "de": "US Squash",
+      "pt": "US Squash",
+      "it": "US Squash",
+      "u": "https://teamusasquash.com/wp-content/uploads/2026/01/2026-Mens-and-Womens-World-Team-Chamionships.pdf"
+     },
+     {
+      "fr": "Squash Mad",
+      "en": "Squash Mad",
+      "es": "Squash Mad",
+      "de": "Squash Mad",
+      "pt": "Squash Mad",
+      "it": "Squash Mad",
+      "u": "https://squashmad.com/breaking-news/korea-to-host-world-squash-team-championships"
+     }
+    ],
+    "es": {
+     "nom": "Campeonatos del Mundo de squash por equipos",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sur)"
+    },
+    "de": {
+     "nom": "Squash-Mannschaftsweltmeisterschaften",
+     "sport": "Squash",
+     "lieu": "Cheongju (Südkorea)"
+    },
+    "pt": {
+     "nom": "Campeonatos Mundiais de squash por equipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Coreia do Sul)"
+    },
+    "it": {
+     "nom": "Campionati del mondo di squash a squadre",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sud)"
+    },
+    "fed": "World Squash",
+    "pts": 400.0,
+    "tenant": [
+     "Égypte"
+    ]
+   },
+   {
+    "debut": "2027-01-13",
+    "fin": "2027-01-31",
+    "c": "HBH-WC",
+    "fr": {
+     "nom": "Championnat du monde masculin de handball",
+     "sport": "Handball",
+     "lieu": "Allemagne (Munich, Stuttgart, Kiel, Magdebourg, Hanovre, Cologne)"
+    },
+    "en": {
+     "nom": "Men's Handball World Championship",
+     "sport": "Handball",
+     "lieu": "Germany (Munich, Stuttgart, Kiel, Magdeburg, Hanover, Cologne)"
+    },
+    "es": {
+     "nom": "Campeonato del Mundo masculino de balonmano",
+     "sport": "Balonmano",
+     "lieu": "Alemania (Múnich, Stuttgart, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "de": {
+     "nom": "Handball-Weltmeisterschaft der Männer",
+     "sport": "Handball",
+     "lieu": "Deutschland (München, Stuttgart, Kiel, Magdeburg, Hannover, Köln)"
+    },
+    "pt": {
+     "nom": "Campeonato Mundial masculino de handebol",
+     "sport": "Handebol",
+     "lieu": "Alemanha (Munique, Stuttgart, Kiel, Magdeburgo, Hanôver, Colônia)"
+    },
+    "it": {
+     "nom": "Campionato del mondo maschile di pallamano",
+     "sport": "Pallamano",
+     "lieu": "Germania (Monaco di Baviera, Stoccarda, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "sources": [
+     {
+      "fr": "IHF",
+      "en": "IHF",
+      "es": "IHF",
+      "de": "IHF",
+      "pt": "IHF",
+      "it": "IHF",
+      "u": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship"
+     }
+    ],
+    "fed": "IHF",
+    "pts": 250.0,
+    "tenant": [
+     "Danemark"
+    ]
+   },
+   {
+    "debut": "2027-01-17",
+    "fin": "2027-01-31",
+    "c": "TNSH-OPE",
+    "c2": "TNSF-OPE",
+    "fr": {
+     "nom": "Open d'Australie (tableau principal)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australie)"
+    },
+    "en": {
+     "nom": "Australian Open (main draw)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "es": {
+     "nom": "Abierto de Australia (cuadro principal)",
+     "sport": "Tenis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "de": {
+     "nom": "Australian Open (Hauptfeld)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australien)"
+    },
+    "pt": {
+     "nom": "Aberto da Austrália (chave principal)",
+     "sport": "Tênis",
+     "lieu": "Melbourne (Austrália)"
+    },
+    "it": {
+     "nom": "Australian Open (tabellone principale)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "sources": [
+     {
+      "fr": "Ministry of Sport",
+      "en": "Ministry of Sport",
+      "es": "Ministry of Sport",
+      "de": "Ministry of Sport",
+      "pt": "Ministry of Sport",
+      "it": "Ministry of Sport",
+      "u": "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/"
+     }
+    ],
+    "fed": "ITF",
+    "pts": 46.4,
+    "tenant": [
+     "Espagne",
+     "États-Unis"
+    ]
+   }
+  ],
+  "duel": {
+   "a": "Royaume-Uni",
+   "b": "Pays-Bas",
+   "fr": {
+    "x": "Du 11 décembre au 3 janvier, le championnat du monde PDC de fléchettes, à Londres, remet en jeu le titre conservé en janvier par le tenant anglais, vainqueur 7-1 du finaliste néerlandais. Dans l'ensemble, le Royaume-Uni mène nettement : 2e de la performance réelle contre 8e, 4e du classement sportif (4 358 points de score contre 2 400,5), il marque dans 46 fédérations contre 29 et devance les Pays-Bas dans 32 sports, contre 19. Son avance vient surtout du snooker, du golf, du triathlon, de l'équitation et du rugby. Les Pays-Bas reprennent l'avantage en cyclisme, en patinage, en hockey sur gazon, en korfball et en basketball, et sont mieux classés en efficience démographique (4e contre 8e). Chacune des deux nations est 1re mondiale dans 6 sports."
+   },
+   "en": {
+    "x": "From 11 December to 3 January, the PDC World Darts Championship in London puts back at stake the title retained in January by the English defending champion, who beat the Dutch runner-up 7-1. Overall, the United Kingdom leads clearly: 2nd in overall performance against 8th, 4th in the sporting ranking (4,358 score points against 2,400.5), it scores in 46 federations against 29 and is ahead of the Netherlands in 32 sports, against 19. Its lead comes mainly from snooker, golf, triathlon, equestrian sports and rugby. The Netherlands take the upper hand in cycling, skating, field hockey, korfball and basketball, and rank higher in demographic efficiency (4th against 8th). Each nation is world number one in 6 sports."
+   },
+   "es": {
+    "x": "Del 11 de diciembre al 3 de enero, el Campeonato del Mundo PDC de dardos, en Londres, vuelve a poner en juego el título que el vigente campeón inglés retuvo en enero al ganar 7-1 al finalista neerlandés. En conjunto, el Reino Unido manda con claridad: 2.º del rendimiento real frente al 8.º, 4.º de la clasificación deportiva (4.358 puntos de puntuación frente a 2.400,5), puntúa en 46 federaciones frente a 29 y supera a los Países Bajos en 32 deportes, frente a 19. Su ventaja viene sobre todo del snooker, el golf, el triatlón, la hípica y el rugby. Los Países Bajos toman la delantera en ciclismo, patinaje, hockey sobre hierba, korfball y baloncesto, y están mejor clasificados en eficiencia demográfica (4.º frente a 8.º). Cada una de las dos naciones es primera del mundo en 6 deportes."
+   },
+   "de": {
+    "x": "Vom 11. Dezember bis 3. Januar steht bei der PDC-Darts-Weltmeisterschaft in London der Titel erneut auf dem Spiel, den der englische Titelverteidiger im Januar mit einem 7:1 gegen den niederländischen Finalisten verteidigt hat. Insgesamt liegt das Vereinigte Königreich klar vorn: 2. der tatsächlichen Leistung gegenüber 8., 4. der Sportrangliste (4.358 Punkte gegenüber 2.400,5), es punktet in 46 Verbänden gegenüber 29 und liegt in 32 Sportarten vor den Niederlanden, gegenüber 19. Sein Vorsprung kommt vor allem aus Snooker, Golf, Triathlon, Pferdesport und Rugby. Die Niederlande liegen im Radsport, Eislauf, Feldhockey, Korfball und Basketball vorn und sind in der demografischen Effizienz besser platziert (4. gegenüber 8.). Jede der beiden Nationen ist in 6 Sportarten Weltbeste."
+   },
+   "pt": {
+    "x": "De 11 de dezembro a 3 de janeiro, o Campeonato Mundial PDC de dardos, em Londres, volta a colocar em jogo o título mantido em janeiro pelo atual campeão inglês, vencedor por 7-1 sobre o finalista neerlandês. No conjunto, o Reino Unido lidera com folga: 2.º no desempenho real contra 8.º, 4.º na classificação esportiva (4.358 pontos de pontuação contra 2.400,5), pontua em 46 federações contra 29 e supera os Países Baixos em 32 esportes, contra 19. Sua vantagem vem sobretudo do snooker, do golfe, do triatlo, do hipismo e do rúgbi. Os Países Baixos levam a melhor no ciclismo, na patinação, no hóquei sobre grama, no korfebol e no basquete, e estão mais bem classificados em eficiência demográfica (4.º contra 8.º). Cada uma das duas nações é a primeira do mundo em 6 esportes."
+   },
+   "it": {
+    "x": "Dall'11 dicembre al 3 gennaio, il Campionato del mondo PDC di freccette, a Londra, rimette in palio il titolo conservato a gennaio dal campione in carica inglese, vincitore per 7-1 sul finalista olandese. Nel complesso, il Regno Unito è nettamente avanti: 2º nella prestazione reale contro 8º, 4º nella classifica sportiva (4.358 punti di punteggio contro 2.400,5), fa punti in 46 federazioni contro 29 e supera i Paesi Bassi in 32 sport, contro 19. Il suo vantaggio viene soprattutto da snooker, golf, triathlon, equitazione e rugby. I Paesi Bassi passano in vantaggio nel ciclismo, nel pattinaggio, nell'hockey su prato, nel korfball e nella pallacanestro, e sono meglio classificati nell'efficienza demografica (4º contro 8º). Ciascuna delle due nazioni è prima al mondo in 6 sport."
+   },
+   "sources": [
+    {
+     "fr": "Calendrier du championnat du monde PDC 2026-2027 : LiveScore",
+     "en": "2026/27 PDC World Championship schedule: LiveScore",
+     "es": "Calendario del Campeonato del Mundo PDC 2026-2027: LiveScore",
+     "de": "Spielplan der PDC-Weltmeisterschaft 2026/27: LiveScore",
+     "pt": "Calendário do Campeonato Mundial PDC 2026-2027: LiveScore",
+     "it": "Calendario del Campionato del mondo PDC 2026-2027: LiveScore",
+     "u": "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/"
+    },
+    {
+     "fr": "Tirage au sort du championnat du monde : VAVEL (1er décembre 2026)",
+     "en": "World Championship draw: VAVEL (1 December 2026)",
+     "es": "Sorteo del Campeonato del Mundo: VAVEL (1 de diciembre de 2026)",
+     "de": "Auslosung der Weltmeisterschaft: VAVEL (1. Dezember 2026)",
+     "pt": "Sorteio do Campeonato Mundial: VAVEL (1 de dezembro de 2026)",
+     "it": "Sorteggio del Campionato del mondo: VAVEL (1 dicembre 2026)",
+     "u": "https://www.vavel.com/en/more-sport/2026/12/01/1281636-world-darts-championship-draw-james-wade-handed-beau-greaves-showdown.html"
+    },
+    {
+     "fr": "HSR, édition de novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "en": "HSR, November 2026 edition (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "es": "HSR, edición de noviembre de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "de": "HSR, Ausgabe November 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "pt": "HSR, edição de novembro de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "it": "HSR, edizione di novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    }
+   ],
+   "ia": {
+    "pr": 2,
+    "pri": 96.92,
+    "s": 4,
+    "sc": 4358,
+    "ee": 6,
+    "ed": 8,
+    "rf": 7,
+    "rh": 3,
+    "nf": 46,
+    "lead": 6
+   },
+   "ib": {
+    "pr": 8,
+    "pri": 93.04,
+    "s": 11,
+    "sc": 2400.5,
+    "ee": 19,
+    "ed": 4,
+    "rf": 10,
+    "rh": 11,
+    "nf": 29,
+    "lead": 6
+   },
+   "wa": 32,
+   "wb": 19,
+   "eq": 1,
+   "fa": [
+    {
+     "f": "WCBS",
+     "pa": 490.3,
+     "pb": 0,
+     "ds": 625.3
+    },
+    {
+     "f": "IGF",
+     "pa": 146.5,
+     "pb": 0,
+     "ds": 245.9
+    },
+    {
+     "f": "World Triathlon",
+     "pa": 190.0,
+     "pb": 0,
+     "ds": 228.4
+    },
+    {
+     "f": "FEI",
+     "pa": 245.2,
+     "pb": 38.6,
+     "ds": 227.7
+    },
+    {
+     "f": "World Rugby",
+     "pa": 160.8,
+     "pb": 1.9,
+     "ds": 199.2
+    }
+   ],
+   "fb": [
+    {
+     "f": "UCI",
+     "pa": 64.1,
+     "pb": 162.6,
+     "ds": 233.5
+    },
+    {
+     "f": "ISU",
+     "pa": 4.1,
+     "pb": 232.1,
+     "ds": 185.4
+    },
+    {
+     "f": "FIH",
+     "pa": 62.3,
+     "pb": 156.8,
+     "ds": 115.3
+    },
+    {
+     "f": "IKF",
+     "pa": 0,
+     "pb": 300,
+     "ds": 107.6
+    },
+    {
+     "f": "FIBA",
+     "pa": 3.4,
+     "pb": 24.8,
+     "ds": 77.2
+    }
+   ]
+  }
+ },
+ {
   "id": "2026-11-30",
   "publie": "2026-11-30",
   "du": "2026-11-30",
@@ -212,6 +708,15 @@
      "lieu": "Cheongju (South Korea)"
     },
     "sources": [
+     {
+      "fr": "Eyewitness News",
+      "en": "Eyewitness News",
+      "es": "Eyewitness News",
+      "de": "Eyewitness News",
+      "pt": "Eyewitness News",
+      "it": "Eyewitness News",
+      "u": "https://www.ewn.co.za/sa-squash-stars-ready-to-take-on-the-world-in-south-korea/"
+     },
      {
       "fr": "US Squash",
       "en": "US Squash",
