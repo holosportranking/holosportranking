@@ -9,10 +9,12 @@ on:
     - cron: '17 13 * * *'   # Défi du jour, seconde tentative
     - cron: '37 16 * * 1'   # Cette semaine, le lundi (17 h 37 à Paris en hiver)
     - cron: '37 18 * * 1'   # Cette semaine, seconde tentative
+    - cron: '7 8 * * 1'     # La semaine du sport, fil du lundi (9 h 07 à Paris en hiver)
+    - cron: '7 9 * * 1'     # La semaine du sport, seconde tentative
   workflow_dispatch:
     inputs:
       quoi:
-        description: 'cejour, defi, semaine ou connexion (vérifie les identifiants sans publier)'
+        description: 'cejour, defi, semaine, newsletter ou connexion (vérifie les identifiants sans publier)'
         required: true
         default: 'cejour'
 permissions:
@@ -35,6 +37,7 @@ jobs:
           else case "${{ github.event.schedule }}" in
             '47 6 * * *'|'47 8 * * *') Q=cejour;;
             '17 11 * * *'|'17 13 * * *') Q=defi;;
+            '7 8 * * 1'|'7 9 * * 1') Q=newsletter;;
             *) Q=semaine;;
           esac; fi
           HSR_DONNEES=automatisation python3 automatisation/publier.py "$Q"

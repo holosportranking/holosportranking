@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Publication automatique sur Bluesky (compte HSR).
 
-Usage : python3 bluesky/publier.py cejour|defi|semaine|connexion [--test]
+Usage : python3 bluesky/publier.py cejour|defi|semaine|newsletter|connexion [--test]
 
 - cejour  : « Ce jour-là » du jour (heure de Paris)
 - defi    : défi du jour
 - semaine : dernier numéro de « Cette semaine »
+- newsletter : fil « La semaine du sport » (newsletter.json), en plusieurs posts liés ;
+  « [texte](https://…) » dans un post devient un lien cliquable vers la source
 
 Chaque post porte une carte de lien (titre, description, image de la page).
 Le script ne publie rien si la page n'est pas encore en ligne, ni si le lien a
@@ -96,6 +98,67 @@ def facettes(text):
     return out
 
 
+LIEN = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def avec_liens(t):
+    """« [texte](url) » → texte + facette de lien (positions en octets UTF-8)"""
+    out, fac, pos = "", [], 0
+    for m in LIEN.finditer(t):
+        out += t[pos:m.start()]
+        a = len(out.encode()); out += m.group(1)
+        fac.append({"index": {"byteStart": a, "byteEnd": len(out.encode())},
+                    "features": [{"$type": "app.bsky.richtext.facet#link", "uri": m.group(2)}]})
+        pos = m.end()
+    out += t[pos:]
+    return out, fac
+
+
+def fil_newsletter():
+    """posts du fil de la newsletter de la semaine, ou None (rien de prêt pour aujourd'hui)"""
+    f = os.path.join(DON, "newsletter.json")
+    if not os.path.exists(f):
+        return None
+    N = json.load(open(f, encoding="utf-8"))
+    n = next((x for x in N if x["publie"] == today().isoformat()), None)
+    if not n:
+        return None
+    posts = []
+    for i, t in enumerate(n["bsky"]):
+        txt, fac = avec_liens(t)
+        if len(txt) > 300:
+            sys.exit(f"Post {i + 1} trop long ({len(txt)} caractères sur 300) : {txt}")
+        posts.append((txt, fac + facettes(txt)))
+    return posts
+
+
+def publier_fil(posts, test):
+    for i, (t, f) in enumerate(posts):
+        print(f"--- {i + 1}/{len(posts)} ({len(t)} car.)\n{t}\n", [x["features"][0].get("tag") or x["features"][0].get("uri") for x in f])
+    if test:
+        return
+    handle = os.environ.get("BSKY_HANDLE", "").strip().lstrip("@")
+    pw = os.environ.get("BSKY_APP_PASSWORD", "").strip()
+    if not handle or not pw:
+        print("Identifiants Bluesky absents (secrets BSKY_HANDLE et BSKY_APP_PASSWORD) : rien publié."); return
+    # pas de doublon : le premier post du fil est-il déjà sur le compte ?
+    q = urllib.parse.urlencode(dict(actor=handle, limit=60, filter="posts_no_replies"))
+    b, _ = req(f"{PUB}app.bsky.feed.getAuthorFeed?{q}")
+    if any((it.get("post", {}).get("record") or {}).get("text") == posts[0][0] for it in json.loads(b).get("feed", [])):
+        print("Fil déjà publié."); return
+    b, _ = req(PDS + "com.atproto.server.createSession", dict(identifier=handle, password=pw))
+    s = json.loads(b); auth = {"Authorization": "Bearer " + s["accessJwt"]}
+    root = parent = None
+    for t, f in posts:
+        rec = {"$type": "app.bsky.feed.post", "text": t, "langs": ["fr"], "facets": f,
+               "createdAt": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")}
+        if root:
+            rec["reply"] = {"root": root, "parent": parent}
+        b, _ = req(PDS + "com.atproto.repo.createRecord", dict(repo=s["did"], collection="app.bsky.feed.post", record=rec), auth)
+        r = json.loads(b); parent = {"uri": r["uri"], "cid": r["cid"]}; root = root or parent
+        print("Publié :", r["uri"])
+
+
 def post_jour(kind):
     J = json.load(open(os.path.join(DON, "jour.json"), encoding="utf-8"))
     d = today().isoformat()
@@ -155,6 +218,11 @@ def main():
         h = os.environ.get("BSKY_HANDLE", "").strip().lstrip("@")
         b, _ = req(PDS + "com.atproto.server.createSession", dict(identifier=h, password=os.environ.get("BSKY_APP_PASSWORD", "").strip()))
         print("Connexion Bluesky réussie :", json.loads(b).get("handle")); return
+    if kind == "newsletter":
+        posts = fil_newsletter()
+        if not posts:
+            print("Pas de newsletter à publier aujourd'hui."); return
+        publier_fil(posts, test); return
     if kind not in ("cejour", "defi", "semaine"):
         sys.exit(__doc__)
     r = post_semaine() if kind == "semaine" else post_jour(kind)
