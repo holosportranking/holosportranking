@@ -4601,7 +4601,7 @@
     "t": "Coupe d'Asie des nations de football 1984",
     "w": "Équipe d'Arabie saoudite de football",
     "date": "16 décembre 1984",
-    "x": "Classement HSR actuel en football : Arabie saoudite, 72e (0,1 points sur 1000).",
+    "x": "Classement HSR actuel en football : Arabie saoudite, 72e (0,1 point sur 1000).",
     "sport": "Football"
    },
    "en": {
@@ -4938,53 +4938,53 @@
    }
   },
   "cejour": {
-   "q": "Q594254",
-   "wq": "Q236006",
-   "annee": 1973,
-   "n": "Haïti",
-   "iso": "ht",
+   "q": "Q284163",
+   "wq": "Q79800",
+   "annee": 2022,
+   "n": "Argentine",
+   "iso": "ar",
    "fr": {
-    "t": "Championnat de la CONCACAF 1973",
-    "w": "Équipe d'Haïti de football",
-    "date": "18 décembre 1973",
-    "x": "Classement HSR actuel en football : Haïti, 75e (0,0 points sur 1000).",
+    "t": "Coupe du monde de football 2022",
+    "w": "Équipe d'Argentine de football",
+    "date": "18 décembre 2022",
+    "x": "Classement HSR actuel en football : Argentine, 3e (71,2 points sur 1000).",
     "sport": "Football"
    },
    "en": {
-    "t": "1973 CONCACAF Championship",
-    "w": "Haiti men's national football team",
-    "date": "18 December 1973",
-    "x": "Current HSR football ranking: Haiti, 75th (0.0 points out of 1,000).",
+    "t": "2022 FIFA World Cup",
+    "w": "Argentina national football team",
+    "date": "18 December 2022",
+    "x": "Current HSR football ranking: Argentina, 3rd (71.2 points out of 1,000).",
     "sport": "Association football"
    },
    "lien": "#sport/football",
-   "src": "https://www.wikidata.org/wiki/Q594254",
+   "src": "https://www.wikidata.org/wiki/Q284163",
    "es": {
-    "t": "Clasificación de Concacaf para la Copa Mundial de Fútbol de 1974",
-    "w": "Haití",
-    "date": "18 de diciembre de 1973",
-    "x": "Clasificación HSR actual de fútbol: Haití, 75.ª (0,0 puntos sobre 1000).",
+    "t": "Copa Mundial de Fútbol de 2022",
+    "w": "Argentina",
+    "date": "18 de diciembre de 2022",
+    "x": "Clasificación HSR actual de fútbol: Argentina, 3.ª (71,2 puntos sobre 1000).",
     "sport": "Fútbol"
    },
    "de": {
-    "t": "CONCACAF-Nations-Cup 1973",
-    "w": "Haiti",
-    "date": "18. Dezember 1973",
-    "x": "Aktuelle HSR-Rangliste Fußball: Haiti, 75. (0,0 Punkte von 1000).",
+    "t": "Fußball-Weltmeisterschaft 2022",
+    "w": "Argentinien",
+    "date": "18. Dezember 2022",
+    "x": "Aktuelle HSR-Rangliste Fußball: Argentinien, 3. (71,2 Punkte von 1000).",
     "sport": "Fußball"
    },
    "pt": {
-    "t": "1973 CONCACAF Championship",
-    "w": "Haiti",
-    "date": "18 de dezembro de 1973",
-    "x": "Classificação HSR atual de futebol: Haiti, 75.ª (0,0 pontos em 1000).",
+    "t": "Copa do Mundo FIFA de 2022",
+    "w": "Argentina",
+    "date": "18 de dezembro de 2022",
+    "x": "Classificação HSR atual de futebol: Argentina, 3.ª (71,2 pontos em 1000).",
     "sport": "Futebol"
    },
    "it": {
-    "t": "Campionato CONCACAF 1973",
-    "w": "Haiti",
-    "date": "18 dicembre 1973",
-    "x": "Classifica HSR attuale – calcio: Haiti, 75ª (0,0 punti su 1000).",
+    "t": "Campionato mondiale di calcio 2022",
+    "w": "Argentina",
+    "date": "18 dicembre 2022",
+    "x": "Classifica HSR attuale – calcio: Argentina, 3ª (71,2 punti su 1000).",
     "sport": "Calcio"
    }
   },
@@ -5015,27 +5015,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-18/cejour/",
-    "bsky": "Ce jour-là, le 18 décembre 1973 : Championnat de la CONCACAF 1973. Vainqueur : Équipe d'Haïti de football.\nhttps://holosportranking.com/jour/2026-12-18/cejour/"
+    "bsky": "Ce jour-là, le 18 décembre 2022 : Coupe du monde de football 2022. Vainqueur : Équipe d'Argentine de football.\nhttps://holosportranking.com/jour/2026-12-18/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-18/cejour/",
-    "bsky": "On this day, 18 December 1973: 1973 CONCACAF Championship. Winner: Haiti men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-18/cejour/"
+    "bsky": "On this day, 18 December 2022: 2022 FIFA World Cup. Winner: Argentina national football team.\nhttps://holosportranking.com/en/jour/2026-12-18/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-18/cejour/",
-    "bsky": "Un día como hoy, el 18 de diciembre de 1973: Clasificación de Concacaf para la Copa Mundial de Fútbol de 1974. Ganador: Haití.\nhttps://holosportranking.com/es/jour/2026-12-18/cejour/"
+    "bsky": "Un día como hoy, el 18 de diciembre de 2022: Copa Mundial de Fútbol de 2022. Ganador: Argentina.\nhttps://holosportranking.com/es/jour/2026-12-18/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-18/cejour/",
-    "bsky": "An diesem Tag, 18. Dezember 1973: CONCACAF-Nations-Cup 1973. Sieger: Haiti.\nhttps://holosportranking.com/de/jour/2026-12-18/cejour/"
+    "bsky": "An diesem Tag, 18. Dezember 2022: Fußball-Weltmeisterschaft 2022. Sieger: Argentinien.\nhttps://holosportranking.com/de/jour/2026-12-18/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-18/cejour/",
-    "bsky": "Neste dia, 18 de dezembro de 1973: 1973 CONCACAF Championship. Vencedor: Haiti.\nhttps://holosportranking.com/pt/jour/2026-12-18/cejour/"
+    "bsky": "Neste dia, 18 de dezembro de 2022: Copa do Mundo FIFA de 2022. Vencedor: Argentina.\nhttps://holosportranking.com/pt/jour/2026-12-18/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-18/cejour/",
-    "bsky": "Accadde oggi, 18 dicembre 1973: Campionato CONCACAF 1973. Vincitore: Haiti.\nhttps://holosportranking.com/it/jour/2026-12-18/cejour/"
+    "bsky": "Accadde oggi, 18 dicembre 2022: Campionato mondiale di calcio 2022. Vincitore: Argentina.\nhttps://holosportranking.com/it/jour/2026-12-18/cejour/"
    }
   }
  },
@@ -7543,7 +7543,7 @@
     "t": "Championnat de l'ASEAN de football 2024",
     "w": "Équipe du Viêt Nam de football",
     "date": "5 janvier 2025",
-    "x": "Classement HSR actuel en football : Viêt Nam, 57e (0,9 points sur 1000).",
+    "x": "Classement HSR actuel en football : Viêt Nam, 57e (0,9 point sur 1000).",
     "sport": "Football"
    },
    "en": {
@@ -8349,6 +8349,1143 @@
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2027-01-10/cejour/",
     "bsky": "Accadde oggi, 10 gennaio 2015: E-Prix di Buenos Aires 2015. Vincitore: António Félix da Costa (Portogallo).\nhttps://holosportranking.com/it/jour/2027-01-10/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-11",
+  "defi": {
+   "type": "q_perf",
+   "opts": [
+    {
+     "fr": "Lettonie",
+     "en": "Latvia",
+     "n": "Lettonie",
+     "es": "Letonia",
+     "de": "Lettland",
+     "pt": "Letônia",
+     "it": "Lettonia"
+    },
+    {
+     "fr": "États-Unis",
+     "en": "United States",
+     "n": "États-Unis",
+     "es": "Estados Unidos",
+     "de": "Vereinigte Staaten",
+     "pt": "Estados Unidos",
+     "it": "Stati Uniti"
+    },
+    {
+     "fr": "Grèce",
+     "en": "Greece",
+     "n": "Grèce",
+     "es": "Grecia",
+     "de": "Griechenland",
+     "pt": "Grécia",
+     "it": "Grecia"
+    },
+    {
+     "fr": "Mexique",
+     "en": "Mexico",
+     "n": "Mexique",
+     "es": "México",
+     "de": "Mexiko",
+     "pt": "México",
+     "it": "Messico"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée en performance réelle ?",
+    "x": "Performance réelle (50 % résultats sportifs, 25 % efficience économique, 25 % efficience démographique) : États-Unis 3e, Mexique 39e, Lettonie 48e, Grèce 54e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in overall performance?",
+    "x": "Overall performance (50% sporting results, 25% economic efficiency, 25% demographic efficiency): United States 3rd, Mexico 39th, Latvia 48th, Greece 54th."
+   },
+   "lien": "#performance",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en rendimiento real?",
+    "x": "Rendimiento real (50 % resultados deportivos, 25 % eficiencia económica, 25 % eficiencia demográfica): Estados Unidos 3.ª, México 39.ª, Letonia 48.ª, Grecia 54.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen liegt in der tatsächlichen Leistung am weitesten vorn?",
+    "x": "Tatsächliche Leistung (50 % sportliche Ergebnisse, 25 % wirtschaftliche Effizienz, 25 % demografische Effizienz): Vereinigte Staaten 3., Mexiko 39., Lettland 48., Griechenland 54."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada no desempenho real?",
+    "x": "Desempenho real (50 % resultados esportivos, 25 % eficiência econômica, 25 % eficiência demográfica): Estados Unidos 3.ª, México 39.ª, Letônia 48.ª, Grécia 54.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella prestazione reale?",
+    "x": "Prestazione reale (50 % risultati sportivi, 25 % efficienza economica, 25 % efficienza demografica): Stati Uniti 3ª, Messico 39ª, Lettonia 48ª, Grecia 54ª."
+   }
+  },
+  "cejour": null,
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-11/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée en performance réelle ?\nA) Lettonie B) États-Unis C) Grèce D) Mexique\nRéponse : https://holosportranking.com/jour/2027-01-11/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-11/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in overall performance?\nA) Latvia B) United States C) Greece D) Mexico\nAnswer: https://holosportranking.com/en/jour/2027-01-11/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-11/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en rendimiento real?\nA) Letonia B) Estados Unidos C) Grecia D) México\nRespuesta: https://holosportranking.com/es/jour/2027-01-11/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-11/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen liegt in der tatsächlichen Leistung am weitesten vorn?\nA) Lettland B) Vereinigte Staaten C) Griechenland D) Mexiko\nAntwort: https://holosportranking.com/de/jour/2027-01-11/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-11/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada no desempenho real?\nA) Letônia B) Estados Unidos C) Grécia D) México\nResposta: https://holosportranking.com/pt/jour/2027-01-11/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-11/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella prestazione reale?\nA) Lettonia B) Stati Uniti C) Grecia D) Messico\nRisposta: https://holosportranking.com/it/jour/2027-01-11/defi/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-12",
+  "defi": {
+   "type": "q_best_sport",
+   "opts": [
+    {
+     "fr": "Basketball",
+     "en": "Basketball",
+     "n": null,
+     "es": "Baloncesto",
+     "de": "Basketball",
+     "pt": "Basquete",
+     "it": "Pallacanestro"
+    },
+    {
+     "fr": "Bridge",
+     "en": "Bridge",
+     "n": null,
+     "es": "Bridge",
+     "de": "Bridge",
+     "pt": "Bridge",
+     "it": "Bridge"
+    },
+    {
+     "fr": "Cyclisme",
+     "en": "Cycling",
+     "n": null,
+     "es": "Ciclismo",
+     "de": "Radsport",
+     "pt": "Ciclismo",
+     "it": "Ciclismo"
+    },
+    {
+     "fr": "Patinage",
+     "en": "Skating",
+     "n": null,
+     "es": "Patinaje",
+     "de": "Eislauf",
+     "pt": "Patinação",
+     "it": "Pattinaggio"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Pays-Bas : quel sport rapporte le plus de points au score de cette nation ?",
+    "x": "Cyclisme : 386 points de score, devant aviron (229) et hockey sur gazon (191)."
+   },
+   "en": {
+    "q": "Netherlands: which sport brings the most points to this nation's score?",
+    "x": "Cycling: 386 score points, ahead of rowing (229) and field hockey (191)."
+   },
+   "lien": "#nation/pays-bas",
+   "edition": "novembre 2026",
+   "k": "sport",
+   "es": {
+    "q": "Países Bajos: ¿qué deporte aporta más puntos a la puntuación de esta nación?",
+    "x": "Ciclismo: 386 puntos de puntuación, por delante de remo (229) y hockey sobre hierba (191)."
+   },
+   "de": {
+    "q": "Niederlande: Welche Sportart bringt dieser Nation die meisten Punkte?",
+    "x": "Radsport: 386 Punkte, vor Rudern (229) und Hockey (191)."
+   },
+   "pt": {
+    "q": "Países Baixos: qual esporte rende mais pontos à pontuação desta nação?",
+    "x": "Ciclismo: 386 pontos de pontuação, à frente de remo (229) e hóquei sobre grama (191)."
+   },
+   "it": {
+    "q": "Paesi Bassi: quale sport porta più punti al punteggio di questa nazione?",
+    "x": "Ciclismo: 386 punti di punteggio, davanti a canottaggio (229) e hockey su prato (191)."
+   }
+  },
+  "cejour": {
+   "q": "Q1402641",
+   "wq": "Q1471403",
+   "annee": 1982,
+   "n": "Pakistan",
+   "iso": "pk",
+   "fr": {
+    "t": "Coupe du monde de hockey sur gazon masculin 1982",
+    "w": "Équipe du Pakistan de hockey sur gazon",
+    "date": "12 janvier 1982",
+    "x": "Classement HSR actuel en hockey sur gazon : Pakistan, 15e (7,1 points sur 1000).",
+    "sport": "Hockey sur gazon"
+   },
+   "en": {
+    "t": "1982 Men's Hockey World Cup",
+    "w": "Pakistan men's national field hockey team",
+    "date": "12 January 1982",
+    "x": "Current HSR field hockey ranking: Pakistan, 15th (7.1 points out of 1,000).",
+    "sport": "Field hockey"
+   },
+   "lien": "#sport/hockey-sur-gazon",
+   "src": "https://www.wikidata.org/wiki/Q1402641",
+   "es": {
+    "t": "Campeonato Mundial de Hockey sobre Hierba Masculino de 1982",
+    "w": "Pakistán",
+    "date": "12 de enero de 1982",
+    "x": "Clasificación HSR actual de hockey sobre hierba: Pakistán, 15.ª (7,1 puntos sobre 1000).",
+    "sport": "Hockey sobre hierba"
+   },
+   "de": {
+    "t": "Feldhockey-Weltmeisterschaft der Herren 1982",
+    "w": "Pakistan",
+    "date": "12. Januar 1982",
+    "x": "Aktuelle HSR-Rangliste Hockey: Pakistan, 15. (7,1 Punkte von 1000).",
+    "sport": "Hockey"
+   },
+   "pt": {
+    "t": "1982 Men's Hockey World Cup",
+    "w": "Paquistão",
+    "date": "12 de janeiro de 1982",
+    "x": "Classificação HSR atual de hóquei sobre grama: Paquistão, 15.ª (7,1 pontos em 1000).",
+    "sport": "Hóquei em campo"
+   },
+   "it": {
+    "t": "Campionato mondiale di hockey su prato 1982",
+    "w": "Pakistan",
+    "date": "12 gennaio 1982",
+    "x": "Classifica HSR attuale – hockey su prato: Pakistan, 15ª (7,1 punti su 1000).",
+    "sport": "Hockey su prato"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-12/defi/",
+    "bsky": "Le défi du jour HSR : Pays-Bas : quel sport rapporte le plus de points au score de cette nation ?\nA) Basketball B) Bridge C) Cyclisme D) Patinage\nRéponse : https://holosportranking.com/jour/2027-01-12/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-12/defi/",
+    "bsky": "Daily challenge HSR: Netherlands: which sport brings the most points to this nation's score?\nA) Basketball B) Bridge C) Cycling D) Skating\nAnswer: https://holosportranking.com/en/jour/2027-01-12/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-12/defi/",
+    "bsky": "El reto del día HSR: Países Bajos: ¿qué deporte aporta más puntos a la puntuación de esta nación?\nA) Baloncesto B) Bridge C) Ciclismo D) Patinaje\nRespuesta: https://holosportranking.com/es/jour/2027-01-12/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-12/defi/",
+    "bsky": "Die Frage des Tages HSR: Niederlande: Welche Sportart bringt dieser Nation die meisten Punkte?\nA) Basketball B) Bridge C) Radsport D) Eislauf\nAntwort: https://holosportranking.com/de/jour/2027-01-12/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-12/defi/",
+    "bsky": "O desafio do dia HSR: Países Baixos: qual esporte rende mais pontos à pontuação desta nação?\nA) Basquete B) Bridge C) Ciclismo D) Patinação\nResposta: https://holosportranking.com/pt/jour/2027-01-12/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-12/defi/",
+    "bsky": "La sfida del giorno HSR: Paesi Bassi: quale sport porta più punti al punteggio di questa nazione?\nA) Pallacanestro B) Bridge C) Ciclismo D) Pattinaggio\nRisposta: https://holosportranking.com/it/jour/2027-01-12/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-12/cejour/",
+    "bsky": "Ce jour-là, le 12 janvier 1982 : Coupe du monde de hockey sur gazon masculin 1982. Vainqueur : Équipe du Pakistan de hockey sur gazon.\nhttps://holosportranking.com/jour/2027-01-12/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-12/cejour/",
+    "bsky": "On this day, 12 January 1982: 1982 Men's Hockey World Cup. Winner: Pakistan men's national field hockey team.\nhttps://holosportranking.com/en/jour/2027-01-12/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-12/cejour/",
+    "bsky": "Un día como hoy, el 12 de enero de 1982: Campeonato Mundial de Hockey sobre Hierba Masculino de 1982. Ganador: Pakistán.\nhttps://holosportranking.com/es/jour/2027-01-12/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-12/cejour/",
+    "bsky": "An diesem Tag, 12. Januar 1982: Feldhockey-Weltmeisterschaft der Herren 1982. Sieger: Pakistan.\nhttps://holosportranking.com/de/jour/2027-01-12/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-12/cejour/",
+    "bsky": "Neste dia, 12 de janeiro de 1982: 1982 Men's Hockey World Cup. Vencedor: Paquistão.\nhttps://holosportranking.com/pt/jour/2027-01-12/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-12/cejour/",
+    "bsky": "Accadde oggi, 12 gennaio 1982: Campionato mondiale di hockey su prato 1982. Vincitore: Pakistan.\nhttps://holosportranking.com/it/jour/2027-01-12/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-13",
+  "defi": {
+   "type": "q_demo",
+   "opts": [
+    {
+     "fr": "Danemark",
+     "en": "Denmark",
+     "n": "Danemark",
+     "es": "Dinamarca",
+     "de": "Dänemark",
+     "pt": "Dinamarca",
+     "it": "Danimarca"
+    },
+    {
+     "fr": "Corée du Sud",
+     "en": "South Korea",
+     "n": "Corée du Sud",
+     "es": "Corea del Sur",
+     "de": "Südkorea",
+     "pt": "Coreia do Sul",
+     "it": "Corea del Sud"
+    },
+    {
+     "fr": "Barbade",
+     "en": "Barbados",
+     "n": "Barbade",
+     "es": "Barbados",
+     "de": "Barbados",
+     "pt": "Barbados",
+     "it": "Barbados"
+    },
+    {
+     "fr": "Ukraine",
+     "en": "Ukraine",
+     "n": "Ukraine",
+     "es": "Ucrania",
+     "de": "Ukraine",
+     "pt": "Ucrânia",
+     "it": "Ucraina"
+    }
+   ],
+   "ok": 0,
+   "fr": {
+    "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
+    "x": "Efficience démographique : Danemark 9e, Corée du Sud 17e, Ukraine 33e, Barbade 68e. Danemark : indice 462 (100 = ce qu'on attend d'un pays de cette population)."
+   },
+   "en": {
+    "q": "Which of these nations achieves the most relative to its population?",
+    "x": "Demographic efficiency: Denmark 9th, South Korea 17th, Ukraine 33rd, Barbados 68th. Index of Denmark: 462 (100 = what is expected from a country of this population)."
+   },
+   "lien": "#demographie",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones obtiene más resultados en relación con su población?",
+    "x": "Eficiencia demográfica: Dinamarca 9.ª, Corea del Sur 17.ª, Ucrania 33.ª, Barbados 68.ª. Índice de Dinamarca: 462 (100 = lo esperado de un país con esa población)."
+   },
+   "de": {
+    "q": "Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?",
+    "x": "Demografische Effizienz: Dänemark 9., Südkorea 17., Ukraine 33., Barbados 68. Index von Dänemark: 462 (100 = was man von einem Land dieser Bevölkerungsgröße erwartet)."
+   },
+   "pt": {
+    "q": "Qual destas nações obtém mais resultados em relação à sua população?",
+    "x": "Eficiência demográfica: Dinamarca 9.ª, Coreia do Sul 17.ª, Ucrânia 33.ª, Barbados 68.ª. Dinamarca: índice 462 (100 = o esperado de um país com essa população)."
+   },
+   "it": {
+    "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
+    "x": "Efficienza demografica: Danimarca 9ª, Corea del Sud 17ª, Ucraina 33ª, Barbados 68ª. Danimarca: indice 462 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+   }
+  },
+  "cejour": {
+   "q": "Q505637",
+   "wq": "Q131785",
+   "annee": 1995,
+   "n": "Danemark",
+   "iso": "dk",
+   "fr": {
+    "t": "Coupe des confédérations 1995",
+    "w": "Équipe du Danemark de football",
+    "date": "13 janvier 1995",
+    "x": "Classement HSR actuel en football : Danemark, 23e (12,3 points sur 1000).",
+    "sport": "Football"
+   },
+   "en": {
+    "t": "1995 King Fahd Cup",
+    "w": "Denmark men's national football team",
+    "date": "13 January 1995",
+    "x": "Current HSR football ranking: Denmark, 23rd (12.3 points out of 1,000).",
+    "sport": "Association football"
+   },
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q505637",
+   "es": {
+    "t": "Copa Rey Fahd 1995",
+    "w": "Dinamarca",
+    "date": "13 de enero de 1995",
+    "x": "Clasificación HSR actual de fútbol: Dinamarca, 23.ª (12,3 puntos sobre 1000).",
+    "sport": "Fútbol"
+   },
+   "de": {
+    "t": "König-Fahd-Pokal 1995",
+    "w": "Dänemark",
+    "date": "13. Januar 1995",
+    "x": "Aktuelle HSR-Rangliste Fußball: Dänemark, 23. (12,3 Punkte von 1000).",
+    "sport": "Fußball"
+   },
+   "pt": {
+    "t": "Copa Rei Fahd de 1995",
+    "w": "Dinamarca",
+    "date": "13 de janeiro de 1995",
+    "x": "Classificação HSR atual de futebol: Dinamarca, 23.ª (12,3 pontos em 1000).",
+    "sport": "Futebol"
+   },
+   "it": {
+    "t": "Intercontinental Champions Cup 1995",
+    "w": "Danimarca",
+    "date": "13 gennaio 1995",
+    "x": "Classifica HSR attuale – calcio: Danimarca, 23ª (12,3 punti su 1000).",
+    "sport": "Calcio"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-13/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?\nA) Danemark B) Corée du Sud C) Barbade D) Ukraine\nRéponse : https://holosportranking.com/jour/2027-01-13/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-13/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations achieves the most relative to its population?\nA) Denmark B) South Korea C) Barbados D) Ukraine\nAnswer: https://holosportranking.com/en/jour/2027-01-13/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-13/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones obtiene más resultados en relación con su población?\nA) Dinamarca B) Corea del Sur C) Barbados D) Ucrania\nRespuesta: https://holosportranking.com/es/jour/2027-01-13/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-13/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?\nA) Dänemark B) Südkorea C) Barbados D) Ukraine\nAntwort: https://holosportranking.com/de/jour/2027-01-13/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-13/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações obtém mais resultados em relação à sua população?\nA) Dinamarca B) Coreia do Sul C) Barbados D) Ucrânia\nResposta: https://holosportranking.com/pt/jour/2027-01-13/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-13/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?\nA) Danimarca B) Corea del Sud C) Barbados D) Ucraina\nRisposta: https://holosportranking.com/it/jour/2027-01-13/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-13/cejour/",
+    "bsky": "Ce jour-là, le 13 janvier 1995 : Coupe des confédérations 1995. Vainqueur : Équipe du Danemark de football.\nhttps://holosportranking.com/jour/2027-01-13/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-13/cejour/",
+    "bsky": "On this day, 13 January 1995: 1995 King Fahd Cup. Winner: Denmark men's national football team.\nhttps://holosportranking.com/en/jour/2027-01-13/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-13/cejour/",
+    "bsky": "Un día como hoy, el 13 de enero de 1995: Copa Rey Fahd 1995. Ganador: Dinamarca.\nhttps://holosportranking.com/es/jour/2027-01-13/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-13/cejour/",
+    "bsky": "An diesem Tag, 13. Januar 1995: König-Fahd-Pokal 1995. Sieger: Dänemark.\nhttps://holosportranking.com/de/jour/2027-01-13/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-13/cejour/",
+    "bsky": "Neste dia, 13 de janeiro de 1995: Copa Rei Fahd de 1995. Vencedor: Dinamarca.\nhttps://holosportranking.com/pt/jour/2027-01-13/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-13/cejour/",
+    "bsky": "Accadde oggi, 13 gennaio 1995: Intercontinental Champions Cup 1995. Vincitore: Danimarca.\nhttps://holosportranking.com/it/jour/2027-01-13/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-14",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Corée du Sud",
+     "en": "South Korea",
+     "n": "Corée du Sud",
+     "es": "Corea del Sur",
+     "de": "Südkorea",
+     "pt": "Coreia do Sul",
+     "it": "Corea del Sud"
+    },
+    {
+     "fr": "Chine",
+     "en": "China",
+     "n": "Chine",
+     "es": "China",
+     "de": "China",
+     "pt": "China",
+     "it": "Cina"
+    },
+    {
+     "fr": "Inde",
+     "en": "India",
+     "n": "Inde",
+     "es": "India",
+     "de": "Indien",
+     "pt": "Índia",
+     "it": "India"
+    },
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en tir sportif dans le classement HSR ?",
+    "x": "Classement HSR en tir sportif : 1re Chine (222,3 points sur 1000), 2e Corée du Sud (140,5), 3e Inde (79,1)."
+   },
+   "en": {
+    "q": "Which nation is world number one in shooting in the HSR ranking?",
+    "x": "HSR shooting ranking: 1st China (222.3 points out of 1,000), 2nd South Korea (140.5), 3rd India (79.1)."
+   },
+   "lien": "#sport/tir-sportif",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en tiro en la clasificación HSR?",
+    "x": "Clasificación HSR de tiro: 1.ª China (222,3 puntos sobre 1000), 2.ª Corea del Sur (140,5), 3.ª India (79,1)."
+   },
+   "de": {
+    "q": "Schießsport: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Schießsport: 1. China (222,3 Punkte von 1000), 2. Südkorea (140,5), 3. Indien (79,1)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em tiro esportivo na classificação HSR?",
+    "x": "Classificação HSR de tiro esportivo: 1.ª China (222,3 pontos em 1000), 2.ª Coreia do Sul (140,5), 3.ª Índia (79,1)."
+   },
+   "it": {
+    "q": "Tiro a segno e a volo: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – tiro a segno e a volo: 1ª Cina (222,3 punti su 1000), 2ª Corea del Sud (140,5), 3ª India (79,1)."
+   }
+  },
+  "cejour": {
+   "q": "Q116502",
+   "wq": "Q84117",
+   "annee": 1996,
+   "n": "Espagne",
+   "iso": "es",
+   "fr": {
+    "t": "Championnat d'Europe de futsal 1996",
+    "w": "Équipe d'Espagne de futsal",
+    "date": "14 janvier 1996",
+    "x": "Classement sportif HSR actuel : Espagne, 9e.",
+    "sport": "Futsal"
+   },
+   "en": {
+    "t": "1996 UEFA Futsal Championship",
+    "w": "Spain national futsal team",
+    "date": "14 January 1996",
+    "x": "Current HSR sporting ranking: Spain, 9th.",
+    "sport": "Futsal"
+   },
+   "lien": "#nation/espagne",
+   "src": "https://www.wikidata.org/wiki/Q116502",
+   "es": {
+    "t": "Eurocopa de fútbol sala de 1996",
+    "w": "España",
+    "date": "14 de enero de 1996",
+    "x": "Clasificación deportiva HSR actual: España, 9.ª.",
+    "sport": "Fútbol sala"
+   },
+   "de": {
+    "t": "Futsal-Europameisterschaft 1996",
+    "w": "Spanien",
+    "date": "14. Januar 1996",
+    "x": "Aktuelle HSR-Sportrangliste: Spanien, 9.",
+    "sport": "Futsal"
+   },
+   "pt": {
+    "t": "1996 UEFA Futsal Championship",
+    "w": "Espanha",
+    "date": "14 de janeiro de 1996",
+    "x": "Classificação esportiva HSR atual: Espanha, 9.ª.",
+    "sport": "Futsal"
+   },
+   "it": {
+    "t": "Campionato europeo maschile di calcio a 5 1996",
+    "w": "Spagna",
+    "date": "14 gennaio 1996",
+    "x": "Classifica sportiva HSR attuale: Spagna, 9ª.",
+    "sport": "Calcio a 5"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-14/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en tir sportif dans le classement HSR ?\nA) Corée du Sud B) Chine C) Inde D) Italie\nRéponse : https://holosportranking.com/jour/2027-01-14/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-14/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in shooting in the HSR ranking?\nA) South Korea B) China C) India D) Italy\nAnswer: https://holosportranking.com/en/jour/2027-01-14/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-14/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en tiro en la clasificación HSR?\nA) Corea del Sur B) China C) India D) Italia\nRespuesta: https://holosportranking.com/es/jour/2027-01-14/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-14/defi/",
+    "bsky": "Die Frage des Tages HSR: Schießsport: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Südkorea B) China C) Indien D) Italien\nAntwort: https://holosportranking.com/de/jour/2027-01-14/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-14/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em tiro esportivo na classificação HSR?\nA) Coreia do Sul B) China C) Índia D) Itália\nResposta: https://holosportranking.com/pt/jour/2027-01-14/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-14/defi/",
+    "bsky": "La sfida del giorno HSR: Tiro a segno e a volo: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Corea del Sud B) Cina C) India D) Italia\nRisposta: https://holosportranking.com/it/jour/2027-01-14/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-14/cejour/",
+    "bsky": "Ce jour-là, le 14 janvier 1996 : Championnat d'Europe de futsal 1996. Vainqueur : Équipe d'Espagne de futsal.\nhttps://holosportranking.com/jour/2027-01-14/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-14/cejour/",
+    "bsky": "On this day, 14 January 1996: 1996 UEFA Futsal Championship. Winner: Spain national futsal team.\nhttps://holosportranking.com/en/jour/2027-01-14/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-14/cejour/",
+    "bsky": "Un día como hoy, el 14 de enero de 1996: Eurocopa de fútbol sala de 1996. Ganador: España.\nhttps://holosportranking.com/es/jour/2027-01-14/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-14/cejour/",
+    "bsky": "An diesem Tag, 14. Januar 1996: Futsal-Europameisterschaft 1996. Sieger: Spanien.\nhttps://holosportranking.com/de/jour/2027-01-14/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-14/cejour/",
+    "bsky": "Neste dia, 14 de janeiro de 1996: 1996 UEFA Futsal Championship. Vencedor: Espanha.\nhttps://holosportranking.com/pt/jour/2027-01-14/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-14/cejour/",
+    "bsky": "Accadde oggi, 14 gennaio 1996: Campionato europeo maschile di calcio a 5 1996. Vincitore: Spagna.\nhttps://holosportranking.com/it/jour/2027-01-14/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-15",
+  "defi": {
+   "type": "q_count",
+   "opts": [
+    {
+     "fr": "28",
+     "en": "28",
+     "n": null,
+     "es": "28",
+     "de": "28",
+     "pt": "28",
+     "it": "28"
+    },
+    {
+     "fr": "47",
+     "en": "47",
+     "n": null,
+     "es": "47",
+     "de": "47",
+     "pt": "47",
+     "it": "47"
+    },
+    {
+     "fr": "37",
+     "en": "37",
+     "n": null,
+     "es": "37",
+     "de": "37",
+     "pt": "37",
+     "it": "37"
+    },
+    {
+     "fr": "43",
+     "en": "43",
+     "n": null,
+     "es": "43",
+     "de": "43",
+     "pt": "43",
+     "it": "43"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Canada : dans combien de fédérations sportives cette nation marque-t-elle des points ?",
+    "x": "37 fédérations sur les 80 dont HSR répartit les points. Rang au classement sportif : 12e."
+   },
+   "en": {
+    "q": "Canada: in how many sports federations does this nation score points?",
+    "x": "37 federations out of the 80 whose points HSR distributes. Rank in the sporting ranking: 12th."
+   },
+   "lien": "#nation/canada",
+   "edition": "novembre 2026",
+   "k": "num",
+   "es": {
+    "q": "Canadá: ¿en cuántas federaciones deportivas puntúa esta nación?",
+    "x": "37 federaciones de las 80 cuyos puntos reparte HSR. Puesto en la clasificación deportiva: 12.º."
+   },
+   "de": {
+    "q": "Kanada: In wie vielen Sportverbänden punktet diese Nation?",
+    "x": "37 von 80 Verbänden, deren Punkte HSR verteilt. Rang in der Sportrangliste: 12."
+   },
+   "pt": {
+    "q": "Canadá: em quantas federações esportivas esta nação marca pontos?",
+    "x": "37 federações das 80 cujos pontos a HSR distribui. Posição na classificação esportiva: 12.º."
+   },
+   "it": {
+    "q": "Canada: in quante federazioni sportive questa nazione fa punti?",
+    "x": "37 federazioni sulle 80 di cui HSR ripartisce i punti. Posizione nella classifica sportiva: 12º."
+   }
+  },
+  "cejour": {
+   "q": "Q837228",
+   "wq": "Q26898121",
+   "annee": 1989,
+   "n": "Brésil",
+   "iso": "br",
+   "fr": {
+    "t": "Coupe du monde de futsal de 1989",
+    "w": "Équipe du Brésil de futsal",
+    "date": "15 janvier 1989",
+    "x": "Classement sportif HSR actuel : Brésil, 13e.",
+    "sport": "Futsal"
+   },
+   "en": {
+    "t": "1989 FIFA Futsal World Championship",
+    "w": "Brazil national futsal team",
+    "date": "15 January 1989",
+    "x": "Current HSR sporting ranking: Brazil, 13th.",
+    "sport": "Futsal"
+   },
+   "lien": "#nation/bresil",
+   "src": "https://www.wikidata.org/wiki/Q837228",
+   "es": {
+    "t": "Campeonato Mundial de fútbol sala de la FIFA 1989",
+    "w": "Brasil",
+    "date": "15 de enero de 1989",
+    "x": "Clasificación deportiva HSR actual: Brasil, 13.ª.",
+    "sport": "Fútbol sala"
+   },
+   "de": {
+    "t": "Futsal-Weltmeisterschaft 1989",
+    "w": "Brasilien",
+    "date": "15. Januar 1989",
+    "x": "Aktuelle HSR-Sportrangliste: Brasilien, 13.",
+    "sport": "Futsal"
+   },
+   "pt": {
+    "t": "Campeonato Mundial de Futsal de 1989",
+    "w": "Brasil",
+    "date": "15 de janeiro de 1989",
+    "x": "Classificação esportiva HSR atual: Brasil, 13.ª.",
+    "sport": "Futsal"
+   },
+   "it": {
+    "t": "FIFA Futsal World Championship 1989",
+    "w": "Brasile",
+    "date": "15 gennaio 1989",
+    "x": "Classifica sportiva HSR attuale: Brasile, 13ª.",
+    "sport": "Calcio a 5"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-15/defi/",
+    "bsky": "Le défi du jour HSR : Canada : dans combien de fédérations sportives cette nation marque-t-elle des points ?\nA) 28 B) 47 C) 37 D) 43\nRéponse : https://holosportranking.com/jour/2027-01-15/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-15/defi/",
+    "bsky": "Daily challenge HSR: Canada: in how many sports federations does this nation score points?\nA) 28 B) 47 C) 37 D) 43\nAnswer: https://holosportranking.com/en/jour/2027-01-15/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-15/defi/",
+    "bsky": "El reto del día HSR: Canadá: ¿en cuántas federaciones deportivas puntúa esta nación?\nA) 28 B) 47 C) 37 D) 43\nRespuesta: https://holosportranking.com/es/jour/2027-01-15/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-15/defi/",
+    "bsky": "Die Frage des Tages HSR: Kanada: In wie vielen Sportverbänden punktet diese Nation?\nA) 28 B) 47 C) 37 D) 43\nAntwort: https://holosportranking.com/de/jour/2027-01-15/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-15/defi/",
+    "bsky": "O desafio do dia HSR: Canadá: em quantas federações esportivas esta nação marca pontos?\nA) 28 B) 47 C) 37 D) 43\nResposta: https://holosportranking.com/pt/jour/2027-01-15/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-15/defi/",
+    "bsky": "La sfida del giorno HSR: Canada: in quante federazioni sportive questa nazione fa punti?\nA) 28 B) 47 C) 37 D) 43\nRisposta: https://holosportranking.com/it/jour/2027-01-15/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-15/cejour/",
+    "bsky": "Ce jour-là, le 15 janvier 1989 : Coupe du monde de futsal de 1989. Vainqueur : Équipe du Brésil de futsal.\nhttps://holosportranking.com/jour/2027-01-15/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-15/cejour/",
+    "bsky": "On this day, 15 January 1989: 1989 FIFA Futsal World Championship. Winner: Brazil national futsal team.\nhttps://holosportranking.com/en/jour/2027-01-15/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-15/cejour/",
+    "bsky": "Un día como hoy, el 15 de enero de 1989: Campeonato Mundial de fútbol sala de la FIFA 1989. Ganador: Brasil.\nhttps://holosportranking.com/es/jour/2027-01-15/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-15/cejour/",
+    "bsky": "An diesem Tag, 15. Januar 1989: Futsal-Weltmeisterschaft 1989. Sieger: Brasilien.\nhttps://holosportranking.com/de/jour/2027-01-15/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-15/cejour/",
+    "bsky": "Neste dia, 15 de janeiro de 1989: Campeonato Mundial de Futsal de 1989. Vencedor: Brasil.\nhttps://holosportranking.com/pt/jour/2027-01-15/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-15/cejour/",
+    "bsky": "Accadde oggi, 15 gennaio 1989: FIFA Futsal World Championship 1989. Vincitore: Brasile.\nhttps://holosportranking.com/it/jour/2027-01-15/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-16",
+  "defi": {
+   "type": "q_fem",
+   "opts": [
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    },
+    {
+     "fr": "Ukraine",
+     "en": "Ukraine",
+     "n": "Ukraine",
+     "es": "Ucrania",
+     "de": "Ukraine",
+     "pt": "Ucrânia",
+     "it": "Ucraina"
+    },
+    {
+     "fr": "Australie",
+     "en": "Australia",
+     "n": "Australie",
+     "es": "Australia",
+     "de": "Australien",
+     "pt": "Austrália",
+     "it": "Australia"
+    },
+    {
+     "fr": "Argentine",
+     "en": "Argentina",
+     "n": "Argentine",
+     "es": "Argentina",
+     "de": "Argentinien",
+     "pt": "Argentina",
+     "it": "Argentina"
+    }
+   ],
+   "ok": 0,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?",
+    "x": "Classement féminin : Italie 6e, Australie 9e, Ukraine 19e, Argentine 32e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in the HSR women's ranking?",
+    "x": "Women's ranking: Italy 6th, Australia 9th, Ukraine 19th, Argentina 32nd."
+   },
+   "lien": "#genre",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?",
+    "x": "Clasificación femenina: Italia 6.ª, Australia 9.ª, Ucrania 19.ª, Argentina 32.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?",
+    "x": "Frauenrangliste: Italien 6., Australien 9., Ukraine 19., Argentinien 32."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada na classificação feminina HSR?",
+    "x": "Classificação feminina: Itália 6.ª, Austrália 9.ª, Ucrânia 19.ª, Argentina 32.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella classifica femminile HSR?",
+    "x": "Classifica femminile: Italia 6ª, Australia 9ª, Ucraina 19ª, Argentina 32ª."
+   }
+  },
+  "cejour": {
+   "q": "Q1154992",
+   "wq": "Q319008",
+   "annee": 2011,
+   "n": "Chine",
+   "iso": "cn",
+   "fr": {
+    "t": "Masters 2011",
+    "w": "Ding Junhui (Chine)",
+    "date": "16 janvier 2011",
+    "x": "Classement HSR actuel en snooker : Chine, 2e (341,8 points sur 1000).",
+    "sport": "Snooker"
+   },
+   "en": {
+    "t": "2011 Masters",
+    "w": "Ding Junhui (China)",
+    "date": "16 January 2011",
+    "x": "Current HSR snooker ranking: China, 2nd (341.8 points out of 1,000).",
+    "sport": "Snooker"
+   },
+   "lien": "#sport/snooker",
+   "src": "https://www.wikidata.org/wiki/Q1154992",
+   "es": {
+    "t": "Masters de 2011",
+    "w": "Ding Junhui (China)",
+    "date": "16 de enero de 2011",
+    "x": "Clasificación HSR actual de snooker: China, 2.ª (341,8 puntos sobre 1000).",
+    "sport": "Snooker"
+   },
+   "de": {
+    "t": "Masters 2011",
+    "w": "Ding Junhui (China)",
+    "date": "16. Januar 2011",
+    "x": "Aktuelle HSR-Rangliste Snooker: China, 2. (341,8 Punkte von 1000).",
+    "sport": "Snooker"
+   },
+   "pt": {
+    "t": "2011 Masters",
+    "w": "Ding Junhui (China)",
+    "date": "16 de janeiro de 2011",
+    "x": "Classificação HSR atual de snooker: China, 2.ª (341,8 pontos em 1000).",
+    "sport": "Sinuca inglesa"
+   },
+   "it": {
+    "t": "2011 Masters",
+    "w": "Ding Junhui (Cina)",
+    "date": "16 gennaio 2011",
+    "x": "Classifica HSR attuale – snooker: Cina, 2ª (341,8 punti su 1000).",
+    "sport": "Snooker"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-16/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?\nA) Italie B) Ukraine C) Australie D) Argentine\nRéponse : https://holosportranking.com/jour/2027-01-16/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-16/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in the HSR women's ranking?\nA) Italy B) Ukraine C) Australia D) Argentina\nAnswer: https://holosportranking.com/en/jour/2027-01-16/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-16/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?\nA) Italia B) Ucrania C) Australia D) Argentina\nRespuesta: https://holosportranking.com/es/jour/2027-01-16/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-16/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?\nA) Italien B) Ukraine C) Australien D) Argentinien\nAntwort: https://holosportranking.com/de/jour/2027-01-16/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-16/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada na classificação feminina HSR?\nA) Itália B) Ucrânia C) Austrália D) Argentina\nResposta: https://holosportranking.com/pt/jour/2027-01-16/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-16/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella classifica femminile HSR?\nA) Italia B) Ucraina C) Australia D) Argentina\nRisposta: https://holosportranking.com/it/jour/2027-01-16/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-16/cejour/",
+    "bsky": "Ce jour-là, le 16 janvier 2011 : Masters 2011. Vainqueur : Ding Junhui (Chine).\nhttps://holosportranking.com/jour/2027-01-16/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-16/cejour/",
+    "bsky": "On this day, 16 January 2011: 2011 Masters. Winner: Ding Junhui (China).\nhttps://holosportranking.com/en/jour/2027-01-16/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-16/cejour/",
+    "bsky": "Un día como hoy, el 16 de enero de 2011: Masters de 2011. Ganador: Ding Junhui (China).\nhttps://holosportranking.com/es/jour/2027-01-16/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-16/cejour/",
+    "bsky": "An diesem Tag, 16. Januar 2011: Masters 2011. Sieger: Ding Junhui (China).\nhttps://holosportranking.com/de/jour/2027-01-16/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-16/cejour/",
+    "bsky": "Neste dia, 16 de janeiro de 2011: 2011 Masters. Vencedor: Ding Junhui (China).\nhttps://holosportranking.com/pt/jour/2027-01-16/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-16/cejour/",
+    "bsky": "Accadde oggi, 16 gennaio 2011: 2011 Masters. Vincitore: Ding Junhui (Cina).\nhttps://holosportranking.com/it/jour/2027-01-16/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-17",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Égypte",
+     "en": "Egypt",
+     "n": "Égypte",
+     "es": "Egipto",
+     "de": "Ägypten",
+     "pt": "Egito",
+     "it": "Egitto"
+    },
+    {
+     "fr": "Iran",
+     "en": "Iran",
+     "n": "Iran",
+     "es": "Irán",
+     "de": "Iran",
+     "pt": "Irã",
+     "it": "Iran"
+    },
+    {
+     "fr": "Kazakhstan",
+     "en": "Kazakhstan",
+     "n": "Kazakhstan",
+     "es": "Kazajistán",
+     "de": "Kasachstan",
+     "pt": "Cazaquistão",
+     "it": "Kazakistan"
+    },
+    {
+     "fr": "Turquie",
+     "en": "Türkiye",
+     "n": "Turquie",
+     "es": "Turquía",
+     "de": "Türkei",
+     "pt": "Turquia",
+     "it": "Turchia"
+    }
+   ],
+   "ok": 0,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en karaté dans le classement HSR ?",
+    "x": "Classement HSR en karaté : 1re Égypte (108,0 points sur 1000), 2e Turquie (69,2), 3e Japon (69,2)."
+   },
+   "en": {
+    "q": "Which nation is world number one in karaté in the HSR ranking?",
+    "x": "HSR karaté ranking: 1st Egypt (108.0 points out of 1,000), 2nd Türkiye (69.2), 3rd Japan (69.2)."
+   },
+   "lien": "#sport/karate",
+   "edition": "novembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en karaté en la clasificación HSR?",
+    "x": "Clasificación HSR de karaté: 1.ª Egipto (108,0 puntos sobre 1000), 2.ª Turquía (69,2), 3.ª Japón (69,2)."
+   },
+   "de": {
+    "q": "Karaté: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Karaté: 1. Ägypten (108,0 Punkte von 1000), 2. Türkei (69,2), 3. Japan (69,2)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em karaté na classificação HSR?",
+    "x": "Classificação HSR de karaté: 1.ª Egito (108,0 pontos em 1000), 2.ª Turquia (69,2), 3.ª Japão (69,2)."
+   },
+   "it": {
+    "q": "Karaté: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – karaté: 1ª Egitto (108,0 punti su 1000), 2ª Turchia (69,2), 3ª Giappone (69,2)."
+   }
+  },
+  "cejour": {
+   "q": "Q746734",
+   "wq": "Q185686",
+   "annee": 1954,
+   "n": "Suède",
+   "iso": "se",
+   "fr": {
+    "t": "Championnat du monde masculin de handball 1954",
+    "w": "Équipe de Suède masculine de handball",
+    "date": "17 janvier 1954",
+    "x": "Classement HSR actuel en handball : Suède, 7e (47,5 points sur 1000).",
+    "sport": "Handball"
+   },
+   "en": {
+    "t": "1954 World Men's Handball Championship",
+    "w": "Sweden men's national handball team",
+    "date": "17 January 1954",
+    "x": "Current HSR handball ranking: Sweden, 7th (47.5 points out of 1,000).",
+    "sport": "Handball"
+   },
+   "lien": "#sport/handball",
+   "src": "https://www.wikidata.org/wiki/Q746734",
+   "es": {
+    "t": "Campeonato Mundial de Balonmano Masculino de 1954",
+    "w": "Suecia",
+    "date": "17 de enero de 1954",
+    "x": "Clasificación HSR actual de balonmano: Suecia, 7.ª (47,5 puntos sobre 1000).",
+    "sport": "Balonmano"
+   },
+   "de": {
+    "t": "Handball-Weltmeisterschaft der Herren 1954",
+    "w": "Schweden",
+    "date": "17. Januar 1954",
+    "x": "Aktuelle HSR-Rangliste Handball: Schweden, 7. (47,5 Punkte von 1000).",
+    "sport": "Handball"
+   },
+   "pt": {
+    "t": "Campeonato Mundial de Handebol Masculino de 1954",
+    "w": "Suécia",
+    "date": "17 de janeiro de 1954",
+    "x": "Classificação HSR atual de handebol: Suécia, 7.ª (47,5 pontos em 1000).",
+    "sport": "Andebol"
+   },
+   "it": {
+    "t": "Campionato mondiale di pallamano maschile 1954",
+    "w": "Svezia",
+    "date": "17 gennaio 1954",
+    "x": "Classifica HSR attuale – pallamano: Svezia, 7ª (47,5 punti su 1000).",
+    "sport": "Pallamano"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-17/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en karaté dans le classement HSR ?\nA) Égypte B) Iran C) Kazakhstan D) Turquie\nRéponse : https://holosportranking.com/jour/2027-01-17/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-17/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in karaté in the HSR ranking?\nA) Egypt B) Iran C) Kazakhstan D) Türkiye\nAnswer: https://holosportranking.com/en/jour/2027-01-17/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-17/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en karaté en la clasificación HSR?\nA) Egipto B) Irán C) Kazajistán D) Turquía\nRespuesta: https://holosportranking.com/es/jour/2027-01-17/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-17/defi/",
+    "bsky": "Die Frage des Tages HSR: Karaté: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Ägypten B) Iran C) Kasachstan D) Türkei\nAntwort: https://holosportranking.com/de/jour/2027-01-17/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-17/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em karaté na classificação HSR?\nA) Egito B) Irã C) Cazaquistão D) Turquia\nResposta: https://holosportranking.com/pt/jour/2027-01-17/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-17/defi/",
+    "bsky": "La sfida del giorno HSR: Karaté: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Egitto B) Iran C) Kazakistan D) Turchia\nRisposta: https://holosportranking.com/it/jour/2027-01-17/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-17/cejour/",
+    "bsky": "Ce jour-là, le 17 janvier 1954 : Championnat du monde masculin de handball 1954. Vainqueur : Équipe de Suède masculine de handball.\nhttps://holosportranking.com/jour/2027-01-17/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-17/cejour/",
+    "bsky": "On this day, 17 January 1954: 1954 World Men's Handball Championship. Winner: Sweden men's national handball team.\nhttps://holosportranking.com/en/jour/2027-01-17/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-17/cejour/",
+    "bsky": "Un día como hoy, el 17 de enero de 1954: Campeonato Mundial de Balonmano Masculino de 1954. Ganador: Suecia.\nhttps://holosportranking.com/es/jour/2027-01-17/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-17/cejour/",
+    "bsky": "An diesem Tag, 17. Januar 1954: Handball-Weltmeisterschaft der Herren 1954. Sieger: Schweden.\nhttps://holosportranking.com/de/jour/2027-01-17/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-17/cejour/",
+    "bsky": "Neste dia, 17 de janeiro de 1954: Campeonato Mundial de Handebol Masculino de 1954. Vencedor: Suécia.\nhttps://holosportranking.com/pt/jour/2027-01-17/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-17/cejour/",
+    "bsky": "Accadde oggi, 17 gennaio 1954: Campionato mondiale di pallamano maschile 1954. Vincitore: Svezia.\nhttps://holosportranking.com/it/jour/2027-01-17/cejour/"
    }
   }
  }

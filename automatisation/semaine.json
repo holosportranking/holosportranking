@@ -1,5 +1,679 @@
 [
  {
+  "id": "2026-12-14",
+  "publie": "2026-12-14",
+  "du": "2026-12-14",
+  "au": "2026-12-20",
+  "chiffre": {
+   "v": "30 %",
+   "fr": {
+    "t": "du score de l'Égypte vient du squash",
+    "x": "Dans HSR, l'Égypte détient 347 points de squash sur 1 000, près de trois fois plus que la France, deuxième nation du sport (122,5 points). Pondérés par le poids de la fédération (0,79), ces points lui rapportent 275,6 points de score, soit 29,7 % de son score (928 points, 28e place du classement sportif). Avec le pentathlon moderne (255,1 points de score, 27,5 %), deux sports font 57,2 % de son score, alors qu'elle marque dans 14 fédérations. Les championnats du monde de squash par équipes, du 14 au 19 décembre à Cheongju (Corée du Sud), remettent en jeu les deux titres qu'elle détient."
+   },
+   "en": {
+    "t": "of Egypt's score comes from squash",
+    "x": "In HSR, Egypt holds 347 of the 1,000 squash points, almost three times as many as France, the sport's second nation (122.5 points). Weighted by the federation's weight (0.79), these points give it 275.6 score points, or 29.7% of its score (928 points, 28th in the sporting ranking). Together with modern pentathlon (255.1 score points, 27.5%), two sports make up 57.2% of its score, although it scores in 14 federations. The World Team Squash Championships, from 14 to 19 December in Cheongju (South Korea), put both of its titles back at stake."
+   },
+   "es": {
+    "t": "de la puntuación de Egipto procede del squash",
+    "x": "En HSR, Egipto tiene 347 de los 1.000 puntos del squash, casi el triple que Francia, segunda nación de este deporte (122,5 puntos). Ponderados por el peso de la federación (0,79), estos puntos le aportan 275,6 puntos de puntuación, es decir, el 29,7 % de su puntuación (928 puntos, puesto 28 de la clasificación deportiva). Junto con el pentatlón moderno (255,1 puntos de puntuación, el 27,5 %), dos deportes suman el 57,2 % de su puntuación, aunque puntúa en 14 federaciones. Los Campeonatos del Mundo de squash por equipos, del 14 al 19 de diciembre en Cheongju (Corea del Sur), vuelven a poner en juego sus dos títulos."
+   },
+   "de": {
+    "t": "der Punktzahl Ägyptens stammen aus dem Squash",
+    "x": "In HSR hält Ägypten 347 der 1.000 Squash-Punkte, fast dreimal so viele wie Frankreich, die zweitbeste Nation dieser Sportart (122,5 Punkte). Gewichtet mit dem Gewicht des Verbands (0,79) bringen diese Punkte 275,6 Punkte ein, also 29,7 % seiner Punktzahl (928 Punkte, Platz 28 der Sportrangliste). Zusammen mit dem Modernen Fünfkampf (255,1 Punkte, 27,5 %) machen zwei Sportarten 57,2 % seiner Punktzahl aus, obwohl Ägypten in 14 Verbänden punktet. Die Squash-Mannschaftsweltmeisterschaften vom 14. bis 19. Dezember in Cheongju (Südkorea) stellen seine beiden Titel erneut zur Disposition."
+   },
+   "pt": {
+    "t": "da pontuação do Egito vem do squash",
+    "x": "Na HSR, o Egito detém 347 dos 1.000 pontos do squash, quase o triplo da França, segunda nação do esporte (122,5 pontos). Ponderados pelo peso da federação (0,79), esses pontos lhe rendem 275,6 pontos de pontuação, ou seja, 29,7% de sua pontuação (928 pontos, 28º lugar na classificação esportiva). Com o pentatlo moderno (255,1 pontos de pontuação, 27,5%), dois esportes somam 57,2% de sua pontuação, embora pontue em 14 federações. Os Campeonatos Mundiais de squash por equipes, de 14 a 19 de dezembro em Cheongju (Coreia do Sul), voltam a colocar em jogo os dois títulos que detém."
+   },
+   "it": {
+    "t": "del punteggio dell'Egitto viene dallo squash",
+    "x": "In HSR, l'Egitto detiene 347 dei 1.000 punti dello squash, quasi il triplo della Francia, seconda nazione di questo sport (122,5 punti). Ponderati con il peso della federazione (0,79), questi punti gli portano 275,6 punti di punteggio, cioè il 29,7% del suo punteggio (928 punti, 28º posto nella classifica sportiva). Insieme al pentathlon moderno (255,1 punti di punteggio, 27,5%), due sport fanno il 57,2% del suo punteggio, pur facendo punti in 14 federazioni. I Campionati del mondo di squash a squadre, dal 14 al 19 dicembre a Cheongju (Corea del Sud), rimettono in palio i due titoli che detiene."
+   },
+   "lien": "#sport/world-squash",
+   "lien_fr": "Voir le détail du squash",
+   "lien_en": "See the squash breakdown",
+   "lien_es": "Ver el detalle del squash",
+   "lien_de": "Details zum Squash ansehen",
+   "lien_pt": "Ver o detalhe do squash",
+   "lien_it": "Vedi il dettaglio dello squash",
+   "sources": [
+    {
+     "fr": "HSR, édition de novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "en": "HSR, November 2026 edition (classement_nations.csv, resultats_competitions.csv)",
+     "es": "HSR, edición de noviembre de 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "de": "HSR, Ausgabe November 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "pt": "HSR, edição de novembro de 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "it": "HSR, edizione di novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    },
+    {
+     "fr": "Championnats du monde de squash par équipes 2026 (dates, poules masculines) : BOL News, 9 décembre 2026",
+     "en": "2026 World Team Squash Championships (dates, men's pools): BOL News, 9 December 2026",
+     "es": "Campeonatos del Mundo de squash por equipos 2026 (fechas, grupos masculinos): BOL News, 9 de diciembre de 2026",
+     "de": "Squash-Mannschafts-WM 2026 (Termine, Gruppen der Männer): BOL News, 9. Dezember 2026",
+     "pt": "Campeonatos Mundiais de squash por equipes 2026 (datas, grupos masculinos): BOL News, 9 de dezembro de 2026",
+     "it": "Campionati del mondo di squash a squadre 2026 (date, gironi maschili): BOL News, 9 dicembre 2026",
+     "u": "https://bolnews.com/sports/pakistan-squash-team-to-depart-for-south-korea-for-world-team-championship"
+    }
+   ]
+  },
+  "agenda": [
+   {
+    "debut": "2026-12-14",
+    "fin": "2026-12-19",
+    "c": "SQH-WT",
+    "c2": "SQF-WT",
+    "nations": [
+     "Égypte",
+     "Royaume-Uni",
+     "France",
+     "Suisse",
+     "États-Unis",
+     "Allemagne",
+     "Inde",
+     "Hong Kong",
+     "Malaisie",
+     "Japon"
+    ],
+    "fr": {
+     "nom": "Championnats du monde de squash par équipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corée du Sud)",
+     "x": "Du lundi 14 au samedi 19 décembre, Cheongju accueille 49 équipes de 28 fédérations, 25 chez les hommes et 24 chez les femmes ; la phase à élimination directe commence le 16 décembre. Dans HSR, chacun des deux tableaux compte pour 200 points de la fédération de squash, et chaque titre vaut 50 points de la fédération, soit 39,7 points de score. L'Égypte, tenante des deux titres depuis Hong Kong en 2024, en tire aujourd'hui 100 points ; sans les 50 points du titre masculin, elle reculerait de la 30e à la 32e place de la performance réelle. Un titre masculin ferait monter Hong Kong de la 55e à la 48e place du classement sportif et la Malaisie de la 51e à la 47e. Le tableau ci-dessous porte sur le tournoi masculin."
+    },
+    "en": {
+     "nom": "World Team Squash Championships",
+     "sport": "Squash",
+     "lieu": "Cheongju (South Korea)",
+     "x": "From Monday 14 to Saturday 19 December, Cheongju hosts 49 teams from 28 federations, 25 men's and 24 women's; the knockout stage starts on 16 December. In HSR, each of the two events counts for 200 squash federation points, and each title is worth 50 federation points, or 39.7 score points. Egypt, holder of both titles since Hong Kong 2024, currently draws 100 points from them; without the 50 points of the men's title, it would drop from 30th to 32nd in overall performance. A men's title would lift Hong Kong from 55th to 48th in the sporting ranking and Malaysia from 51st to 47th. The table below covers the men's event."
+    },
+    "es": {
+     "nom": "Campeonatos del Mundo de squash por equipos",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sur)",
+     "x": "Del lunes 14 al sábado 19 de diciembre, Cheongju acoge a 49 equipos de 28 federaciones, 25 masculinos y 24 femeninos; la fase eliminatoria empieza el 16 de diciembre. En HSR, cada uno de los dos cuadros cuenta 200 puntos de la federación de squash, y cada título vale 50 puntos de la federación, es decir, 39,7 puntos de puntuación. Egipto, vigente campeón de ambos títulos desde Hong Kong 2024, obtiene hoy 100 puntos de ellos; sin los 50 puntos del título masculino, bajaría del puesto 30 al 32 del rendimiento real. Un título masculino haría subir a Hong Kong del puesto 55 al 48 de la clasificación deportiva y a Malasia del 51 al 47. La tabla siguiente se refiere al torneo masculino."
+    },
+    "de": {
+     "nom": "Squash-Mannschaftsweltmeisterschaften",
+     "sport": "Squash",
+     "lieu": "Cheongju (Südkorea)",
+     "x": "Von Montag, 14., bis Samstag, 19. Dezember, empfängt Cheongju 49 Teams aus 28 Verbänden, 25 bei den Männern und 24 bei den Frauen; die K.-o.-Runde beginnt am 16. Dezember. In HSR zählt jeder der beiden Wettbewerbe 200 Punkte des Squash-Verbands, und jeder Titel ist 50 Verbandspunkte wert, also 39,7 Punkte. Ägypten, Titelverteidiger in beiden Wettbewerben seit Hongkong 2024, erhält daraus derzeit 100 Punkte; ohne die 50 Punkte des Männertitels fiele es in der tatsächlichen Leistung von Platz 30 auf Platz 32. Ein Männertitel brächte Hongkong in der Sportrangliste von Platz 55 auf Platz 48 und Malaysia von Platz 51 auf Platz 47. Die Tabelle unten betrifft das Turnier der Männer."
+    },
+    "pt": {
+     "nom": "Campeonatos Mundiais de squash por equipes",
+     "sport": "Squash",
+     "lieu": "Cheongju (Coreia do Sul)",
+     "x": "De segunda-feira, 14, a sábado, 19 de dezembro, Cheongju recebe 49 equipes de 28 federações, 25 masculinas e 24 femininas; a fase eliminatória começa em 16 de dezembro. Na HSR, cada uma das duas chaves vale 200 pontos da federação de squash, e cada título vale 50 pontos da federação, ou seja, 39,7 pontos de pontuação. O Egito, atual campeão dos dois títulos desde Hong Kong 2024, obtém hoje 100 pontos deles; sem os 50 pontos do título masculino, cairia do 30º para o 32º lugar no desempenho real. Um título masculino faria Hong Kong subir do 55º para o 48º lugar na classificação esportiva e a Malásia do 51º para o 47º. A tabela abaixo refere-se ao torneio masculino."
+    },
+    "it": {
+     "nom": "Campionati del mondo di squash a squadre",
+     "sport": "Squash",
+     "lieu": "Cheongju (Corea del Sud)",
+     "x": "Da lunedì 14 a sabato 19 dicembre, Cheongju ospita 49 squadre di 28 federazioni, 25 maschili e 24 femminili; la fase a eliminazione diretta inizia il 16 dicembre. In HSR, ciascuno dei due tabelloni vale 200 punti della federazione dello squash, e ogni titolo vale 50 punti della federazione, cioè 39,7 punti di punteggio. L'Egitto, detentore dei due titoli da Hong Kong 2024, ne ricava oggi 100 punti; senza i 50 punti del titolo maschile, scenderebbe dal 30º al 32º posto nella prestazione reale. Un titolo maschile farebbe salire Hong Kong dal 55º al 48º posto nella classifica sportiva e la Malesia dal 51º al 47º. La tabella qui sotto riguarda il torneo maschile."
+    },
+    "sources": [
+     {
+      "fr": "Championnats du monde de squash par équipes 2026 (dates, poules masculines) : BOL News, 9 décembre 2026",
+      "en": "2026 World Team Squash Championships (dates, men's pools): BOL News, 9 December 2026",
+      "es": "Campeonatos del Mundo de squash por equipos 2026 (fechas, grupos masculinos): BOL News, 9 de diciembre de 2026",
+      "de": "Squash-Mannschafts-WM 2026 (Termine, Gruppen der Männer): BOL News, 9. Dezember 2026",
+      "pt": "Campeonatos Mundiais de squash por equipes 2026 (datas, grupos masculinos): BOL News, 9 de dezembro de 2026",
+      "it": "Campionati del mondo di squash a squadre 2026 (date, gironi maschili): BOL News, 9 dicembre 2026",
+      "u": "https://bolnews.com/sports/pakistan-squash-team-to-depart-for-south-korea-for-world-team-championship"
+     },
+     {
+      "fr": "Tirage féminin et phase finale : The Star, 10 décembre 2026",
+      "en": "Women's draw and knockout stage: The Star, 10 December 2026",
+      "es": "Sorteo femenino y fase final: The Star, 10 de diciembre de 2026",
+      "de": "Auslosung der Frauen und K.-o.-Runde: The Star, 10. Dezember 2026",
+      "pt": "Sorteio feminino e fase final: The Star, 10 de dezembro de 2026",
+      "it": "Sorteggio femminile e fase finale: The Star, 10 dicembre 2026",
+      "u": "https://www.thestar.com.my/sport/squash/2026/12/10/sivasangari-and-co-get-favourable-draw-boost-at-world-team-meet"
+     },
+     {
+      "fr": "HSR, édition de novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "en": "HSR, November 2026 edition (classement_nations.csv, resultats_competitions.csv)",
+      "es": "HSR, edición de noviembre de 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "de": "HSR, Ausgabe November 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "pt": "HSR, edição de novembro de 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "it": "HSR, edizione di novembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "u": "https://holosportranking.com/#donnees"
+     }
+    ],
+    "enjeux": {
+     "c": "SQH-WT",
+     "comp": "Championnats du monde par équipes WSF 2024, Hong Kong",
+     "f": "World Squash",
+     "pts": 200,
+     "p1": 50.0,
+     "val": 39.7,
+     "w": 0.79,
+     "nations": [
+      {
+       "n": "Égypte",
+       "engage": true,
+       "pts": 50,
+       "s0": 28,
+       "p0": 30,
+       "s_win": 28,
+       "p_win": 30,
+       "s_zero": 28,
+       "p_zero": 32,
+       "ds_win": 0.0,
+       "ds_zero": -39.5
+      },
+      {
+       "n": "Royaume-Uni",
+       "engage": true,
+       "pts": 36,
+       "s0": 4,
+       "p0": 2,
+       "s_win": 4,
+       "p_win": 2,
+       "s_zero": 4,
+       "p_zero": 2,
+       "ds_win": 11.1,
+       "ds_zero": -28.4
+      },
+      {
+       "n": "France",
+       "engage": true,
+       "pts": 25,
+       "s0": 3,
+       "p0": 1,
+       "s_win": 3,
+       "p_win": 1,
+       "s_zero": 3,
+       "p_zero": 1,
+       "ds_win": 19.8,
+       "ds_zero": -19.8
+      },
+      {
+       "n": "Suisse",
+       "engage": true,
+       "pts": 25,
+       "s0": 14,
+       "p0": 16,
+       "s_win": 14,
+       "p_win": 16,
+       "s_zero": 17,
+       "p_zero": 16,
+       "ds_win": 19.8,
+       "ds_zero": -19.8
+      },
+      {
+       "n": "États-Unis",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 1,
+       "p0": 3,
+       "s_win": 1,
+       "p_win": 3,
+       "s_zero": 1,
+       "p_zero": 3,
+       "ds_win": 39.5,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Allemagne",
+       "engage": true,
+       "pts": 16,
+       "s0": 6,
+       "p0": 7,
+       "s_win": 6,
+       "p_win": 7,
+       "s_zero": 6,
+       "p_zero": 7,
+       "ds_win": 26.9,
+       "ds_zero": -12.6
+      },
+      {
+       "n": "Inde",
+       "engage": true,
+       "pts": 16,
+       "s0": 16,
+       "p0": 28,
+       "s_win": 14,
+       "p_win": 27,
+       "s_zero": 17,
+       "p_zero": 28,
+       "ds_win": 26.9,
+       "ds_zero": -12.6
+      },
+      {
+       "n": "Hong Kong",
+       "engage": true,
+       "pts": 16,
+       "s0": 55,
+       "p0": 60,
+       "s_win": 48,
+       "p_win": 56,
+       "s_zero": 55,
+       "p_zero": 61,
+       "ds_win": 26.9,
+       "ds_zero": -12.6
+      },
+      {
+       "n": "Malaisie",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 51,
+       "p0": 61,
+       "s_win": 47,
+       "p_win": 56,
+       "s_zero": 51,
+       "p_zero": 61,
+       "ds_win": 39.5,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Japon",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 5,
+       "p0": 5,
+       "s_win": 5,
+       "p_win": 4,
+       "s_zero": 5,
+       "p_zero": 5,
+       "ds_win": 39.5,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Colombie",
+       "engage": false,
+       "pts": 16,
+       "s0": 41,
+       "p0": 41,
+       "s_zero": 41,
+       "p_zero": 41,
+       "ds_zero": -12.6
+      }
+     ]
+    },
+    "fed": "World Squash",
+    "pts": 400.0,
+    "tenant": [
+     "Égypte"
+    ]
+   },
+   {
+    "debut": "2026-12-11",
+    "fin": "2027-01-03",
+    "c": "DARH-WC",
+    "nations": [
+     "Royaume-Uni",
+     "Pays-Bas"
+    ],
+    "fr": {
+     "nom": "Championnat du monde PDC de fléchettes",
+     "sport": "Fléchettes",
+     "lieu": "Londres (Royaume-Uni)",
+     "x": "Commencé le vendredi 11 décembre à l'Alexandra Palace, dont le Great Hall l'accueille pour la première fois, le championnat du monde PDC (128 joueurs) se poursuit toute la semaine ; après une pause du 24 au 27 décembre, la finale se jouera le dimanche 3 janvier 2027. Dans HSR, l'édition 2026 rapporte aujourd'hui 257,4 points de la fédération des fléchettes (WDF) au Royaume-Uni, nation du tenant du titre, et 92,7 aux Pays-Bas, nation du finaliste battu 7-1 en janvier. La victoire vaut 91,9 points de la fédération, soit 49,0 points de score. Sans ces points, le Royaume-Uni garderait sa 4e place du classement sportif, et les Pays-Bas reculeraient de la 8e à la 9e place de la performance réelle. L'édition 2026-2027 devrait remplacer celle de 2026 une fois la finale jouée."
+    },
+    "en": {
+     "nom": "PDC World Darts Championship",
+     "sport": "Darts",
+     "lieu": "London (United Kingdom)",
+     "x": "Under way since Friday 11 December at Alexandra Palace, whose Great Hall hosts it for the first time, the PDC World Championship (128 players) continues all week; after a break from 24 to 27 December, the final will be played on Sunday 3 January 2027. In HSR, the 2026 edition currently gives 257.4 darts federation (WDF) points to the United Kingdom, nation of the defending champion, and 92.7 to the Netherlands, nation of the runner-up beaten 7-1 in January. Victory is worth 91.9 federation points, or 49.0 score points. Without those points, the United Kingdom would keep its 4th place in the sporting ranking, and the Netherlands would drop from 8th to 9th in overall performance. The 2026/27 edition should replace the 2026 one once the final has been played."
+    },
+    "es": {
+     "nom": "Campeonato del Mundo PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "Iniciado el viernes 11 de diciembre en el Alexandra Palace, cuyo Great Hall lo acoge por primera vez, el Campeonato del Mundo PDC (128 jugadores) continúa toda la semana; tras una pausa del 24 al 27 de diciembre, la final se jugará el domingo 3 de enero de 2027. En HSR, la edición de 2026 da hoy 257,4 puntos de la federación de dardos (WDF) al Reino Unido, nación del vigente campeón, y 92,7 a los Países Bajos, nación del finalista derrotado por 7-1 en enero. La victoria vale 91,9 puntos de la federación, es decir, 49,0 puntos de puntuación. Sin esos puntos, el Reino Unido mantendría su 4.º puesto en la clasificación deportiva, y los Países Bajos bajarían del 8.º al 9.º puesto del rendimiento real. La edición 2026-2027 debería sustituir a la de 2026 una vez jugada la final."
+    },
+    "de": {
+     "nom": "PDC-Darts-Weltmeisterschaft",
+     "sport": "Darts",
+     "lieu": "London (Vereinigtes Königreich)",
+     "x": "Die PDC-Weltmeisterschaft (128 Spieler) läuft seit Freitag, 11. Dezember, im Alexandra Palace, dessen Great Hall sie zum ersten Mal ausrichtet, und geht die ganze Woche weiter; nach einer Pause vom 24. bis 27. Dezember wird das Finale am Sonntag, 3. Januar 2027, gespielt. In HSR bringt die Ausgabe 2026 derzeit dem Vereinigten Königreich, der Nation des Titelverteidigers, 257,4 Punkte des Darts-Verbands (WDF) und den Niederlanden, der Nation des im Januar mit 1:7 unterlegenen Finalisten, 92,7 Punkte. Der Sieg ist 91,9 Verbandspunkte wert, also 49,0 Punkte. Ohne diese Punkte bliebe das Vereinigte Königreich 4. der Sportrangliste, und die Niederlande fielen in der tatsächlichen Leistung vom 8. auf den 9. Platz zurück. Die Ausgabe 2026/27 dürfte die von 2026 ersetzen, sobald das Finale gespielt ist."
+    },
+    "pt": {
+     "nom": "Campeonato Mundial PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "Iniciado na sexta-feira, 11 de dezembro, no Alexandra Palace, cujo Great Hall o recebe pela primeira vez, o Campeonato Mundial PDC (128 jogadores) continua durante toda a semana; após uma pausa de 24 a 27 de dezembro, a final será disputada no domingo, 3 de janeiro de 2027. Na HSR, a edição de 2026 dá hoje 257,4 pontos da federação de dardos (WDF) ao Reino Unido, nação do atual campeão, e 92,7 aos Países Baixos, nação do finalista derrotado por 7-1 em janeiro. A vitória vale 91,9 pontos da federação, ou seja, 49,0 pontos de pontuação. Sem esses pontos, o Reino Unido manteria o 4.º lugar na classificação esportiva, e os Países Baixos cairiam do 8.º para o 9.º lugar no desempenho real. A edição 2026-2027 deverá substituir a de 2026 assim que a final for disputada."
+    },
+    "it": {
+     "nom": "Campionato del mondo PDC di freccette",
+     "sport": "Freccette",
+     "lieu": "Londra (Regno Unito)",
+     "x": "Iniziato venerdì 11 dicembre all'Alexandra Palace, la cui Great Hall lo ospita per la prima volta, il Campionato del mondo PDC (128 giocatori) prosegue per tutta la settimana; dopo una pausa dal 24 al 27 dicembre, la finale si giocherà domenica 3 gennaio 2027. In HSR, l'edizione 2026 vale oggi 257,4 punti della federazione delle freccette (WDF) per il Regno Unito, nazione del campione in carica, e 92,7 per i Paesi Bassi, nazione del finalista battuto 7-1 a gennaio. La vittoria vale 91,9 punti della federazione, cioè 49,0 punti di punteggio. Senza questi punti, il Regno Unito manterrebbe il 4º posto nella classifica sportiva, mentre i Paesi Bassi scenderebbero dall'8º al 9º posto nella prestazione reale. L'edizione 2026-2027 dovrebbe sostituire quella del 2026 una volta giocata la finale."
+    },
+    "sources": [
+     {
+      "fr": "Dates du championnat du monde PDC 2026-2027 : Sky Sports",
+      "en": "2026/27 PDC World Championship dates: Sky Sports",
+      "es": "Fechas del Campeonato del Mundo PDC 2026-2027: Sky Sports",
+      "de": "Termine der PDC-Weltmeisterschaft 2026/27: Sky Sports",
+      "pt": "Datas do Campeonato Mundial PDC 2026-2027: Sky Sports",
+      "it": "Date del Campionato del mondo PDC 2026-2027: Sky Sports",
+      "u": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time"
+     },
+     {
+      "fr": "Calendrier du championnat du monde PDC 2026-2027 : LiveScore",
+      "en": "2026/27 PDC World Championship schedule: LiveScore",
+      "es": "Calendario del Campeonato del Mundo PDC 2026-2027: LiveScore",
+      "de": "Spielplan der PDC-Weltmeisterschaft 2026/27: LiveScore",
+      "pt": "Calendário do Campeonato Mundial PDC 2026-2027: LiveScore",
+      "it": "Calendario del Campionato del mondo PDC 2026-2027: LiveScore",
+      "u": "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/"
+     },
+     {
+      "fr": "Tirage au sort du championnat du monde : VAVEL (1er décembre 2026)",
+      "en": "World Championship draw: VAVEL (1 December 2026)",
+      "es": "Sorteo del Campeonato del Mundo: VAVEL (1 de diciembre de 2026)",
+      "de": "Auslosung der Weltmeisterschaft: VAVEL (1. Dezember 2026)",
+      "pt": "Sorteio do Campeonato Mundial: VAVEL (1 de dezembro de 2026)",
+      "it": "Sorteggio del Campionato del mondo: VAVEL (1 dicembre 2026)",
+      "u": "https://www.vavel.com/en/more-sport/2026/12/01/1281636-world-darts-championship-draw-james-wade-handed-beau-greaves-showdown.html"
+     },
+     {
+      "fr": "Tirage du premier tour : Flashscore",
+      "en": "First-round draw: Flashscore",
+      "es": "Sorteo de la primera ronda: Flashscore",
+      "de": "Auslosung der ersten Runde: Flashscore",
+      "pt": "Sorteio da primeira rodada: Flashscore",
+      "it": "Sorteggio del primo turno: Flashscore",
+      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-draw-littler-to-face-kist-in-first-round-at-ally-pally/ppQVxkLH/"
+     }
+    ],
+    "enjeux": {
+     "c": "DARH-WC",
+     "comp": "Championnat du monde PDC 2026 – hommes",
+     "f": "WDF",
+     "pts": 250,
+     "p1": 91.9,
+     "val": 49.0,
+     "w": 0.53,
+     "nations": [
+      {
+       "n": "Royaume-Uni",
+       "engage": true,
+       "pts": 257.4,
+       "s0": 4,
+       "p0": 2,
+       "s_win": 4,
+       "p_win": 2,
+       "s_zero": 4,
+       "p_zero": 2,
+       "ds_win": -87.7,
+       "ds_zero": -136.4
+      },
+      {
+       "n": "Pays-Bas",
+       "engage": true,
+       "pts": 92.7,
+       "s0": 11,
+       "p0": 8,
+       "s_win": 11,
+       "p_win": 8,
+       "s_zero": 11,
+       "p_zero": 9,
+       "ds_win": -0.4,
+       "ds_zero": -49.1
+      }
+     ]
+    },
+    "fed": "WDF",
+    "pts": 250.0,
+    "tenant": [
+     "Royaume-Uni"
+    ]
+   }
+  ],
+  "ensuite": [
+   {
+    "debut": "2027-01-13",
+    "fin": "2027-01-31",
+    "c": "HBH-WC",
+    "fr": {
+     "nom": "Championnat du monde masculin de handball",
+     "sport": "Handball",
+     "lieu": "Allemagne (Munich, Stuttgart, Kiel, Magdebourg, Hanovre, Cologne)"
+    },
+    "en": {
+     "nom": "Men's Handball World Championship",
+     "sport": "Handball",
+     "lieu": "Germany (Munich, Stuttgart, Kiel, Magdeburg, Hanover, Cologne)"
+    },
+    "es": {
+     "nom": "Campeonato del Mundo masculino de balonmano",
+     "sport": "Balonmano",
+     "lieu": "Alemania (Múnich, Stuttgart, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "de": {
+     "nom": "Handball-Weltmeisterschaft der Männer",
+     "sport": "Handball",
+     "lieu": "Deutschland (München, Stuttgart, Kiel, Magdeburg, Hannover, Köln)"
+    },
+    "pt": {
+     "nom": "Campeonato Mundial masculino de handebol",
+     "sport": "Handebol",
+     "lieu": "Alemanha (Munique, Stuttgart, Kiel, Magdeburgo, Hanôver, Colônia)"
+    },
+    "it": {
+     "nom": "Campionato del mondo maschile di pallamano",
+     "sport": "Pallamano",
+     "lieu": "Germania (Monaco di Baviera, Stoccarda, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "sources": [
+     {
+      "fr": "IHF",
+      "en": "IHF",
+      "es": "IHF",
+      "de": "IHF",
+      "pt": "IHF",
+      "it": "IHF",
+      "u": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship"
+     }
+    ],
+    "fed": "IHF",
+    "pts": 250.0,
+    "tenant": [
+     "Danemark"
+    ]
+   },
+   {
+    "debut": "2027-01-17",
+    "fin": "2027-01-31",
+    "c": "TNSH-OPE",
+    "c2": "TNSF-OPE",
+    "fr": {
+     "nom": "Open d'Australie (tableau principal)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australie)"
+    },
+    "en": {
+     "nom": "Australian Open (main draw)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "es": {
+     "nom": "Abierto de Australia (cuadro principal)",
+     "sport": "Tenis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "de": {
+     "nom": "Australian Open (Hauptfeld)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australien)"
+    },
+    "pt": {
+     "nom": "Aberto da Austrália (chave principal)",
+     "sport": "Tênis",
+     "lieu": "Melbourne (Austrália)"
+    },
+    "it": {
+     "nom": "Australian Open (tabellone principale)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "sources": [
+     {
+      "fr": "Ministry of Sport",
+      "en": "Ministry of Sport",
+      "es": "Ministry of Sport",
+      "de": "Ministry of Sport",
+      "pt": "Ministry of Sport",
+      "it": "Ministry of Sport",
+      "u": "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/"
+     }
+    ],
+    "fed": "ITF",
+    "pts": 46.4,
+    "tenant": [
+     "Espagne",
+     "États-Unis"
+    ]
+   }
+  ],
+  "duel": {
+   "a": "États-Unis",
+   "b": "Égypte",
+   "fr": {
+    "x": "Du 14 au 19 décembre, à Cheongju (Corée du Sud), les championnats du monde de squash par équipes réunissent les deux nations, finalistes du tournoi féminin de 2024, remporté par l'Égypte, qui détient aussi le titre masculin. Dans l'ensemble, les États-Unis mènent très nettement : 1ers du classement sportif (6 037,4 points de score contre 928) et 3es de la performance réelle contre 30es, ils marquent dans 53 fédérations contre 14 et devancent l'Égypte dans 50 sports, contre 6. Leur avance vient surtout de l'athlétisme, du basketball, des sports aquatiques, du golf et du tennis. L'Égypte reprend l'avantage en pentathlon moderne, en squash, en karaté, en handball et en wushu. Les États-Unis sont 1ers mondiaux dans 9 sports, l'Égypte dans 3."
+   },
+   "en": {
+    "x": "From 14 to 19 December in Cheongju (South Korea), the World Team Squash Championships bring together the two nations, finalists of the 2024 women's event, won by Egypt, which also holds the men's title. Overall, the United States lead by a wide margin: 1st in the sporting ranking (6,037.4 score points against 928) and 3rd in overall performance against 30th, they score in 53 federations against 14 and are ahead of Egypt in 50 sports, against 6. Their lead comes mainly from athletics, basketball, aquatics, golf and tennis. Egypt takes the advantage in modern pentathlon, squash, karate, handball and wushu. The United States are world number one in 9 sports, Egypt in 3."
+   },
+   "es": {
+    "x": "Del 14 al 19 de diciembre, en Cheongju (Corea del Sur), los Campeonatos del Mundo de squash por equipos reúnen a las dos naciones, finalistas del torneo femenino de 2024, ganado por Egipto, que también tiene el título masculino. En el conjunto, Estados Unidos va muy por delante: 1.º de la clasificación deportiva (6.037,4 puntos de puntuación frente a 928) y 3.º del rendimiento real frente al 30.º, puntúa en 53 federaciones frente a 14 y supera a Egipto en 50 deportes, frente a 6. Su ventaja procede sobre todo del atletismo, el baloncesto, los deportes acuáticos, el golf y el tenis. Egipto toma la delantera en pentatlón moderno, squash, kárate, balonmano y wushu. Estados Unidos es número uno mundial en 9 deportes; Egipto, en 3."
+   },
+   "de": {
+    "x": "Vom 14. bis 19. Dezember treffen sich bei den Squash-Mannschaftsweltmeisterschaften in Cheongju (Südkorea) die beiden Nationen, Finalisten des Frauenturniers 2024, das Ägypten gewann, das auch den Titel der Männer hält. Insgesamt führen die Vereinigten Staaten sehr deutlich: Platz 1 der Sportrangliste (6.037,4 Punkte gegenüber 928) und Platz 3 der tatsächlichen Leistung gegenüber Platz 30; sie punkten in 53 Verbänden gegenüber 14 und liegen in 50 Sportarten vor Ägypten, gegenüber 6. Ihr Vorsprung stammt vor allem aus Leichtathletik, Basketball, Wassersport, Golf und Tennis. Ägypten liegt im Modernen Fünfkampf, im Squash, im Karate, im Handball und im Wushu vorn. Die Vereinigten Staaten sind in 9 Sportarten Weltspitze, Ägypten in 3."
+   },
+   "pt": {
+    "x": "De 14 a 19 de dezembro, em Cheongju (Coreia do Sul), os Campeonatos Mundiais de squash por equipes reúnem as duas nações, finalistas do torneio feminino de 2024, vencido pelo Egito, que também detém o título masculino. No conjunto, os Estados Unidos lideram com folga: 1º na classificação esportiva (6.037,4 pontos de pontuação contra 928) e 3º no desempenho real contra 30º, pontuam em 53 federações contra 14 e superam o Egito em 50 esportes, contra 6. Sua vantagem vem sobretudo do atletismo, do basquete, dos esportes aquáticos, do golfe e do tênis. O Egito leva vantagem no pentatlo moderno, no squash, no caratê, no handebol e no wushu. Os Estados Unidos são número um mundial em 9 esportes; o Egito, em 3."
+   },
+   "it": {
+    "x": "Dal 14 al 19 dicembre, a Cheongju (Corea del Sud), i Campionati del mondo di squash a squadre riuniscono le due nazioni, finaliste del torneo femminile del 2024, vinto dall'Egitto, che detiene anche il titolo maschile. Nel complesso, gli Stati Uniti sono nettamente avanti: 1º nella classifica sportiva (6.037,4 punti di punteggio contro 928) e 3º nella prestazione reale contro il 30º, fanno punti in 53 federazioni contro 14 e precedono l'Egitto in 50 sport, contro 6. Il loro vantaggio viene soprattutto da atletica, pallacanestro, sport acquatici, golf e tennis. L'Egitto passa in vantaggio nel pentathlon moderno, nello squash, nel karate, nella pallamano e nel wushu. Gli Stati Uniti sono primi al mondo in 9 sport, l'Egitto in 3."
+   },
+   "sources": [
+    {
+     "fr": "Championnats du monde de squash par équipes 2026 (dates, poules masculines) : BOL News, 9 décembre 2026",
+     "en": "2026 World Team Squash Championships (dates, men's pools): BOL News, 9 December 2026",
+     "es": "Campeonatos del Mundo de squash por equipos 2026 (fechas, grupos masculinos): BOL News, 9 de diciembre de 2026",
+     "de": "Squash-Mannschafts-WM 2026 (Termine, Gruppen der Männer): BOL News, 9. Dezember 2026",
+     "pt": "Campeonatos Mundiais de squash por equipes 2026 (datas, grupos masculinos): BOL News, 9 de dezembro de 2026",
+     "it": "Campionati del mondo di squash a squadre 2026 (date, gironi maschili): BOL News, 9 dicembre 2026",
+     "u": "https://bolnews.com/sports/pakistan-squash-team-to-depart-for-south-korea-for-world-team-championship"
+    },
+    {
+     "fr": "Critères de sélection des équipes américaines (hommes et femmes) : US Squash",
+     "en": "Selection criteria for the US men's and women's teams: US Squash",
+     "es": "Criterios de selección de los equipos estadounidenses (hombres y mujeres): US Squash",
+     "de": "Auswahlkriterien der US-Teams (Männer und Frauen): US Squash",
+     "pt": "Critérios de seleção das equipes dos EUA (homens e mulheres): US Squash",
+     "it": "Criteri di selezione delle squadre statunitensi (uomini e donne): US Squash",
+     "u": "https://teamusasquash.com/wp-content/uploads/2026/01/2026-Mens-and-Womens-World-Team-Chamionships.pdf"
+    },
+    {
+     "fr": "HSR, édition de novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "en": "HSR, November 2026 edition (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "es": "HSR, edición de noviembre de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "de": "HSR, Ausgabe November 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "pt": "HSR, edição de novembro de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "it": "HSR, edizione di novembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    }
+   ],
+   "ia": {
+    "pr": 3,
+    "pri": 95.83,
+    "s": 1,
+    "sc": 6037.4,
+    "ee": 5,
+    "ed": 21,
+    "rf": 2,
+    "rh": 1,
+    "nf": 53,
+    "lead": 9
+   },
+   "ib": {
+    "pr": 30,
+    "pri": 78.39,
+    "s": 28,
+    "sc": 928,
+    "ee": 15,
+    "ed": 60,
+    "rf": 29,
+    "rh": 26,
+    "nf": 14,
+    "lead": 3
+   },
+   "wa": 50,
+   "wb": 6,
+   "eq": 1,
+   "fa": [
+    {
+     "f": "World Athletics",
+     "pa": 180.4,
+     "pb": 0,
+     "ds": 454.7
+    },
+    {
+     "f": "FIBA",
+     "pa": 122.3,
+     "pb": 1.2,
+     "ds": 437.9
+    },
+    {
+     "f": "World Aquatics",
+     "pa": 189.3,
+     "pb": 0,
+     "ds": 419.5
+    },
+    {
+     "f": "IGF",
+     "pa": 231.6,
+     "pb": 0,
+     "ds": 388.8
+    },
+    {
+     "f": "ITF",
+     "pa": 139.8,
+     "pb": 0,
+     "ds": 310.6
+    }
+   ],
+   "fb": [
+    {
+     "f": "UIPM",
+     "pa": 0,
+     "pb": 328.9,
+     "ds": 255.1
+    },
+    {
+     "f": "World Squash",
+     "pa": 61,
+     "pb": 347.0,
+     "ds": 227.1
+    },
+    {
+     "f": "WKF",
+     "pa": 17.0,
+     "pb": 108.0,
+     "ds": 106.7
+    },
+    {
+     "f": "IHF",
+     "pa": 0,
+     "pb": 40,
+     "ds": 64.3
+    },
+    {
+     "f": "IWUF",
+     "pa": 0,
+     "pb": 57.0,
+     "ds": 52.5
+    }
+   ]
+  }
+ },
+ {
   "id": "2026-12-07",
   "publie": "2026-12-07",
   "du": "2026-12-07",
