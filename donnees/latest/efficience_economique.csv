@@ -1,151 +1,151 @@
 rank,nation,nation_en,iso2,efficiency,score,expected_score,gdp_ppp_per_capita
-1,Chine,China,CN,1645.9,5986.9,363.8,27100
-2,Inde,India,IN,773.6,1363.2,176.2,11850
+1,Chine,China,CN,1646,5986.9,363.7,27100
+2,Inde,India,IN,773.8,1363.2,176.2,11850
 3,Japon,Japan,JP,658.1,4240.3,644.3,52040
-4,France,France,FR,642.5,4864.3,757.1,62560
-5,États-Unis,United States,US,604.3,6035.3,998.7,85810
+4,France,France,FR,641.4,4856.5,757.2,62560
+5,États-Unis,United States,US,604.1,6033.9,998.8,85810
 6,Royaume-Uni,United Kingdom,GB,591.7,4445.6,751.3,62010
 7,Brésil,Brazil,BR,555.5,1705.9,307.1,22340
-8,Italie,Italy,IT,481,3613.3,751.3,62010
+8,Italie,Italy,IT,480.9,3613.3,751.3,62010
 9,Allemagne,Germany,DE,430.5,3756,872.5,73550
-10,Ouzbékistan,Uzbekistan,UZ,405.9,785.2,193.4,13180
+10,Ouzbékistan,Uzbekistan,UZ,406,785.2,193.4,13180
 11,Ukraine,Ukraine,UA,389.4,1133.3,291,21010
 12,Australie,Australia,AU,361.7,3101.7,857.5,72110
-13,Espagne,Spain,ES,354.1,2508,708.2,57970
+13,Espagne,Spain,ES,357.6,2532.8,708.2,57970
 14,Corée du Sud,South Korea,KR,337.3,2499.5,741.1,61050
-15,Afrique du Sud,South Africa,ZA,278.7,650,233.3,16320
+15,Afrique du Sud,South Africa,ZA,278.7,650,233.2,16320
 16,Thaïlande,Thailand,TH,277.8,931.9,335.5,24710
 17,Iran,Iran,IR,270,795.9,294.8,21320
-18,Égypte,Egypt,EG,267.5,816,305.1,22170
-19,Canada,Canada,CA,245.5,1911.9,778.8,64610
-20,Pays-Bas,Netherlands,NL,239.9,2404.2,1002.3,86170
+18,Égypte,Egypt,EG,267.5,816,305,22170
+19,Canada,Canada,CA,245.5,1911.9,778.9,64610
+20,Pays-Bas,Netherlands,NL,239.8,2404.2,1002.4,86170
 21,Russie,Russia,RU,233.5,1385.3,593.3,47360
-22,Indonésie,Indonesia,ID,221.8,556.1,250.7,17720
-23,Argentine,Argentina,AR,217.3,874.9,402.6,30430
+22,Indonésie,Indonesia,ID,221.9,556.1,250.7,17720
+23,Argentine,Argentina,AR,215.8,868.9,402.6,30430
 24,Hongrie,Hungary,HU,201.8,1223.6,606.3,48550
-25,Mexique,Mexico,MX,197.6,697.6,353,26190
-26,Nouvelle-Zélande,New Zealand,NZ,190.2,1297.3,682.2,55550
+25,Mexique,Mexico,MX,195.2,689,353,26190
+26,Nouvelle-Zélande,New Zealand,NZ,190.1,1297.3,682.3,55550
 27,Kenya,Kenya,KE,162.1,192.6,118.8,7560
-28,Pologne,Poland,PL,159.5,1014.1,635.8,51260
+28,Pologne,Poland,PL,159.5,1014.1,635.9,51260
 29,Suède,Sweden,SE,152.3,1301.8,854.7,71840
-30,Tchéquie,Czech Republic (Czechia),CZ,149.6,1048.8,700.9,57290
-31,Viêt Nam,Vietnam,VN,149,377.9,253.7,17960
-32,Kazakhstan,Kazakhstan,KZ,148.9,776.7,521.6,40890
-33,Tunisie,Tunisia,TN,148.9,326.6,219.3,15210
+30,Tchéquie,Czech Republic (Czechia),CZ,149.6,1048.8,701,57290
+31,Viêt Nam,Vietnam,VN,149,377.9,253.6,17960
+32,Tunisie,Tunisia,TN,149,326.6,219.3,15210
+33,Kazakhstan,Kazakhstan,KZ,148.9,776.7,521.6,40890
 34,Colombie,Colombia,CO,139.4,428.3,307.2,22350
 35,Turquie,Turkey (Türkiye),TR,134.1,770.3,574.3,45640
-36,Venezuela,Venezuela,VE,133.1,186.4,140.1,9120
+36,Venezuela,Venezuela,VE,133.1,186.4,140,9120
 37,Éthiopie,Ethiopia,ET,128.5,96.9,75.4,4500
-38,Belgique,Belgium,BE,126,1098.9,872,73510
+38,Belgique,Belgium,BE,126,1098.9,872.1,73510
 39,Azerbaïdjan,Azerbaijan,AZ,120,407.9,340,25090
-40,Malawi,Malawi,MW,119.8,39.7,33.1,1760
+40,Malawi,Malawi,MW,119.9,39.7,33.1,1760
 41,Serbie,Serbia,RS,116.3,500.3,430.3,32830
-42,Suisse,Switzerland,CH,112.9,1249.9,1106.9,96500
-43,Taipei chinois,Taiwan,,107.8,1018.2,944.4,80510
+42,Suisse,Switzerland,CH,112.9,1249.9,1107,96500
+43,Taipei chinois,Taiwan,,107.8,1018.2,944.5,80510
 44,Ouganda,Uganda,UG,106.7,71.3,66.8,3920
 45,Philippines,Philippines,PH,106.2,201.6,189.8,12900
 46,Jamaïque,Jamaica,JM,104.7,209.4,200.1,13700
-47,Pakistan,Pakistan,PK,103.7,115.5,111.4,7020
-48,Danemark,Denmark,DK,101,968.1,958.5,81880
+47,Pakistan,Pakistan,PK,103.7,115.5,111.3,7020
+48,Danemark,Denmark,DK,101,968.1,958.6,81880
 49,Bénin,Benin,BJ,94.5,75.7,80.1,4820
 50,Slovénie,Slovenia,SI,94.4,660.6,699.9,57190
-51,Maroc,Morocco,MA,94.1,162.8,173.1,11610
-52,Norvège,Norway,NO,91.5,1063.6,1162.3,102040
+51,Maroc,Morocco,MA,94.1,162.8,173,11610
+52,Norvège,Norway,NO,91.5,1063.6,1162.5,102040
 53,Portugal,Portugal,PT,86.8,555.7,640.4,51680
 54,Arménie,Armenia,AM,84.3,263.8,312.9,22820
-55,Nigeria,Nigeria,NG,82,119.4,145.6,9530
+55,Nigeria,Nigeria,NG,82,119.4,145.5,9530
 56,Géorgie,Georgia,GE,79.8,301.3,377.7,28290
 57,Kirghizistan,Kyrgyzstan,KG,77.6,111.3,143.4,9370
-58,Sénégal,Senegal,SN,76.1,67.2,88.4,5390
-59,Bangladesh,Bangladesh,BD,72.4,112.6,155.4,10270
+58,Sénégal,Senegal,SN,76.1,67.2,88.3,5390
+59,Bangladesh,Bangladesh,BD,72.5,112.6,155.4,10270
 60,Malaisie,Malaysia,MY,71.1,353.8,497.9,38780
-61,Algérie,Algeria,DZ,70.7,184.8,261.6,18600
-62,Autriche,Austria,AT,70.5,617.5,876.2,73910
+61,Algérie,Algeria,DZ,70.7,184.8,261.5,18600
+62,Autriche,Austria,AT,70.5,617.5,876.3,73910
 63,Pérou,Peru,PE,70.5,189.7,268.9,19200
 64,Soudan du Sud,South Sudan,SS,67.8,18.5,27.3,1410
 65,Jordanie,Jordan,JO,67.3,121.6,180.6,12190
-66,Moldavie,Moldova,MD,63.6,175.9,276.8,19840
+66,Moldavie,Moldova,MD,63.6,175.9,276.7,19840
 67,Israël,Israel,IL,62.2,435.7,700.4,57240
-68,Népal,Nepal,NP,62.1,61.8,99.5,6170
+68,Népal,Nepal,NP,62.2,61.8,99.4,6170
 69,Bulgarie,Bulgaria,BG,61.7,329.3,533.7,41970
 70,Lettonie,Latvia,LV,60.8,334.3,549.4,43390
 71,Roumanie,Romania,RO,57.1,349.3,612.1,49080
 72,Grèce,Greece,GR,55,307.8,559.9,44330
-73,Finlande,Finland,FI,51.5,405.6,786.9,65380
-74,Sri Lanka,Sri Lanka,LK,50.8,123.3,242.5,17060
+73,Finlande,Finland,FI,51.5,405.6,787,65380
+74,Sri Lanka,Sri Lanka,LK,50.9,123.3,242.5,17060
 75,Croatie,Croatia,HR,49.9,308.2,617.2,49550
-76,Fidji,Fiji,FJ,49.6,115.9,233.9,16370
-77,Mali,Mali,ML,49.6,29.9,60.2,3480
-78,Birmanie,Myanmar,MM,48.7,40.6,83.3,5040
+76,Mali,Mali,ML,49.7,29.9,60.2,3480
+77,Fidji,Fiji,FJ,49.6,115.9,233.8,16370
+78,Birmanie,Myanmar,MM,48.8,40.6,83.3,5040
 79,Biélorussie,Belarus,BY,48,207.7,432.4,33010
 80,Afghanistan,Afghanistan,AF,47.1,19.5,41.4,2270
 81,Samoa,Samoa,WS,46.8,61,130.3,8400
 82,Tonga,Tonga,TO,46.5,59.2,127.3,8180
-83,Côte d'Ivoire,Côte d'Ivoire,CI,46.1,58.6,127.1,8160
-84,Zimbabwe,Zimbabwe,ZW,45.6,57,124.9,8000
+83,Côte d'Ivoire,Côte d'Ivoire,CI,46.1,58.6,127,8160
+84,Zimbabwe,Zimbabwe,ZW,45.7,57,124.9,8000
 85,Porto Rico,Puerto Rico,PR,43.9,274.1,624.9,50250
 86,République dominicaine,Dominican Republic,DO,40.5,149.5,368.9,27540
-87,Cameroun,Cameroon,CM,40.4,38.1,94.2,5800
-88,Équateur,Ecuador,EC,39.9,96.2,240.9,16930
-89,Cambodge,Cambodia,KH,38.9,50.8,130.8,8430
-90,Mongolie,Mongolia,MN,35,100.4,286.7,20650
-91,Hong Kong,Hong Kong,HK,34.7,308.9,889.6,75200
+87,Cameroun,Cameroon,CM,40.5,38.1,94.2,5800
+88,Équateur,Ecuador,EC,39.9,96.2,240.8,16930
+89,Cambodge,Cambodia,KH,38.9,50.8,130.7,8430
+90,Mongolie,Mongolia,MN,35,100.4,286.6,20650
+91,Hong Kong,Hong Kong,HK,34.7,308.9,889.7,75200
 92,Slovaquie,Slovakia,SK,34.7,208.9,601.7,48130
 93,Tadjikistan,Tajikistan,TJ,31.6,31.4,99.3,6160
-94,Lituanie,Lithuania,LT,27.3,185.8,679.4,55290
-95,Irlande,Ireland,IE,26.6,390.5,1470.4,133440
-96,Guatemala,Guatemala,GT,25.9,56.7,219.2,15200
+94,Lituanie,Lithuania,LT,27.3,185.8,679.5,55290
+95,Irlande,Ireland,IE,26.6,390.5,1470.6,133440
+96,Guatemala,Guatemala,GT,25.9,56.7,219.1,15200
 97,Chili,Chile,CL,23.2,108.8,468.6,36180
 98,Mozambique,Mozambique,MZ,21.6,6.9,32,1690
-99,Turkménistan,Turkmenistan,TM,20.2,64.3,318.8,23310
+99,Turkménistan,Turkmenistan,TM,20.2,64.3,318.7,23310
 100,Panama,Panama,PA,16.6,87.4,527,41370
 101,Monténégro,Montenegro,ME,15.1,66.9,444.4,34060
 102,Yémen,Yemen,YE,13.5,4.1,30.3,1590
 103,Liban,Lebanon,LB,13.3,23.6,177.6,11960
 104,Botswana,Botswana,BW,12.2,35.3,288.5,20800
-105,Singapour,Singapore,SG,11.5,188.4,1635.6,150690
+105,Singapour,Singapore,SG,11.5,188.4,1636,150690
 106,Angola,Angola,AO,11.5,17.8,155.4,10270
 107,Salvador,El Salvador,SV,11,22.6,204.7,14060
-108,Uruguay,Uruguay,UY,10.5,49.6,471.3,36420
-109,Papouasie-Nouvelle-Guinée,Papua New Guinea,PG,10.3,8.1,78.7,4720
-110,Tanzanie,Tanzania,TZ,9.1,6.4,70.6,4170
-111,Émirats arabes unis,United Arab Emirates,AE,8.5,78.9,931.2,79230
+108,Uruguay,Uruguay,UY,10.4,49,471.3,36420
+109,Papouasie-Nouvelle-Guinée,Papua New Guinea,PG,10.3,8.1,78.6,4720
+110,Tanzanie,Tanzania,TZ,9.1,6.4,70.5,4170
+111,Émirats arabes unis,United Arab Emirates,AE,8.5,78.9,931.3,79230
 112,Bahreïn,Bahrain,BH,8.5,68.1,803.4,66940
-113,Namibie,Namibia,NA,8.2,14.7,179.5,12100
-114,Burkina Faso,Burkina Faso,BF,8.2,4.4,54,3070
+113,Namibie,Namibia,NA,8.2,14.7,179.4,12100
+114,Burkina Faso,Burkina Faso,BF,8.2,4.4,53.9,3070
 115,Ghana,Ghana,GH,7.8,10.4,133.2,8610
-116,Irak,Iraq,IQ,7.4,16.4,221.1,15350
+116,Irak,Iraq,IQ,7.4,16.4,221,15350
 117,Rwanda,Rwanda,RW,7.2,5.2,72.2,4280
 118,Trinité-et-Tobago,Trinidad and Tobago,TT,7,32.8,470.3,36330
-119,Zambie,Zambia,ZM,6.9,5.1,73.7,4380
+119,Zambie,Zambia,ZM,6.9,5.1,73.6,4380
 120,Cap-Vert,Cabo Verde,CV,6.8,12.6,184.4,12480
-121,RD Congo,Democratic Republic of the Congo,CD,5.9,2.2,37.6,2030
+121,RD Congo,Democratic Republic of the Congo,CD,5.9,2.2,37.5,2030
 122,Arabie saoudite,Saudi Arabia,SA,5.8,49.7,849.9,71380
 123,Paraguay,Paraguay,PY,5.6,17.1,303.6,22050
-124,Grenade,Grenada,GD,5.6,16.7,300.5,21790
+124,Grenade,Grenada,GD,5.6,16.7,300.4,21790
 125,Barbade,Barbados,BB,5.5,18.5,336.8,24820
 126,Estonie,Estonia,EE,5.4,33.5,621.8,49970
-127,Nicaragua,Nicaragua,NI,5.2,7.8,148.7,9760
+127,Nicaragua,Nicaragua,NI,5.2,7.8,148.6,9760
 128,Bosnie-Herzégovine,Bosnia and Herzegovina,BA,4.4,15.1,339.4,25040
-129,Sainte-Lucie,Saint Lucia,LC,4.1,15.2,369.3,27570
+129,Sainte-Lucie,Saint Lucia,LC,4.1,15.2,369.2,27570
 130,Albanie,Albania,AL,4.1,14.6,359,26700
 131,Libéria,Liberia,LR,4.1,1.5,36.7,1980
-132,Macao,Macao,MO,4,56.6,1407.6,126960
+132,Macao,Macao,MO,4,56.6,1407.9,126960
 133,Vanuatu,Vanuatu,VU,3.9,2.6,67.4,3960
-134,Qatar,Qatar,QA,3.8,52.9,1398.8,126050
-135,Dominique,Dominica,DM,3.7,10.8,294.6,21300
+134,Qatar,Qatar,QA,3.8,52.9,1399,126050
+135,Dominique,Dominica,DM,3.7,10.8,294.5,21300
 136,Honduras,Honduras,HN,2.9,3.6,123.1,7870
-137,Lesotho,Lesotho,LS,2.7,1.5,56.3,3220
+137,Lesotho,Lesotho,LS,2.7,1.5,56.2,3220
 138,Chypre,Cyprus,CY,2.5,18.7,761.9,63010
 139,Koweït,Kuwait,KW,2.5,16.3,648.7,52440
 140,Érythrée,Eritrea,ER,2.1,0.7,34.1,1820
-141,Islande,Iceland,IS,2,20,982.8,84260
-142,Îles Vierges,U.S. Virgin Islands,VI,2,12.6,619.8,49790
-143,Luxembourg,Luxembourg,LU,1.4,24.1,1685.5,155940
+141,Islande,Iceland,IS,2,20,982.9,84260
+142,Îles Vierges,U.S. Virgin Islands,VI,2,12.6,619.9,49790
+143,Luxembourg,Luxembourg,LU,1.4,24.1,1685.8,155940
 144,Saint-Vincent-et-les-Grenadines,Saint Vincent and the Grenadines,VC,1.3,3.7,294.2,21270
 145,Haïti,Haiti,HT,1.1,0.6,52.9,3000
 146,Bahamas,Bahamas,BS,1,5.1,525.1,41200
-147,Brunei,Brunei,BN,0.9,8.9,1040,89880
+147,Brunei,Brunei,BN,0.9,8.9,1040.2,89880
 148,Oman,Oman,OM,0.8,4.1,531.1,41740
-149,Bermudes,Bermuda,BM,0,0.1,1381.3,124250
+149,Bermudes,Bermuda,BM,0,0.1,1381.5,124250
 150,Costa Rica,Costa Rica,CR,0,0.1,410.5,31110

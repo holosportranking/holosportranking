@@ -1,13 +1,13 @@
 rank,nation,nation_en,iso2,score,raw_points,federations
-1,États-Unis,United States,US,6035.3,5223.79,55
+1,États-Unis,United States,US,6033.9,5217.93,55
 2,Chine,China,CN,5986.9,4631.47,41
-3,France,France,FR,4864.3,4433.34,52
+3,France,France,FR,4856.5,4400.17,52
 4,Royaume-Uni,United Kingdom,GB,4445.6,3975.12,46
 5,Japon,Japan,JP,4240.3,3682.5,44
 6,Allemagne,Germany,DE,3756,3842.63,47
 7,Italie,Italy,IT,3613.3,3477.74,45
 8,Australie,Australia,AU,3101.7,2722.67,36
-9,Espagne,Spain,ES,2508,2461.01,37
+9,Espagne,Spain,ES,2532.8,2566.93,37
 10,Corée du Sud,South Korea,KR,2499.5,2285.77,31
 11,Pays-Bas,Netherlands,NL,2404.2,2253.38,29
 12,Canada,Canada,CA,1911.9,1865.74,35
@@ -26,13 +26,13 @@ rank,nation,nation_en,iso2,score,raw_points,federations
 25,Pologne,Poland,PL,1014.1,766.04,28
 26,Danemark,Denmark,DK,968.1,780.02,22
 27,Thaïlande,Thailand,TH,931.9,1187.35,16
-28,Argentine,Argentina,AR,874.9,893.46,15
+28,Argentine,Argentina,AR,868.9,867.99,15
 29,Égypte,Egypt,EG,816,830.86,15
 30,Iran,Iran,IR,795.9,865.58,15
 31,Ouzbékistan,Uzbekistan,UZ,785.2,584.43,14
 32,Kazakhstan,Kazakhstan,KZ,776.7,599.33,22
 33,Turquie,Turkey (Türkiye),TR,770.3,593.89,20
-34,Mexique,Mexico,MX,697.6,764.38,20
+34,Mexique,Mexico,MX,689,728.09,20
 35,Slovénie,Slovenia,SI,660.6,514.16,16
 36,Afrique du Sud,South Africa,ZA,650,607.27,12
 37,Autriche,Austria,AT,617.5,837.2,18
@@ -57,7 +57,7 @@ rank,nation,nation_en,iso2,score,raw_points,federations
 56,Corée du Nord,North Korea,KP,284.7,185.79,6
 57,Porto Rico,Puerto Rico,PR,274.1,197.41,8
 58,Arménie,Armenia,AM,263.8,181.46,8
-59,Cuba,Cuba,CU,212.3,143.47,8
+59,Cuba,Cuba,CU,211.7,140.9,8
 60,Jamaïque,Jamaica,JM,209.4,199.66,4
 61,Slovaquie,Slovakia,SK,208.9,275.22,13
 62,Biélorussie,Belarus,BY,207.7,174.88,8
@@ -103,7 +103,7 @@ rank,nation,nation_en,iso2,score,raw_points,federations
 102,Cambodge,Cambodia,KH,50.8,266.52,2
 103,Kosovo,Kosovo,XK,50,36.86,2
 104,Arabie saoudite,Saudi Arabia,SA,49.7,47.03,5
-105,Uruguay,Uruguay,UY,49.6,35.13,7
+105,Uruguay,Uruguay,UY,49,32.56,7
 106,Birmanie,Myanmar,MM,40.6,150.91,1
 107,Malawi,Malawi,MW,39.7,65.27,2
 108,Cameroun,Cameroon,CM,38.1,24.46,4

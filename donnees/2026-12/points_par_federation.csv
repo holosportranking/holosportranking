@@ -51,7 +51,7 @@ nation,nation_en,iso2,federation,sport,points_per_1000,weight_pct,contribution
 États-Unis,United States,US,IWUF,Wushu,13.25,0.9205,12.2
 États-Unis,United States,US,ITTF,Tennis de table,4.1,2.5847,10.6
 États-Unis,United States,US,ICC,Cricket,5.7,1.841,10.49
-États-Unis,United States,US,FIPV,Pelote basque,33.93,0.235,7.97
+États-Unis,United States,US,FIPV,Pelote basque,28.07,0.235,6.6
 États-Unis,United States,US,IFA,Balle au poing,17.86,0.2558,4.57
 États-Unis,United States,US,BWF,Badminton,1.24,2.2314,2.77
 Chine,China,CN,ITTF,Tennis de table,312.02,2.5847,806.48
@@ -126,9 +126,9 @@ France,France,FR,World Taekwondo,Taekwondo,34.33,1.6878,57.94
 France,France,FR,WFDF,Disque volant,90.06,0.6074,54.7
 France,France,FR,FIDE,Échecs,22.3,2.2572,50.34
 France,France,FR,World Climbing,Escalade,52.63,0.9323,49.07
-France,France,FR,FIPV,Pelote basque,191.94,0.235,45.11
 France,France,FR,World Boxing,Boxe,33.84,1.3015,44.04
 France,France,FR,FIP,Padel,84.23,0.494,41.61
+France,France,FR,FIPV,Pelote basque,158.77,0.235,37.31
 France,France,FR,FIS,Ski et snowboard,32.17,1.1308,36.38
 France,France,FR,WKF,Karaté,30.34,1.1728,35.58
 France,France,FR,IFMA,Muay-thaï,40.94,0.8624,35.31
@@ -371,9 +371,9 @@ Espagne,Spain,ES,ITF,Tennis,83.38,2.2211,185.2
 Espagne,Spain,ES,FIBA,Basketball,48.36,3.6154,174.84
 Espagne,Spain,ES,ISMF,Ski-alpinisme,309.94,0.4526,140.28
 Espagne,Spain,ES,FIP,Padel,280.18,0.494,138.41
+Espagne,Spain,ES,FIPV,Pelote basque,492.98,0.235,115.85
 Espagne,Spain,ES,FIH,Hockey sur gazon,93.62,1.2195,114.17
 Espagne,Spain,ES,World Aquatics,Sports aquatiques,50.91,2.2159,112.81
-Espagne,Spain,ES,FIPV,Pelote basque,387.06,0.235,90.96
 Espagne,Spain,ES,ICF,Canoë-kayak,56.78,1.3365,75.89
 Espagne,Spain,ES,World Skate,Skateboard et roller,58.41,1.2884,75.26
 Espagne,Spain,ES,World Athletics,Athlétisme,27.76,2.5202,69.96
@@ -849,7 +849,7 @@ Argentine,Argentina,AR,World Rugby,Rugby à XV,37.67,1.2538,47.23
 Argentine,Argentina,AR,FIVB,Volleyball,16.36,2.8809,47.13
 Argentine,Argentina,AR,ISA,Surf,40,0.9798,39.19
 Argentine,Argentina,AR,FIA,Sport automobile,33.89,1.0688,36.22
-Argentine,Argentina,AR,FIPV,Pelote basque,147.4,0.235,34.64
+Argentine,Argentina,AR,FIPV,Pelote basque,121.93,0.235,28.65
 Argentine,Argentina,AR,IFA,Balle au poing,75.71,0.2558,19.37
 Argentine,Argentina,AR,IWWF,Ski nautique et wakeboard,40.94,0.4589,18.79
 Argentine,Argentina,AR,World Sailing,Voile,15.79,1.0894,17.2
@@ -946,8 +946,8 @@ Mexique,Mexico,MX,IFAF,Football américain / flag,173.53,0.7387,128.19
 Mexique,Mexico,MX,World Archery,Tir à l'arc,80.7,1.2281,99.11
 Mexique,Mexico,MX,WBSC,Baseball,51.74,1.394,72.13
 Mexique,Mexico,MX,IFMA,Muay-thaï,73.1,0.8624,63.04
-Mexique,Mexico,MX,FIPV,Pelote basque,209.97,0.235,49.34
 Mexique,Mexico,MX,FIFA,Football,12.66,3.2852,41.59
+Mexique,Mexico,MX,FIPV,Pelote basque,173.68,0.235,40.81
 Mexique,Mexico,MX,World Rowing,Aviron,31.19,1.1392,35.53
 Mexique,Mexico,MX,UCI,Cyclisme,11.74,2.3718,27.84
 Mexique,Mexico,MX,World Aquatics,Sports aquatiques,12.56,2.2159,27.83
@@ -1251,7 +1251,7 @@ Cuba,Cuba,CU,World Athletics,Athlétisme,11.95,2.5202,30.12
 Cuba,Cuba,CU,World Taekwondo,Taekwondo,12.32,1.6878,20.79
 Cuba,Cuba,CU,WBSC,Baseball,13.33,1.394,18.58
 Cuba,Cuba,CU,ICF,Canoë-kayak,5.99,1.3365,8.01
-Cuba,Cuba,CU,FIPV,Pelote basque,14.85,0.235,3.49
+Cuba,Cuba,CU,FIPV,Pelote basque,12.28,0.235,2.89
 Jamaïque,Jamaica,JM,World Athletics,Athlétisme,48,2.5202,120.97
 Jamaïque,Jamaica,JM,World Netball,Netball,111.21,0.5365,59.66
 Jamaïque,Jamaica,JM,World Lacrosse,Lacrosse,39.22,0.6316,24.77
@@ -1472,7 +1472,7 @@ Uruguay,Uruguay,UY,FIFA,Football,7.87,3.2852,25.85
 Uruguay,Uruguay,UY,World Rowing,Aviron,8.77,1.1392,9.99
 Uruguay,Uruguay,UY,FIBA,Basketball,1.5,3.6154,5.42
 Uruguay,Uruguay,UY,World Athletics,Athlétisme,1.7,2.5202,4.28
-Uruguay,Uruguay,UY,FIPV,Pelote basque,14.85,0.235,3.49
+Uruguay,Uruguay,UY,FIPV,Pelote basque,12.28,0.235,2.89
 Uruguay,Uruguay,UY,FIH,Hockey sur gazon,0.36,1.2195,0.44
 Uruguay,Uruguay,UY,World Rugby,Rugby à XV,0.08,1.2538,0.1
 Birmanie,Myanmar,MM,ISTAF,Sepak takraw,150.91,0.2691,40.61

@@ -1,8 +1,8 @@
 nation,nation_en,iso2,women_score,women_rank,men_score,men_rank,women_share_pct
 Chine,China,CN,3517.3,1,2469.7,4,58.7
-États-Unis,United States,US,3076.2,2,2959,1,51
+États-Unis,United States,US,3075.6,2,2958.3,1,51
 Japon,Japan,JP,2206.5,3,2033.8,6,52
-France,France,FR,2027.8,4,2836.5,2,41.7
+France,France,FR,2023.9,4,2832.6,2,41.7
 Allemagne,Germany,DE,1796.6,5,1959.4,7,47.8
 Royaume-Uni,United Kingdom,GB,1652.3,6,2793.3,3,37.2
 Italie,Italy,IT,1572.7,7,2040.6,5,43.5
@@ -10,7 +10,7 @@ Australie,Australia,AU,1535.1,8,1566.6,8,49.5
 Pays-Bas,Netherlands,NL,1509,9,895.2,11,62.8
 Corée du Sud,South Korea,KR,1475,10,1024.5,10,59
 Canada,Canada,CA,1073.3,11,838.6,12,56.1
-Espagne,Spain,ES,1050.5,12,1457.5,9,41.9
+Espagne,Spain,ES,1062.9,12,1469.9,9,42
 Brésil,Brazil,BR,901,13,804.9,13,52.8
 Russie,Russia,RU,702.3,14,683.1,16,50.7
 Pologne,Poland,PL,697.4,15,316.7,36,68.8
@@ -27,8 +27,8 @@ Thaïlande,Thailand,TH,489.9,25,442,30,52.6
 Norvège,Norway,NO,479.4,26,584.2,21,45.1
 Kazakhstan,Kazakhstan,KZ,463.9,27,312.8,37,59.7
 Taipei chinois,Taiwan,,447.2,28,571,24,43.9
-Mexique,Mexico,MX,389.8,29,307.8,39,55.9
-Argentine,Argentina,AR,351.8,30,523,28,40.2
+Mexique,Mexico,MX,385.5,29,303.5,39,56
+Argentine,Argentina,AR,348.9,30,520,28,40.2
 Égypte,Egypt,EG,341.6,31,474.4,29,41.9
 Danemark,Denmark,DK,314.8,32,653.3,17,32.5
 Autriche,Austria,AT,308.4,33,309.1,38,49.9
@@ -68,7 +68,7 @@ Singapour,Singapore,SG,77.2,66,111.1,62,41
 Indes occidentales,Indes occidentales,,74.9,67,50,83,60
 République dominicaine,Dominican Republic,DO,67.2,68,82.3,71,44.9
 Sri Lanka,Sri Lanka,LK,65,69,58.3,79,52.7
-Cuba,Cuba,CU,64.1,70,148.2,56,30.2
+Cuba,Cuba,CU,63.8,70,147.9,56,30.1
 Mongolie,Mongolia,MN,62.4,71,38,92,62.2
 Jamaïque,Jamaica,JM,54.2,72,155.2,55,25.9
 Équateur,Ecuador,EC,53.1,73,43.1,87,55.2
@@ -107,7 +107,7 @@ Tonga,Tonga,TO,17,105,42.1,89,28.8
 Trinité-et-Tobago,Trinidad and Tobago,TT,16.4,106,16.4,114,50
 Sainte-Lucie,Saint Lucia,LC,15.2,107,0,153,100
 Zimbabwe,Zimbabwe,ZW,14.9,108,42.2,88,26.1
-Uruguay,Uruguay,UY,14.3,109,35.2,95,28.9
+Uruguay,Uruguay,UY,14,109,34.9,95,28.6
 Luxembourg,Luxembourg,LU,12,110,12,122,50
 Samoa américaines,American Samoa,AS,11.8,111,11.8,123,50
 Salvador,El Salvador,SV,11.1,112,11.5,124,49.1

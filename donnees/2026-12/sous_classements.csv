@@ -4,12 +4,12 @@ continent-EU,2,Royaume-Uni,Royaume-Uni,GB,97.2,2,4
 continent-EU,3,Italie,Italie,IT,95.4,6,7
 continent-EU,4,Allemagne,Allemagne,DE,94.88,7,6
 continent-EU,5,Pays-Bas,Pays-Bas,NL,93.12,8,11
-continent-EU,6,Espagne,Espagne,ES,92.92,9,9
+continent-EU,6,Espagne,Espagne,ES,93.09,9,9
 continent-EU,7,Hongrie,Hongrie,HU,88.73,14,19
 continent-EU,8,Suède,Suède,SE,88.68,15,16
 continent-EU,9,Ukraine,Ukraine,UA,86.73,16,20
 continent-EU,10,Suisse,Suisse,CH,86.53,18,18
-continent-EU,11,Tchéquie,Tchéquie,CZ,85.78,19,23
+continent-EU,11,Tchéquie,Tchéquie,CZ,85.61,19,23
 continent-EU,12,Belgique,Belgique,BE,84.57,20,21
 continent-EU,13,Russie,Russie,RU,84.28,21,14
 continent-EU,14,Norvège,Norvège,NO,83.92,22,22
@@ -46,7 +46,7 @@ continent-EU,44,Bosnie-Herzégovine,Bosnie-Herzégovine,BA,19.3,129,129
 continent-EU,45,Albanie,Albanie,AL,18.5,130,131
 continent-AF,1,Égypte,Égypte,EG,77.32,33,29
 continent-AF,2,Afrique du Sud,Afrique du Sud,ZA,76.27,35,36
-continent-AF,3,Tunisie,Tunisie,TN,69.48,46,51
+continent-AF,3,Tunisie,Tunisie,TN,69.65,46,51
 continent-AF,4,Kenya,Kenya,KE,59.47,62,64
 continent-AF,5,Maroc,Maroc,MA,53.71,72,71
 continent-AF,6,Algérie,Algérie,DZ,52.84,74,69
@@ -60,7 +60,7 @@ continent-AF,13,Zimbabwe,Zimbabwe,ZW,37.73,99,98
 continent-AF,14,Côte d'Ivoire,Côte d'Ivoire,CI,36.37,101,97
 continent-AF,15,Botswana,Botswana,BW,33.56,105,109
 continent-AF,16,Cameroun,Cameroun,CM,30.69,111,108
-continent-AF,17,Mali,Mali,ML,30.27,113,113
+continent-AF,17,Mali,Mali,ML,30.44,112,113
 continent-AF,18,Soudan du Sud,Soudan du Sud,SS,29.74,115,121
 continent-AF,19,Cap-Vert,Cap-Vert,CV,23.38,124,132
 continent-AF,20,Angola,Angola,AO,21.38,126,123
@@ -94,7 +94,7 @@ continent-AM,16,Équateur,Équateur,EC,42.38,93,85
 continent-AM,17,Guatemala,Guatemala,GT,35.23,102,99
 continent-AM,18,Uruguay,Uruguay,UY,34.83,104,105
 continent-AM,19,Trinité-et-Tobago,Trinité-et-Tobago,TT,31.75,108,111
-continent-AM,20,Grenade,Grenade,GD,31.15,110,125
+continent-AM,20,Grenade,Grenade,GD,30.98,110,125
 continent-AM,21,Barbade,Barbade,BB,29.74,114,121
 continent-AM,22,Sainte-Lucie,Sainte-Lucie,LC,27.34,118,128
 continent-AM,23,Salvador,Salvador,SV,26.14,123,117
@@ -115,8 +115,8 @@ continent-AS,3,Corée du Sud,Corée du Sud,KR,91.93,11,10
 continent-AS,4,Taipei chinois,Taipei chinois,,81.43,25,24
 continent-AS,5,Ouzbékistan,Ouzbékistan,UZ,81.22,26,31
 continent-AS,6,Inde,Inde,IN,80.94,27,15
-continent-AS,7,Thaïlande,Thaïlande,TH,80.31,29,27
-continent-AS,8,Kazakhstan,Kazakhstan,KZ,79.05,31,32
+continent-AS,7,Thaïlande,Thaïlande,TH,80.48,29,27
+continent-AS,8,Kazakhstan,Kazakhstan,KZ,78.89,31,32
 continent-AS,9,Iran,Iran,IR,78.18,32,30
 continent-AS,10,Indonésie,Indonésie,ID,70.1,41,38
 continent-AS,11,Viêt Nam,Viêt Nam,VN,66.71,50,46
@@ -139,7 +139,7 @@ continent-AS,27,Macao,Macao,MO,37.43,100,100
 continent-AS,28,Cambodge,Cambodge,KH,35.12,103,102
 continent-AS,29,Qatar,Qatar,QA,32.41,106,101
 continent-AS,30,Birmanie,Birmanie,MM,32,107,106
-continent-AS,31,Tadjikistan,Tadjikistan,TJ,30.42,112,112
+continent-AS,31,Tadjikistan,Tadjikistan,TJ,30.42,113,112
 continent-AS,32,Liban,Liban,LB,28.29,116,115
 continent-AS,33,Afghanistan,Afghanistan,AF,27.19,120,119
 continent-AS,34,Arabie saoudite,Arabie saoudite,SA,26.93,122,104
@@ -150,7 +150,7 @@ continent-AS,38,Yémen,Yémen,YE,12.55,144,146
 continent-AS,39,Oman,Oman,OM,6.51,150,146
 continent-OC,1,Australie,Australie,AU,95.76,4,8
 continent-OC,2,Nouvelle-Zélande,Nouvelle-Zélande,NZ,90.71,12,17
-continent-OC,3,Fidji,Fidji,FJ,57.51,65,77
+continent-OC,3,Fidji,Fidji,FJ,57.34,65,77
 continent-OC,4,Tonga,Tonga,TO,54.14,70,96
 continent-OC,5,Samoa,Samoa,WS,52.95,73,95
 continent-OC,6,Samoa américaines,Samoa américaines,AS,27.39,117,115
@@ -179,7 +179,7 @@ moins-10-millions,19,Porto Rico,Porto Rico,PR,63.04,57,57
 moins-10-millions,20,Hong Kong,Hong Kong,HK,61.27,59,52
 moins-10-millions,21,Moldavie,Moldavie,MD,59.57,61,70
 moins-10-millions,22,Biélorussie,Biélorussie,BY,57.75,64,62
-moins-10-millions,23,Fidji,Fidji,FJ,57.51,65,77
+moins-10-millions,23,Fidji,Fidji,FJ,57.34,65,77
 moins-10-millions,24,Slovaquie,Slovaquie,SK,57.23,66,61
 moins-10-millions,25,Lituanie,Lituanie,LT,56.35,67,68
 moins-10-millions,26,Tonga,Tonga,TO,54.14,70,96
@@ -199,7 +199,7 @@ moins-10-millions,39,Botswana,Botswana,BW,33.56,105,109
 moins-10-millions,40,Qatar,Qatar,QA,32.41,106,101
 moins-10-millions,41,Trinité-et-Tobago,Trinité-et-Tobago,TT,31.75,108,111
 moins-10-millions,42,Estonie,Estonie,EE,31.23,109,110
-moins-10-millions,43,Grenade,Grenade,GD,31.15,110,125
+moins-10-millions,43,Grenade,Grenade,GD,30.98,110,125
 moins-10-millions,44,Barbade,Barbade,BB,29.74,114,121
 moins-10-millions,45,Liban,Liban,LB,28.29,116,115
 moins-10-millions,46,Samoa américaines,Samoa américaines,AS,27.39,117,115
@@ -230,15 +230,15 @@ moins-10-millions,70,Érythrée,Érythrée,ER,3.14,155,155
 moins-10-millions,71,Bermudes,Bermudes,BM,0.65,157,157
 moins-10-millions,72,Costa Rica,Costa Rica,CR,0.32,158,157
 sports-ete,1,Chine,Chine,CN,5891.1,,2
-sports-ete,2,États-Unis,États-Unis,US,5505.5,,1
-sports-ete,3,France,France,FR,4427.8,,3
+sports-ete,2,États-Unis,États-Unis,US,5504.1,,1
+sports-ete,3,France,France,FR,4420,,3
 sports-ete,4,Royaume-Uni,Royaume-Uni,GB,4307.6,,4
 sports-ete,5,Japon,Japon,JP,3998.7,,5
 sports-ete,6,Italie,Italie,IT,3259.1,,7
 sports-ete,7,Allemagne,Allemagne,DE,3089.4,,6
 sports-ete,8,Australie,Australie,AU,3070.3,,8
 sports-ete,9,Corée du Sud,Corée du Sud,KR,2395.3,,10
-sports-ete,10,Espagne,Espagne,ES,2367.7,,9
+sports-ete,10,Espagne,Espagne,ES,2392.6,,9
 sports-ete,11,Pays-Bas,Pays-Bas,NL,2211.9,,11
 sports-ete,12,Brésil,Brésil,BR,1698.1,,13
 sports-ete,13,Canada,Canada,CA,1563.2,,12
@@ -254,14 +254,14 @@ sports-ete,22,Danemark,Danemark,DK,935.4,,26
 sports-ete,23,Thaïlande,Thaïlande,TH,931.9,,27
 sports-ete,24,Tchéquie,Tchéquie,CZ,930.3,,23
 sports-ete,25,Suède,Suède,SE,924.5,,16
-sports-ete,26,Argentine,Argentine,AR,874.9,,28
+sports-ete,26,Argentine,Argentine,AR,868.9,,28
 sports-ete,27,Égypte,Égypte,EG,816,,29
 sports-ete,28,Suisse,Suisse,CH,814.2,,18
 sports-ete,29,Iran,Iran,IR,795.9,,30
 sports-ete,30,Ouzbékistan,Ouzbékistan,UZ,785.2,,31
 sports-ete,31,Turquie,Turquie,TR,762,,33
 sports-ete,32,Kazakhstan,Kazakhstan,KZ,758.8,,32
-sports-ete,33,Mexique,Mexique,MX,697.6,,34
+sports-ete,33,Mexique,Mexique,MX,689,,34
 sports-ete,34,Afrique du Sud,Afrique du Sud,ZA,650,,36
 sports-ete,35,Slovénie,Slovénie,SI,625.9,,35
 sports-ete,36,Norvège,Norvège,NO,586.6,,22
@@ -287,7 +287,7 @@ sports-ete,55,Géorgie,Géorgie,GE,284,,55
 sports-ete,56,Porto Rico,Porto Rico,PR,274.1,,57
 sports-ete,57,Arménie,Arménie,AM,263.8,,58
 sports-ete,58,Finlande,Finlande,FI,228.5,,44
-sports-ete,59,Cuba,Cuba,CU,212.3,,59
+sports-ete,59,Cuba,Cuba,CU,211.7,,59
 sports-ete,60,Jamaïque,Jamaïque,JM,209.4,,60
 sports-ete,61,Biélorussie,Biélorussie,BY,207.7,,62
 sports-ete,62,Philippines,Philippines,PH,201.6,,63
@@ -333,7 +333,7 @@ sports-ete,101,Qatar,Qatar,QA,52.9,,101
 sports-ete,102,Cambodge,Cambodge,KH,50.8,,102
 sports-ete,103,Kosovo,Kosovo,XK,50,,103
 sports-ete,104,Arabie saoudite,Arabie saoudite,SA,49.7,,104
-sports-ete,105,Uruguay,Uruguay,UY,49.6,,105
+sports-ete,105,Uruguay,Uruguay,UY,49,,105
 sports-ete,106,Birmanie,Birmanie,MM,40.6,,106
 sports-ete,107,Malawi,Malawi,MW,39.7,,107
 sports-ete,108,Cameroun,Cameroun,CM,38.1,,108
