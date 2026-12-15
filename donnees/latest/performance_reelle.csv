@@ -1,153 +1,159 @@
 rank,nation,nation_en,iso2,index,sport_rank,economic_rank,demographic_rank
-1,France,France,FR,98.3,3,3,5
-2,Royaume-Uni,United Kingdom,GB,96.92,4,6,8
-3,États-Unis,United States,US,95.83,1,5,21
-4,Australie,Australia,AU,95.6,8,12,2
-5,Japon,Japan,JP,95.55,5,4,16
-6,Italie,Italy,IT,95.24,7,8,10
-7,Allemagne,Germany,DE,94.87,6,9,13
-8,Pays-Bas,Netherlands,NL,93.04,11,19,4
-9,Espagne,Spain,ES,93.01,9,13,14
-10,Chine,China,CN,92.03,2,1,45
-11,Corée du Sud,South Korea,KR,91.99,10,14,17
-12,Nouvelle-Zélande,New Zealand,NZ,90.54,17,25,1
-13,Canada,Canada,CA,89.76,12,20,20
-14,Suède,Sweden,SE,88.59,15,29,12
-15,Hongrie,Hungary,HU,88.48,19,23,11
-16,Suisse,Switzerland,CH,88.06,14,39,7
-17,Ukraine,Ukraine,UA,86.42,20,11,33
-18,Brésil,Brazil,BR,86.13,13,7,52
-19,Belgique,Belgium,BE,84.7,21,37,15
-20,Norvège,Norway,NO,83.15,22,53,6
-21,Tchéquie,Czech Republic (Czechia),CZ,82.71,27,34,18
-22,Danemark,Denmark,DK,82.35,26,47,9
-23,Pologne,Poland,PL,82.3,23,27,35
-24,Ouzbékistan,Uzbekistan,UZ,81.87,29,10,43
-25,Russie,Russia,RU,81.7,18,22,53
-26,Thaïlande,Thailand,TH,80.77,25,17,50
-27,Taipei chinois,Taiwan,,80.58,24,44,26
-28,Inde,India,IN,80.1,16,2,86
-29,Slovénie,Slovenia,SI,78.88,37,52,3
-30,Égypte,Egypt,EG,78.39,28,15,60
-31,Argentine,Argentina,AR,78.24,30,24,48
-32,Kazakhstan,Kazakhstan,KZ,77.95,33,32,36
-33,Iran,Iran,IR,76.7,31,18,61
-34,Serbie,Serbia,RS,76.48,39,40,25
-35,Afrique du Sud,South Africa,ZA,76.07,35,16,59
-36,Autriche,Austria,AT,75.7,34,56,23
-37,Turquie,Turkey (Türkiye),TR,73.24,32,35,62
-38,Azerbaïdjan,Azerbaijan,AZ,72.57,44,38,40
-39,Mexique,Mexico,MX,71.4,36,26,74
-40,Portugal,Portugal,PT,70.77,40,59,37
-41,Colombie,Colombia,CO,69.91,41,30,69
-42,Finlande,Finland,FI,69.25,43,72,27
-43,Tunisie,Tunisia,TN,69.19,50,31,55
-44,Indonésie,Indonesia,ID,69.17,38,21,88
-45,Géorgie,Georgia,GE,68.7,52,55,30
-46,Israël,Israel,IL,68.19,42,68,39
-47,Arménie,Armenia,AM,67.24,58,54,28
-48,Lettonie,Latvia,LV,66.83,54,73,19
-49,Jamaïque,Jamaica,JM,66.23,60,46,38
-50,Bulgarie,Bulgaria,BG,65.36,49,69,41
-51,Viêt Nam,Vietnam,VN,65.31,46,33,83
-52,Irlande,Ireland,IE,64.6,45,93,29
-53,Croatie,Croatia,HR,64.38,53,77,31
-54,Grèce,Greece,GR,63.95,48,71,49
-55,Roumanie,Romania,RO,62.89,47,70,58
-56,Porto Rico,Puerto Rico,PR,61.67,57,84,32
-57,Cuba,Cuba,CU,60.04,59,,63
-58,Corée du Nord,North Korea,KP,59.51,56,,71
-59,Moldavie,Moldova,MD,59.22,67,65,46
-60,Hong Kong,Hong Kong,HK,59.03,55,88,47
-61,Malaisie,Malaysia,MY,58.96,51,67,76
-62,Kenya,Kenya,KE,58.45,62,28,97
-63,Fidji,Fiji,FJ,56.26,77,75,34
-64,Lituanie,Lithuania,LT,56.22,64,92,42
-65,Venezuela,Venezuela,VE,54.62,72,41,87
-66,Philippines,Philippines,PH,53.95,63,48,101
-67,Samoa,Samoa,WS,53.88,91,74,22
-68,Pérou,Peru,PE,53.63,65,62,85
-69,Singapour,Singapore,SG,52.88,61,103,56
-70,Slovaquie,Slovakia,SK,52.64,68,90,57
-71,Biélorussie,Belarus,BY,52.61,66,85,66
-72,Maroc,Morocco,MA,52.52,71,50,92
-73,Indes occidentales,Indes occidentales,,51.66,74,,
-74,Jordanie,Jordan,JO,51.02,75,63,80
-75,République dominicaine,Dominican Republic,DO,50.94,70,81,72
-76,Algérie,Algeria,DZ,50.05,69,64,96
-77,Kirghizistan,Kyrgyzstan,KG,49.91,82,58,78
-78,Monaco,Monaco,MC,48.34,79,,
-79,Nigeria,Nigeria,NG,47.51,73,49,118
-80,Mongolie,Mongolia,MN,46.98,83,86,65
-81,Tonga,Tonga,TO,46.28,104,91,24
-82,Pakistan,Pakistan,PK,46.03,78,42,124
-83,Monténégro,Montenegro,ME,45.56,92,98,44
-84,Bénin,Benin,BJ,45.5,88,51,99
-85,Sri Lanka,Sri Lanka,LK,45.48,76,78,95
-86,Éthiopie,Ethiopia,ET,45.28,85,36,121
-87,Bahreïn,Bahrain,BH,44.6,86,105,54
-88,Sénégal,Senegal,SN,43.27,90,57,102
-89,Ouganda,Uganda,UG,43.08,89,45,117
-90,Bangladesh,Bangladesh,BD,42.78,81,60,119
-91,Équateur,Ecuador,EC,42.31,84,83,93
-92,Chili,Chile,CL,42.07,80,94,91
-93,Kosovo,Kosovo,XK,40.51,98,,73
-94,Népal,Nepal,NP,39.33,93,66,110
-95,Zimbabwe,Zimbabwe,ZW,37.26,94,80,106
-96,Malawi,Malawi,MW,36.93,106,43,122
-97,Émirats arabes unis,United Arab Emirates,AE,36.63,87,109,94
-98,Côte d'Ivoire,Côte d'Ivoire,CI,34.85,95,82,116
-99,Estonie,Estonia,EE,34.42,101,114,75
-100,Uruguay,Uruguay,UY,34.41,100,107,84
-101,Cambodge,Cambodia,KH,33.87,99,87,109
-102,Guatemala,Guatemala,GT,33.32,97,95,108
-103,Botswana,Botswana,BW,32.75,105,102,89
-104,Qatar,Qatar,QA,32.61,96,128,81
-105,Turkménistan,Turkmenistan,TM,31.16,103,101,103
-106,Trinité-et-Tobago,Trinidad and Tobago,TT,30.72,108,115,82
-107,Grenade,Grenada,GD,29.93,124,120,51
-108,Tadjikistan,Tajikistan,TJ,29.52,109,89,113
-109,Mali,Mali,ML,29.19,110,76,126
-110,Barbade,Barbados,BB,28.15,121,119,68
-111,Islande,Iceland,IS,28.03,114,134,67
-112,Brunei,Brunei,BN,28,112,135,70
-113,Soudan du Sud,South Sudan,SS,27.97,121,61,127
-114,Panama,Panama,PA,27.57,107,117,100
-115,Macao,Macao,MO,26.6,111,138,77
-116,Sainte-Lucie,Saint Lucia,LC,26.48,125,125,64
-117,Liban,Lebanon,LB,25.97,115,100,111
-118,Luxembourg,Luxembourg,LU,25.41,113,139,79
-119,Afghanistan,Afghanistan,AF,24.99,119,79,130
-120,Arabie saoudite,Saudi Arabia,SA,24.2,102,123,123
-121,Salvador,El Salvador,SV,23.9,116,106,115
-122,Albanie,Albania,AL,23.06,118,118,104
-123,Cameroun,Cameroon,CM,23.05,117,96,128
-124,Cap-Vert,Cabo Verde,CV,22.2,129,116,90
-125,Chypre,Cyprus,CY,20.84,120,133,98
-126,Namibie,Namibia,NA,19.23,128,111,114
-127,Angola,Angola,AO,19.15,123,104,131
-128,Bosnie-Herzégovine,Bosnia and Herzegovina,BA,17.98,126,124,112
-129,Papouasie-Nouvelle-Guinée,Papua New Guinea,PG,17.39,132,99,129
-130,Paraguay,Paraguay,PY,16.07,126,122,125
-131,Mozambique,Mozambique,MZ,15.68,134,97,137
-132,Tahiti,French Polynesia,PF,15.44,138,,105
-133,Ghana,Ghana,GH,13.93,133,112,134
-134,Dominique,Dominica,DM,12.98,131,129,
-135,Tanzanie,Tanzania,TZ,12.75,135,108,141
-136,Bahamas,Bahamas,BS,12.59,136,141,107
-137,Zambie,Zambia,ZM,12.07,136,113,138
-138,Îles Vierges,U.S. Virgin Islands,VI,12.01,129,137,
-139,Burkina Faso,Burkina Faso,BF,11.75,138,110,139
-140,Vanuatu,Vanuatu,VU,9.78,145,127,120
-141,Nicaragua,Nicaragua,NI,9.32,138,130,133
-142,Honduras,Honduras,HN,6.97,143,131,136
-143,Oman,Oman,OM,6.42,141,142,132
-144,RD Congo,Democratic Republic of the Congo,CD,6.33,146,121,144
-145,Saint-Vincent-et-les-Grenadines,Saint Vincent and the Grenadines,VC,5.57,142,140,
-146,Lesotho,Lesotho,LS,5.32,148,132,135
-147,Îles Vierges britanniques,British Virgin Islands,VG,5.3,144,,
-148,Libéria,Liberia,LR,5.14,148,126,142
-149,Costa Rica,Costa Rica,CR,2.87,147,143,140
-150,Érythrée,Eritrea,ER,2.57,150,136,143
-151,Haïti,Haiti,HT,0.5,151,144,145
-152,Bermudes,Bermuda,BM,0.44,151,145,
+1,France,France,FR,98.19,3,4,5
+2,Royaume-Uni,United Kingdom,GB,97.2,4,6,7
+3,États-Unis,United States,US,95.81,1,5,22
+4,Australie,Australia,AU,95.76,8,12,2
+5,Japon,Japan,JP,95.71,5,3,17
+6,Italie,Italy,IT,95.4,7,8,10
+7,Allemagne,Germany,DE,94.88,6,9,14
+8,Pays-Bas,Netherlands,NL,93.12,11,20,4
+9,Espagne,Spain,ES,92.92,9,13,16
+10,Chine,China,CN,92.63,2,1,43
+11,Corée du Sud,South Korea,KR,91.93,10,14,19
+12,Nouvelle-Zélande,New Zealand,NZ,90.71,17,26,1
+13,Canada,Canada,CA,90.12,12,19,21
+14,Hongrie,Hungary,HU,88.73,19,24,11
+15,Suède,Sweden,SE,88.68,16,29,12
+16,Ukraine,Ukraine,UA,86.73,20,11,34
+17,Brésil,Brazil,BR,86.61,13,7,52
+18,Suisse,Switzerland,CH,86.53,18,42,8
+19,Tchéquie,Czech Republic (Czechia),CZ,85.78,23,30,15
+20,Belgique,Belgium,BE,84.57,21,38,18
+21,Russie,Russia,RU,84.28,14,21,50
+22,Norvège,Norway,NO,83.92,22,52,6
+23,Danemark,Denmark,DK,82.81,26,48,9
+24,Pologne,Poland,PL,81.79,25,28,37
+25,Taipei chinois,Taiwan,,81.43,24,43,26
+26,Ouzbékistan,Uzbekistan,UZ,81.22,31,10,47
+27,Inde,India,IN,80.94,15,2,87
+28,Slovénie,Slovenia,SI,80.61,35,50,3
+29,Thaïlande,Thailand,TH,80.31,27,16,54
+30,Argentine,Argentina,AR,79.82,28,23,48
+31,Kazakhstan,Kazakhstan,KZ,79.05,32,32,36
+32,Iran,Iran,IR,78.18,30,17,60
+33,Égypte,Egypt,EG,77.32,29,18,66
+34,Serbie,Serbia,RS,76.84,40,41,25
+35,Afrique du Sud,South Africa,ZA,76.27,36,15,62
+36,Autriche,Austria,AT,74.44,37,62,24
+37,Turquie,Turkey (Türkiye),TR,74.04,33,35,61
+38,Portugal,Portugal,PT,73.97,39,53,32
+39,Mexique,Mexico,MX,73.55,34,25,72
+40,Azerbaïdjan,Azerbaijan,AZ,73.37,43,39,42
+41,Indonésie,Indonesia,ID,70.1,38,22,88
+42,Lettonie,Latvia,LV,69.95,49,70,20
+43,Finlande,Finland,FI,69.86,44,73,27
+44,Colombie,Colombia,CO,69.83,42,34,70
+45,Israël,Israel,IL,69.81,41,67,39
+46,Tunisie,Tunisia,TN,69.48,51,33,56
+47,Arménie,Armenia,AM,68.26,58,54,29
+48,Géorgie,Georgia,GE,68.21,55,56,33
+49,Jamaïque,Jamaica,JM,67.45,60,46,38
+50,Viêt Nam,Vietnam,VN,66.71,46,31,84
+51,Bulgarie,Bulgaria,BG,66.44,50,69,40
+52,Croatie,Croatia,HR,66.16,53,75,30
+53,Irlande,Ireland,IE,65.69,45,95,28
+54,Malaisie,Malaysia,MY,64.04,47,60,69
+55,Roumanie,Romania,RO,63.72,48,71,58
+56,Grèce,Greece,GR,63.15,54,72,49
+57,Porto Rico,Puerto Rico,PR,63.04,57,85,31
+58,Cuba,Cuba,CU,61.28,59,,64
+59,Hong Kong,Hong Kong,HK,61.27,52,91,45
+60,Corée du Nord,North Korea,KP,60.99,56,,71
+61,Moldavie,Moldova,MD,59.57,70,66,46
+62,Kenya,Kenya,KE,59.47,64,27,97
+63,Venezuela,Venezuela,VE,59.35,67,36,83
+64,Biélorussie,Belarus,BY,57.75,62,79,59
+65,Fidji,Fiji,FJ,57.51,77,76,35
+66,Slovaquie,Slovakia,SK,57.23,61,92,51
+67,Lituanie,Lithuania,LT,56.35,68,94,41
+68,Philippines,Philippines,PH,55.93,63,45,102
+69,Pérou,Peru,PE,54.95,65,63,86
+70,Tonga,Tonga,TO,54.14,96,82,13
+71,Indes occidentales,Indes occidentales,,54.14,73,,
+72,Maroc,Morocco,MA,53.71,71,51,94
+73,Samoa,Samoa,WS,52.95,95,81,23
+74,Algérie,Algeria,DZ,52.84,69,61,93
+75,Kirghizistan,Kyrgyzstan,KG,52.69,80,57,77
+76,Singapour,Singapore,SG,52.45,66,105,57
+77,Jordanie,Jordan,JO,52.44,75,65,80
+78,République dominicaine,Dominican Republic,DO,50.54,72,86,76
+79,Sri Lanka,Sri Lanka,LK,49.4,74,74,91
+80,Monaco,Monaco,MC,48.41,82,,
+81,Mongolie,Mongolia,MN,47.88,83,90,67
+82,Bénin,Benin,BJ,47.46,88,49,101
+83,Éthiopie,Ethiopia,ET,47.06,84,37,123
+84,Monténégro,Montenegro,ME,47.03,92,101,44
+85,Pakistan,Pakistan,PK,46.62,78,47,127
+86,Nigeria,Nigeria,NG,46.08,76,55,126
+87,Ouganda,Uganda,UG,45.3,89,44,117
+88,Bangladesh,Bangladesh,BD,45.13,79,59,122
+89,Sénégal,Senegal,SN,44.66,91,58,103
+90,Panama,Panama,PA,43.9,86,100,75
+91,Chili,Chile,CL,42.64,81,97,95
+92,Bahreïn,Bahrain,BH,42.63,90,112,63
+93,Équateur,Ecuador,EC,42.38,85,88,98
+94,Népal,Nepal,NP,41.02,94,68,109
+95,Kosovo,Kosovo,XK,40.36,103,,74
+96,Malawi,Malawi,MW,40.07,107,40,118
+97,Turkménistan,Turkmenistan,TM,38.99,93,99,92
+98,Émirats arabes unis,United Arab Emirates,AE,38.22,87,111,96
+99,Zimbabwe,Zimbabwe,ZW,37.73,98,84,105
+100,Macao,Macao,MO,37.43,100,132,55
+101,Côte d'Ivoire,Côte d'Ivoire,CI,36.37,97,83,116
+102,Guatemala,Guatemala,GT,35.23,99,96,106
+103,Cambodge,Cambodia,KH,35.12,102,89,108
+104,Uruguay,Uruguay,UY,34.83,105,108,85
+105,Botswana,Botswana,BW,33.56,109,104,89
+106,Qatar,Qatar,QA,32.41,101,134,81
+107,Birmanie,Myanmar,MM,32,106,78,130
+108,Trinité-et-Tobago,Trinidad and Tobago,TT,31.75,111,118,82
+109,Estonie,Estonia,EE,31.23,110,126,79
+110,Grenade,Grenada,GD,31.15,125,124,53
+111,Cameroun,Cameroon,CM,30.69,108,87,125
+112,Tadjikistan,Tajikistan,TJ,30.42,112,93,113
+113,Mali,Mali,ML,30.27,113,77,128
+114,Barbade,Barbados,BB,29.74,121,125,68
+115,Soudan du Sud,South Sudan,SS,29.74,121,64,129
+116,Liban,Lebanon,LB,28.29,115,103,110
+117,Samoa américaines,American Samoa,AS,27.39,115,,
+118,Sainte-Lucie,Saint Lucia,LC,27.34,128,129,65
+119,Luxembourg,Luxembourg,LU,27.27,114,143,78
+120,Afghanistan,Afghanistan,AF,27.19,119,80,132
+121,Islande,Iceland,IS,27.17,118,141,73
+122,Arabie saoudite,Saudi Arabia,SA,26.93,104,122,120
+123,Salvador,El Salvador,SV,26.14,117,107,115
+124,Cap-Vert,Cabo Verde,CV,23.38,132,120,90
+125,Chypre,Cyprus,CY,22.67,120,138,99
+126,Angola,Angola,AO,21.38,123,106,133
+127,Namibie,Namibia,NA,21.17,130,113,114
+128,Paraguay,Paraguay,PY,19.72,124,123,124
+129,Bosnie-Herzégovine,Bosnia and Herzegovina,BA,19.3,129,128,112
+130,Albanie,Albania,AL,18.5,131,130,111
+131,Irak,Iraq,IQ,18.41,126,116,135
+132,Koweït,Kuwait,KW,16.92,127,139,119
+133,Mozambique,Mozambique,MZ,16.29,139,98,141
+134,Papouasie-Nouvelle-Guinée,Papua New Guinea,PG,16.25,137,109,134
+135,Tahiti,French Polynesia,PF,16.24,144,,104
+136,Brunei,Brunei,BN,15.9,136,147,100
+137,Ghana,Ghana,GH,15.38,135,115,137
+138,Dominique,Dominica,DM,13.55,134,135,
+139,Tanzanie,Tanzania,TZ,13.45,140,110,144
+140,Nicaragua,Nicaragua,NI,13.42,138,127,131
+141,Bahamas,Bahamas,BS,12.98,142,146,107
+142,Rwanda,Rwanda,RW,12.96,141,117,138
+143,Îles Vierges,U.S. Virgin Islands,VI,12.83,132,142,
+144,Yémen,Yemen,YE,12.55,146,102,146
+145,Burkina Faso,Burkina Faso,BF,11.67,144,114,143
+146,Zambie,Zambia,ZM,11.64,142,119,142
+147,Vanuatu,Vanuatu,VU,9.95,151,133,121
+148,RD Congo,Democratic Republic of the Congo,CD,7.11,152,121,148
+149,Honduras,Honduras,HN,6.89,149,136,140
+150,Oman,Oman,OM,6.51,146,148,136
+151,Lesotho,Lesotho,LS,5.62,153,137,139
+152,Libéria,Liberia,LR,5.62,153,131,145
+153,Saint-Vincent-et-les-Grenadines,Saint Vincent and the Grenadines,VC,5.59,148,144,
+154,Îles Vierges britanniques,British Virgin Islands,VG,5.1,150,,
+155,Érythrée,Eritrea,ER,3.14,155,140,147
+156,Haïti,Haiti,HT,1.64,156,145,149
+157,Bermudes,Bermuda,BM,0.65,157,149,
+158,Costa Rica,Costa Rica,CR,0.32,157,150,150

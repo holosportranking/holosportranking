@@ -30,22 +30,22 @@ FBF-JO,FBF,JO,Monde,JO Paris 2024,Places,0.35,70,https://en.wikipedia.org/wiki/F
 FBF-EU,FBF,Continental,Europe,Euro féminin 2025,Places,0.11,22.11,https://www.aljazeera.com/sports/2025/7/20/uefa-womens-euro-2025-semifinals-qualified-teams-and-schedule
 FBF-SA,FBF,Continental,Amérique du Sud,Copa América féminine 2025,Places,0.05,9.47,https://copaamerica.com/en/news/argentina-uruguay-third-place-copa-america-femenina-2025
 FBF-NA,FBF,Continental,Amérique du Nord et centrale,W Gold Cup 2024,Places,0.03,6.32,https://www.wikipedia.com/wiki/2024_CONCACAF_W_Gold_Cup
-FBF-AF,FBF,Continental,Afrique,CAN féminine 2024 (jouée en 2025),Places,0.05,9.47,https://www.moroccoworldnews.com/2025/07/233501/ghana-claims-wafcon-bronze-with-4-3-penalty-shootout-win-over-south-africa/
+FBF-AF,FBF,Continental,Afrique,CAN féminine 2026 (jusqu'aux quarts),Places,0.05,9.47,https://en.wikipedia.org/wiki/2026_Women%27s_Africa_Cup_of_Nations
 FBF-AS,FBF,Continental,Asie,Coupe d'Asie féminine 2026,Places,0.06,12.63,https://en.wikipedia.org/wiki/2026_AFC_Women%27s_Asian_Cup
 FSF-WC,FSF,Mondial,Monde,Coupe du monde féminine de futsal 2025,Places,1,100,https://en.wikipedia.org/wiki/2025_FIFA_Futsal_Women%27s_World_Cup
 VBM-WC,VBM,Mondial,Monde,Championnat du monde 2025,Places,0.35,70,https://en.wikipedia.org/wiki/2025_FIVB_Men%27s_Volleyball_World_Championship
 VBM-JO,VBM,JO,Monde,JO Paris 2024,Places,0.35,70,https://en.wikipedia.org/wiki/Volleyball_at_the_2024_Summer_Olympics
-VBM-EU,VBM,Continental,Europe,EuroVolley 2026,Places,0.13,26.25,https://www.fivb.com/poland-punch-ticket-to-la28-with-eurovolley-triumph/
-VBM-SA,VBM,Continental,Amérique du Sud,Championnat sud-américain 2026 (Rio de Janeiro),Places,0.06,11.25,https://www.fivb.com/brazil-reclaim-south-american-crown-in-rio-to-book-la28-olympics-and-2027-world-cup-spots/
-VBM-NA,VBM,Continental,Amérique du Nord et centrale,Championnat NORCECA 2026,Places,0.04,7.5,https://www.fivb.com/usa-outlast-canada-in-five-set-thriller-to-defend-norceca-title/
-VBM-AS,VBM,Continental,Asie,Championnat d'Asie 2026,Places,0.07,15,https://khelnow.com/volleyball/india-final-standings-avc-mens-volleyball-continental-championship-202609
+VBM-EU,VBM,Continental,Europe,EuroVolley 2026,Places,0.11,22.11,https://www.fivb.com/poland-punch-ticket-to-la28-with-eurovolley-triumph/
+VBM-SA,VBM,Continental,Amérique du Sud,Championnat sud-américain 2026 (Rio de Janeiro),Places,0.05,9.47,https://www.fivb.com/brazil-reclaim-south-american-crown-in-rio-to-book-la28-olympics-and-2027-world-cup-spots/
+VBM-NA,VBM,Continental,Amérique du Nord et centrale,Championnat NORCECA 2026,Places,0.03,6.32,https://www.fivb.com/usa-outlast-canada-in-five-set-thriller-to-defend-norceca-title/
+VBM-AS,VBM,Continental,Asie,Championnat d'Asie 2026,Places,0.06,12.63,https://khelnow.com/volleyball/india-final-standings-avc-mens-volleyball-continental-championship-202609
 BVM-WC,BVM,Mondial,Monde,Championnats du monde de beach-volley 2025,Places,0.5,50,https://en.wikipedia.org/wiki/2025_Beach_Volleyball_World_Championships
 BVM-JO,BVM,JO,Monde,JO Paris 2024 – beach-volley,Places,0.5,50,https://en.wikipedia.org/wiki/Volleyball_at_the_2024_Summer_Olympics
 VBF-WC,VBF,Mondial,Monde,Championnat du monde 2025,Places,0.35,70,https://en.wikipedia.org/wiki/2025_FIVB_Women%27s_Volleyball_World_Championship
 VBF-JO,VBF,JO,Monde,JO Paris 2024,Places,0.35,70,https://en.wikipedia.org/wiki/Volleyball_at_the_2024_Summer_Olympics
-VBF-EU,VBF,Continental,Europe,EuroVolley féminin 2026,Places,0.17,35,https://en.wikipedia.org/wiki/2026_Women%27s_European_Volleyball_Championship
-VBF-SA,VBF,Continental,Amérique du Sud,Championnat sud-américain 2023,Places,0.07,15,https://en.wikipedia.org/wiki/2023_Women%27s_South_American_Volleyball_Championship
-VBF-NA,VBF,Continental,Amérique du Nord et centrale,Championnat NORCECA 2026,Places,0.05,10,https://www.fivb.com/?p=109584
+VBF-EU,VBF,Continental,Europe,EuroVolley féminin 2026,Places,0.11,22.11,https://en.wikipedia.org/wiki/2026_Women%27s_European_Volleyball_Championship
+VBF-SA,VBF,Continental,Amérique du Sud,Championnat sud-américain 2026,Places,0.05,9.47,https://en.wikipedia.org/wiki/2026_Women%27s_South_American_Volleyball_Championship
+VBF-NA,VBF,Continental,Amérique du Nord et centrale,Championnat NORCECA 2026,Places,0.03,6.32,https://www.fivb.com/?p=109584
 BVF-WC,BVF,Mondial,Monde,Championnats du monde de beach-volley 2025,Places,0.5,50,https://en.wikipedia.org/wiki/2025_Beach_Volleyball_World_Championships
 BVF-JO,BVF,JO,Monde,JO Paris 2024 – beach-volley,Places,0.5,50,https://en.wikipedia.org/wiki/Volleyball_at_the_2024_Summer_Olympics
 TTSH-JO,TTSH,JO,Monde,JO 2024 – simple messieurs (jusqu'aux huitièmes),Places,0.5,67.5,https://www.wikiwand.com/en/articles/Table_tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles
@@ -73,7 +73,7 @@ TNSF-JO,TNSF,JO,Monde,JO 2024 – simple dames (jusqu'aux quarts),Places,0.31,42
 TNDH-JO,TNDH,JO,Monde,JO 2024 – double messieurs,Places,1,90,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners
 TNDF-JO,TNDF,JO,Monde,JO 2024 – double dames,Places,1,90,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners
 TNMX-JO,TNMX,JO,Monde,JO 2024 – double mixte,Places,1,100,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners ; 4e : https://amp.cbc.ca/lite/story/1.7283376
-TNEH-WC,TNEH,Mondial,Monde,Coupe Davis 2025,Places,1,90,https://www.tennismajors.com/others-news/davis-cup-2025-finals-review-and-what-comes-next-840102.html
+TNEH-WC,TNEH,Mondial,Monde,"Coupe Davis 2026, Bologne (jusqu'aux quarts)",Places,1,90,https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals
 TNEF-WC,TNEF,Mondial,Monde,"Billie Jean King Cup 2026, Shenzhen (jusqu'aux quarts)",Places,1,90,https://en.wikipedia.org/wiki/2026_Billie_Jean_King_Cup_finals
 BDSH-JO,BDSH,JO,Monde,JO 2024 – SH,Places,0.5,67.5,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners ; 4e : https://olympics.com/en/news/paris-2024-olympics-badminton-india-lakshya-sen-men-singles-fourth
 BDSH-WC,BDSH,Mondial,Monde,Mondiaux 2026 – SH,Places,0.5,67.5,https://www.outlookindia.com/sports/badminton/bwf-world-championships-2026-wrap-winners-treesa-jolly-gayatri-gopichand-bronze-french-dominance-alex-lanier-an-se-young-highlights
@@ -106,10 +106,10 @@ CRF-GIRO,CRF,Majeur,Monde,Giro d'Italia Women 2026,Places,0.19,37.5,https://en.w
 CAU-JO,CAU,JO,Monde,"JO 2024 – piste, VTT, BMX (tableau total moins la route)",Médailles,1,200,https://en.wikipedia.org/wiki/Cycling_at_the_2024_Summer_Olympics
 CKH-T20,CKH,Mondial,Monde,Coupe du monde T20 2026,Places,0.5,125,https://www.skysports.com/cricket/news/12344/13502048/mens-t20-world-cup-2026-fixtures-england-india-pakistan-australia-scotland-ireland-west-indies-and-more
 CKH-ODI,CKH,Mondial,Monde,Coupe du monde ODI 2023,Places,0.5,125,https://www.icc-cricket.com/tournaments/cricketworldcup/news/icc-mens-cricket-world-cup-2023-finalists-confirmed
-CKF-ODI,CKF,Mondial,Monde,Coupe du monde ODI féminine 2025,Places,0.5,125,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_Women's_Cricket_World_Cup
-CKF-T20,CKF,Mondial,Monde,Coupe du monde T20 féminine 2024,Places,0.5,125,https://icc-cricket.com/news/history-made-in-dubai-new-zealand-win-their-first-women-s-t20-world-cup-title
+CKF-ODI,CKF,Mondial,Monde,Coupe du monde ODI féminine 2025,Places,0.5,125,https://en.wikipedia.org/wiki/2025_Women's_Cricket_World_Cup
+CKF-T20,CKF,Mondial,Monde,Coupe du monde T20 féminine 2026,Places,0.5,125,https://en.wikipedia.org/wiki/2026_Women%27s_T20_World_Cup
 TKD-JO,TKD,JO,Monde,JO 2024 – taekwondo,Médailles,0.5,500,https://en.wikipedia.org/wiki/Taekwondo_at_the_2024_Summer_Olympics
-TKD-WC,TKD,Mondial,Monde,Mondiaux de Wuxi 2025,Médailles,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_World_Taekwondo_Championships
+TKD-WC,TKD,Mondial,Monde,Mondiaux de Wuxi 2025,Médailles,0.5,500,https://en.wikipedia.org/wiki/2025_World_Taekwondo_Championships
 GFH-JO,GFH,JO,Monde,JO 2024 – golf messieurs (top 16),Places,0.38,93.75,https://en.wikipedia.org/wiki/Golf_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_individual
 GFH-Masters,GFH,Majeur,Monde,Masters 2026 (top 16),Places,0.16,39.06,https://thegolfnewsnet.com/golfnewsnetteam/2026/04/12/2026-masters-tournament-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-142146
 GFH-PGA,GFH,Majeur,Monde,PGA Championship 2026 (top 16),Places,0.16,39.06,https://www.golfchannel.com/pga-of-america/news/pga-championship-2026-leaderboard-final-results-scores-from-aronimink
@@ -118,7 +118,7 @@ GFH-Open,GFH,Majeur,Monde,The Open 2026 (top 16),Places,0.16,39.06,https://thego
 GFF-JO,GFF,JO,Monde,JO 2024 – golf dames (top 16),Places,1,250,https://en.wikipedia.org/wiki/Golf_at_the_2024_Summer_Olympics_%E2%80%93_Women%27s_individual
 JUD-JO,JUD,JO,Monde,JO 2024 – judo (dont équipes mixtes),Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/JUD
 JUD-WC,JUD,Mondial,Monde,"Mondiaux de Bakou 2026 (toutes nations, équipes mixtes incluses)",Médailles,0.5,500,https://judoinside.com/event/18500/2026_World_Championships_Baku/ ; https://www.ijf.org/competition/3151 ; équipes mixtes : https://www.ijf.org/news/show/japan-claim-mixed-team-gold-after-an-exemplary-day
-HBH-WC,HBH,Mondial,Monde,Championnat du monde 2025,Places,0.5,250,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_World_Men's_Handball_Championship
+HBH-WC,HBH,Mondial,Monde,Championnat du monde 2025,Places,0.5,250,https://en.wikipedia.org/wiki/2025_World_Men's_Handball_Championship
 HBH-JO,HBH,JO,Monde,JO 2024 (8 premiers),Places,0.5,250,https://en.wikipedia.org/wiki/Handball_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_tournament
 HBF-WC,HBF,Mondial,Monde,Championnat du monde 2025 (8 premières),Places,0.5,250,https://en.wikipedia.org/wiki/2025_World_Women%27s_Handball_Championship
 HBF-JO,HBF,JO,Monde,JO 2024 (8 premières),Places,0.5,250,https://en.wikipedia.org/wiki/Handball_at_the_2024_Summer_Olympics_%E2%80%93_Women%27s_tournament
@@ -130,11 +130,11 @@ CAN-JOS,CAN,JO,Monde,JO 2024 – course en ligne,Médailles,0.25,250,https://www
 CAN-JOL,CAN,JO,Monde,JO 2024 – slalom,Médailles,0.25,250,https://www.olympedia.org/editions/63/sports/CSL
 CAN-WC,CAN,Mondial,Monde,Mondiaux de course en ligne de Poznań 2026 (hors paracanoë),Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_ICF_Canoe_Sprint_World_Championships
 LUT-JO,LUT,JO,Monde,JO 2024 – lutte,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/WRE
-LUT-WC,LUT,Mondial,Monde,Mondiaux de Zagreb 2025,Médailles,0.5,500,https://wikwiand-revamp.pages.dev/en/2025_World_Wrestling_Championships
+LUT-WC,LUT,Mondial,Monde,Mondiaux d'Astana 2026 (30 épreuves),Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_World_Wrestling_Championships
 HAL-JO,HAL,JO,Monde,JO 2024 – haltérophilie,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/WLF
-HAL-WC,HAL,Mondial,Monde,Mondiaux de Førde 2025 (toutes médailles),Médailles,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_World_Weightlifting_Championships
+HAL-WC,HAL,Mondial,Monde,Mondiaux de Ningbo 2026 (toutes médailles),Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_World_Weightlifting_Championships
 BOX-JO,BOX,JO,Monde,JO 2024 – boxe,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/BOX
-BOX-WC,BOX,Mondial,Monde,Mondiaux de Liverpool 2025,Médailles,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_World_Boxing_Championships
+BOX-WC,BOX,Mondial,Monde,Mondiaux de Liverpool 2025,Médailles,0.5,500,https://en.wikipedia.org/wiki/2025_World_Boxing_Championships
 SKB-JO,SKB,JO,Monde,JO 2024 – skateboard,Médailles,0.5,500,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners
 SNK-WC,SNK,Mondial,Monde,Championnat du monde 2026 (jusqu'aux huitièmes),Places,1,500,https://wikwiand-revamp.pages.dev/en/2026_World_Snooker_Championship ; finale : https://www.skysports.com/more-sports/snooker/news/12243/13529588/world-snooker-championship-2026-results-as-wu-yize-beats-shaun-murphy-in-crucible-final
 RGH-WC,RGH,Mondial,Monde,Coupe du monde 2023,Places,1,200,https://www.world.rugby/news/889564/rugby-world-cup-2023-finals-review
@@ -149,7 +149,7 @@ HKF-WC,HKF,Mondial,Monde,Coupe du monde 2026,Places,0.5,125,https://en.wikipedia
 HKF-JO,HKF,JO,Monde,JO 2024 (8 premières),Places,0.5,125,https://en.wikipedia.org/wiki/Field_hockey_at_the_2024_Summer_Olympics
 TRI-JO,TRI,JO,Monde,JO 2024 – triathlon,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/TRI
 TIR-JO,TIR,JO,Monde,JO 2024 – tir,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/SHO
-TIR-WC,TIR,Mondial,Monde,"Mondiaux du Caire 2025 (carabine, pistolet)",Médailles,0.5,500,https://en.wikipedia.org/wiki/2025_ISSF_World_Shooting_Championships
+TIR-WC,TIR,Mondial,Monde,"Mondiaux de Doha 2026 (carabine, pistolet, plateau)",Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_ISSF_World_Shooting_Championships
 AVI-JO,AVI,JO,Monde,JO 2024 – aviron,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/ROW
 AVI-WC,AVI,Mondial,Monde,Mondiaux d'Amsterdam 2026 (hors para-aviron),Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_World_Rowing_Championships ; https://worldrowing.com/2026/08/30/historic-sunday-brings-2026-world-rowing-championships-to-a-close/
 KAR-WC,KAR,Mondial,Monde,Mondiaux du Caire 2025,Médailles,1,1000,https://en.wikipedia.org/wiki/2025_World_Karate_Championships
@@ -165,19 +165,19 @@ CURX-JO,CURX,JO,Monde,JO 2026 – double mixte,Places,1,100,https://www.olympedi
 HGH-JO,HGH,JO,Monde,JO 2026 – hommes (8 premiers),Places,0.5,125,https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_tournament
 HGH-WC,HGH,Mondial,Monde,Championnat du monde 2026 – hommes (8 premiers),Places,0.5,125,https://en.wikipedia.org/wiki/2026_IIHF_World_Championship
 HGF-JO,HGF,JO,Monde,JO 2026 – femmes (8 premières),Places,0.5,125,https://en.wikipedia.org/wiki/Ice_hockey_at_the_2026_Winter_Olympics_%E2%80%93_Women%27s_tournament
-HGF-WC,HGF,Mondial,Monde,Championnat du monde féminin 2025 (8 premières),Places,0.5,125,https://en.wikipedia.org/wiki/2025_IIHF_Women%27s_World_Championship
+HGF-WC,HGF,Mondial,Monde,Championnat du monde féminin 2026 (8 premières),Places,0.5,125,https://en.wikipedia.org/wiki/2026_IIHF_Women%27s_World_Championship
 EQU-JO,EQU,JO,Monde,JO 2024 – équitation,Médailles,0.5,500,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners
 VOI-JO,VOI,JO,Monde,JO 2024 – voile,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/SAL
 ESC-JO,ESC,JO,Monde,JO 2024 – escrime,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/FEN
-ESC-WC,ESC,Mondial,Monde,Mondiaux de Tbilissi 2025,Médailles,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025_World_Fencing_Championships
+ESC-WC,ESC,Mondial,Monde,Mondiaux de Hong Kong 2026,Médailles,0.5,500,https://en.wikipedia.org/wiki/2026_World_Fencing_Championships
 BOU-WG,BOU,Mondial,Monde,Jeux mondiaux 2025 – sports de boules,Médailles,1,1000,https://en.wikipedia.org/wiki/Boules_sports_at_the_2025_World_Games
 SRF-JO,SRF,JO,Monde,JO 2024 – surf,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/SRF
 ESCA-JO,ESCA,JO,Monde,JO 2024 – escalade,Médailles,0.5,500,https://www.olympedia.org/editions/63/sports/CLB
-WSH-WG,WSH,Mondial,Monde,Jeux mondiaux 2025 – wushu,Médailles,1,1000,https://en.wikipedia.org/wiki/Wushu_at_the_2025_World_Games
+WSH-WG,WSH,Majeur,Monde,Jeux mondiaux 2025 – wushu,Médailles,0.2,200,https://en.wikipedia.org/wiki/Wushu_at_the_2025_World_Games
 MTH-WG,MTH,Mondial,Monde,Jeux mondiaux 2025 – muay-thaï,Médailles,1,1000,https://en.wikipedia.org/wiki/Muaythai_at_the_2025_World_Games
-SAU-WG,SAU,Majeur,Monde,Jeux mondiaux 2025 – sauvetage,Médailles,0.2,200,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Lifesaving_at_the_2025_World_Games
+SAU-WG,SAU,Majeur,Monde,Jeux mondiaux 2025 – sauvetage,Médailles,0.2,200,https://en.wikipedia.org/wiki/Lifesaving_at_the_2025_World_Games
 NAP-WG,NAP,Mondial,Monde,Jeux mondiaux 2025 – nage avec palmes,Médailles,1,1000,https://en.wikipedia.org/wiki/Finswimming_at_the_2025_World_Games
-KICK-WG,KICK,Mondial,Monde,Jeux mondiaux 2025 – kickboxing,Médailles,1,1000,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Kickboxing_at_the_2025_World_Games
+KICK-WG,KICK,Mondial,Monde,Jeux mondiaux 2025 – kickboxing,Médailles,1,1000,https://en.wikipedia.org/wiki/Kickboxing_at_the_2025_World_Games
 SQH-WG,SQH,Majeur,Monde,Jeux mondiaux 2025 – hommes,Places,0.2,100,https://en.wikipedia.org/wiki/Squash_at_the_2025_World_Games
 SQF-WG,SQF,Majeur,Monde,Jeux mondiaux 2025 – femmes,Places,0.2,100,https://en.wikipedia.org/wiki/Squash_at_the_2025_World_Games
 PMH-JO,PMH,JO,Monde,JO 2024 – hommes,Places,0.5,250,https://en.wikipedia.org/wiki/List_of_2024_Summer_Olympics_medal_winners
@@ -191,7 +191,7 @@ DAN-JO,DAN,JO,Monde,JO 2024 – breaking,Médailles,0.5,500,https://en.wikipedia
 DAN-WG,DAN,Mondial,Monde,Jeux mondiaux 2025 – danse sportive,Médailles,0.5,500,https://en.wikipedia.org/wiki/Dancesport_at_the_2025_World_Games
 NET-WC,NET,Mondial,Monde,Coupe du monde 2023 (16 places),Places,1,1000,https://en.wikipedia.org/wiki/2023_Netball_World_Cup
 DARH-WC,DARH,Mondial,Monde,Championnat du monde PDC 2026 – hommes,Places,0.5,250,https://dartsnews.com/pdc/pdc-world-darts-championship-semi-final-round-up-gian-van-veen-sets-final-showdown-with-luke-littler-after-gary-anderson-epic
-DARF-WC,DARF,Mondial,Monde,Championnat du monde WDF 2025 – femmes (finale),Places,1,500,https://dartsworld.com/2025/12/hedman-lifts-womens-world-title/
+DARF-WC,DARF,Mondial,Monde,Championnat du monde WDF 2026 – femmes (jusqu'aux quarts),Places,1,500,https://en.wikipedia.org/wiki/2026_WDF_World_Darts_Championship
 GO-WC,GO,Mondial,Monde,"Championnat du monde amateur 2026 (Mungyeong, 8 premiers)",Places,1,1000,https://intergofed.org/?p=7049 ; https://kbmaeil.com/article/20260913500435
 BOBS-JO,BOBS,JO,Monde,JO 2026 – bobsleigh et skeleton,Médailles,1,1000,https://www.olympedia.org/editions/72/sports/BOB ; skeleton : https://en.wikipedia.org/wiki/Skeleton_at_the_2026_Winter_Olympics
 JJ-WG,JJ,Mondial,Monde,Jeux mondiaux 2025 – ju-jitsu,Médailles,1,1000,https://en.wikipedia.org/wiki/Ju-jitsu_at_the_2025_World_Games
@@ -203,25 +203,25 @@ PADF-WC,PADF,Mondial,Monde,"Coupe du monde FIP 2026, Doha – femmes (4 premièr
 WAK-WG,WAK,Mondial,Monde,Jeux mondiaux 2025 – wakeboard / wakesurf,Médailles,1,1000,https://en.wikipedia.org/wiki/Wakeboarding_at_the_2025_World_Games
 FA-WG,FA,Mondial,Monde,Jeux mondiaux 2025 – force athlétique,Médailles,1,1000,https://en.wikipedia.org/wiki/Powerlifting_at_the_2025_World_Games
 SKIA-JO,SKIA,JO,Monde,JO 2026 – ski-alpinisme,Médailles,1,1000,https://www.olympedia.org/editions/72/sports/SMT
-FLOH-WG,FLOH,Mondial,Monde,Jeux mondiaux 2025 – hommes,Places,1,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Floorball_at_the_2025_World_Games
-FLOF-WG,FLOF,Mondial,Monde,Jeux mondiaux 2025 – femmes,Places,1,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Floorball_at_the_2025_World_Games
+FLOH-WG,FLOH,Majeur,Monde,Jeux mondiaux 2025 – hommes,Places,0.2,100,https://en.wikipedia.org/wiki/Floorball_at_the_2025_World_Games
+FLOF-WG,FLOF,Majeur,Monde,Jeux mondiaux 2025 – femmes,Places,0.2,100,https://en.wikipedia.org/wiki/Floorball_at_the_2025_World_Games
 LUGE-JO,LUGE,JO,Monde,JO 2026 – luge,Médailles,1,1000,https://www.olympedia.org/editions/72/sports/LUG
 KABH-WC,KABH,Mondial,Monde,Coupe du monde IKF 2016 – hommes (dernière édition IKF),Places,1,500,https://www.deccanchronicle.com/sports/in-other-news/221016/kabaddi-wc-2016-india-crowned-champions-after-comeback-win-against-iran.html
 KABF-WC,KABF,Mondial,Monde,"Coupe du monde 2025, Dacca – femmes (6 premières)",Places,1,500,https://www.prokabaddi.com/features/women-kabaddi-world-cup-2025-dhaka-results-standings
-ORI-WG,ORI,Mondial,Monde,Jeux mondiaux 2025 – course d'orientation,Médailles,1,1000,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Orienteering_at_the_2025_World_Games
-KOR-WG,KOR,Mondial,Monde,Jeux mondiaux 2025 – korfball en salle,Places,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Korfball_at_the_2025_World_Games
-KOR-WGB,KOR,Mondial,Monde,Jeux mondiaux 2025 – beach korfball,Places,0.5,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Korfball_at_the_2025_World_Games
-XQ-WC,XQ,Mondial,Monde,Championnat du monde 2025 (Shanghai),Places,1,1000,https://vietnamnews.vn/sports/1726120/viet-nam-wins-first-world-xiangqi-standard-title-in-shanghai.html
-SEP-WC,SEP,Mondial,Monde,Coupe du monde ISTAF 2025 (classement général),Places,1,1000,https://vov.gov.vn/vietnam-beat-thailand-to-win-sepak-takraw-world-cup-2025-dtnew-1072904
+ORI-WG,ORI,Mondial,Monde,Jeux mondiaux 2025 – course d'orientation,Médailles,1,1000,https://en.wikipedia.org/wiki/Orienteering_at_the_2025_World_Games
+KOR-WG,KOR,Mondial,Monde,Jeux mondiaux 2025 – korfball en salle,Places,0.5,500,https://en.wikipedia.org/wiki/Korfball_at_the_2025_World_Games
+KOR-WGB,KOR,Mondial,Monde,Jeux mondiaux 2025 – beach korfball,Places,0.5,500,https://en.wikipedia.org/wiki/Korfball_at_the_2025_World_Games
+XQ-WC,XQ,Mondial,Monde,Championnat du monde 2025 (Shanghai),Places,0.8,800,https://vietnamnews.vn/sports/1726120/viet-nam-wins-first-world-xiangqi-standard-title-in-shanghai.html
+SEP-WC,SEP,Mondial,Monde,"Coupe du monde ISTAF 2025, Patna (podiums des 7 épreuves, deux bronzes par épreuve)",Médailles,1,1000,https://en.wikipedia.org/wiki/ISTAF_World_Cup
 KEN-WC,KEN,Mondial,Monde,19e championnats du monde (Milan 2024) – équipes hommes et femmes,Places,0.5,500,https://www.kendoaustralia.asn.au/content/?p=6988
 KEN-WCF,KEN,Mondial,Monde,19e championnats du monde (Milan 2024) – équipes femmes,Places,0.5,500,https://www.kendoaustralia.asn.au/content/?p=6988
 FAU-WC,FAU,Mondial,Monde,"Championnat du monde hommes 2023 (Mannheim, 8 premiers)",Places,0.5,500,https://www.the-sports.org/fistball-switzerland-results-identity-equ54319.html ; https://www.the-sports.org/fistball-chile-results-identity-equ54324.html ; https://www.the-sports.org/fistball-italy-results-identity-equ54329.html
-FAU-WCF,FAU,Mondial,Monde,"Championnat du monde femmes 2024 (Montecarlo, 11 équipes)",Places,0.5,500,https://ifa.sport/en/category/uncategorized/page/6
+FAU-WCF,FAU,Mondial,Monde,"Championnat du monde femmes 2024 (Montecarlo, 11 équipes)",Places,0.5,500,https://en.wikipedia.org/wiki/Fistball_World_Championships (podium) ; https://ifa.sport/en/category/uncategorized/page/6
 SIL-WC,SIL,Mondial,Monde,"Championnats du monde 2024, Abu Dhabi (seniors, 3 premières nations)",Médailles,1,1000,https://www.liputan6.com/bola/read/5847021/indonesia-torehkan-prestasi-gemilang-raih-gelar-juara-umum-kejuaraan-dunia-pencak-silat-di-abu-dhabi ; https://tdtt.gov.vn/news/id/88687/vietnam-pencak-silat-wins-18-gold-medals-5-silver-medals-5-bronze-medals-at-the-2024-world-championship
-RLGH-WC,RLGH,Mondial,Monde,Coupe du monde 2021 – hommes,Places,1,500,https://www.loverugbyleague.com/post/australia-win-rugby-league-world-cup-final-over-samoa-in-front-of-67502-at-old-trafford
+RLGH-WC,RLGH,Mondial,Monde,Coupe du monde 2026 – hommes,Places,1,500,https://en.wikipedia.org/wiki/2026_Men%27s_Rugby_League_World_Cup ; demi-finales : https://www.espn.com/nrl/story/_/id/50171231/2026-rugby-league-world-cup-fixtures-scores-table-squads
 RLGF-WC,RLGF,Mondial,Monde,Coupe du monde 2026 – femmes,Places,1,500,https://www.abc.net.au/news/2026-11-15/chapman-hat-trick-jillaroos-win-rugby-league-world-cup/107387698 ; demi-finales : https://www.espn.com/nrl/story/_/id/50171231/2026-rugby-league-world-cup-fixtures-scores-table-squads
 BANH-WC,BANH,Mondial,Monde,Championnat du monde 2026 – hommes,Places,1,500,https://en.wikipedia.org/wiki/2026_Bandy_World_Championship
-BANF-WC,BANF,Mondial,Monde,Championnat du monde 2026 – femmes,Places,1,500,https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2026_Women's_Bandy_World_Championship
+BANF-WC,BANF,Mondial,Monde,Championnat du monde 2026 – femmes,Places,1,500,https://en.wikipedia.org/wiki/2026_Women's_Bandy_World_Championship
 VOV-WC,VOV,Mondial,Monde,Championnats du monde 2025 (Bali),Médailles,1,1000,https://en.wikipedia.org/wiki/2025_Vovinam_World_Championships
 KHOH-WC,KHOH,Mondial,Monde,Coupe du monde 2025 – hommes (jusqu'aux quarts),Places,1,500,https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup ; demi-finales : https://kathmandupost.com/sports/2025/01/19/nepal-s-men-s-and-women-s-teams-reach-kho-kho-world-cup-finals
 KHOF-WC,KHOF,Mondial,Monde,Coupe du monde 2025 – femmes (jusqu'aux quarts),Places,1,500,https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup ; demi-finales : https://kathmandupost.com/sports/2025/01/19/nepal-s-men-s-and-women-s-teams-reach-kho-kho-world-cup-finals
@@ -238,13 +238,22 @@ PST-WC,PST,Mondial,Monde,Mondiaux de Montréal 2026,Médailles,0.5,150,https://e
 ESCA-WC,ESCA,Mondial,Monde,"Mondiaux de Séoul 2025 (bloc, difficulté, vitesse)",Médailles,0.5,500,https://en.wikipedia.org/wiki/2025_IFSC_Climbing_World_Championships
 VOI-WC,VOI,Mondial,Monde,"Championnats du monde de voile 2023, La Haye (dernière édition toutes séries olympiques)",Médailles,0.5,500,https://en.wikipedia.org/wiki/2023_Sailing_World_Championships
 SRF-WC,SRF,Mondial,Monde,"ISA World Surfing Games 2025, El Salvador (classement des nations, 8 premières)",Places,0.5,500,https://isasurf.org//pdfs/ISA_WSG_2025_final_results.pdf
-PMH-WC,PMH,Mondial,Monde,Mondiaux 2025 – hommes,Places,0.5,250,https://en.wikipedia.org/wiki/2025_World_Modern_Pentathlon_Championships
-PMF-WC,PMF,Mondial,Monde,Mondiaux 2025 – femmes,Places,0.5,250,https://en.wikipedia.org/wiki/2025_World_Modern_Pentathlon_Championships
-TRI-WC,TRI,Mondial,Monde,"Championnat du monde WTCS 2025 (classement final, 8 premiers hommes et 8 premières femmes)",Places,0.5,500,https://en.wikipedia.org/wiki/2025_World_Triathlon_Championship_Series
+PMH-WC,PMH,Mondial,Monde,Mondiaux 2026 – hommes,Places,0.5,250,https://en.wikipedia.org/wiki/2026_World_Modern_Pentathlon_Championships
+PMF-WC,PMF,Mondial,Monde,Mondiaux 2026 – femmes,Places,0.5,250,https://en.wikipedia.org/wiki/2026_World_Modern_Pentathlon_Championships
+TRI-WC,TRI,Mondial,Monde,"Championnat du monde WTCS 2026 (classement final, 8 premiers hommes et 8 premières femmes)",Places,0.5,500,https://en.wikipedia.org/wiki/2026_World_Triathlon_Championship_Series
 SKB-WC,SKB,Mondial,Monde,Mondiaux de São Paulo 2026 (street et park ; 3e du street hommes non publiée),Médailles,0.5,500,https://www.worldskate.org/skateboarding/news-skateboarding/3869-wst-sao-paulo-world-championships-finals-report.html ; https://www.nbcsports.com/olympics/news/tom-schaar-minna-stess-world-skateboarding-championships-2026-results
 EQU-WC,EQU,Mondial,Monde,Mondiaux FEI d'Aix-la-Chapelle 2026 (hors para-dressage ; pas de deux : or seul publié),Médailles,0.5,500,https://www.equishop.com/en/blogs/blog-equishop/mistrzostwa-swiata-aachen-2026-medale-i-polskie-wyniki ; https://en.wikipedia.org/wiki/2026_FEI_World_Championships
 SAU-WC,SAU,Mondial,Monde,"Championnats du monde 2024, Gold Coast (équipes nationales open, 9 premières nations)",Médailles,0.8,800,https://en.wikipedia.org/wiki/2024_Lifesaving_World_Championships
 DISC-WUC,DISC,Mondial,Monde,"Championnats du monde d'ultimate 2024 (open, femmes, mixte)",Médailles,0.8,800,https://en.wikipedia.org/wiki/2024_World_Ultimate_Championships
-FLAG-WC,FLAG,Mondial,Monde,"Championnats du monde IFAF 2024, Lahti (8 premiers hommes et 8 premières femmes)",Places,0.8,800,https://jenkkifutis.fi/a-historic-world-championship-tournament-concluded-with-celebrations-for-the-usa-teams/
+FLAG-WC,FLAG,Mondial,Monde,"Championnats du monde IFAF 2026, Düsseldorf (8 premiers hommes et 8 premières femmes)",Places,0.8,800,https://en.wikipedia.org/wiki/2026_IFAF_Men%27s_Flag_Football_World_Championship ; https://en.wikipedia.org/wiki/2026_IFAF_Women%27s_Flag_Football_World_Championship
 LAXF-WC,LAXF,Mondial,Monde,"Championnat du monde 2026, Tokyo – femmes (Haudenosaunee, 4e, non retenue comme nation)",Places,1,500,https://worldlacrosse.sport/nissin-foods-2026-world-lacrosse-womens-championship-concludes-after-ten-days-in-tokyo/
 DARH-WCUP,DARH,Mondial,Monde,"Coupe du monde PDC 2026 (nations, Francfort)",Places,0.5,250,https://www.sportinglife.com/darts/news/darts-results-luke-littler-and-luke-humphries-win-the-world-cup-of-darts-for-england/232665
+VBF-AS,VBF,Continental,Asie,Championnat d'Asie 2026,Places,0.06,12.63,https://en.wikipedia.org/wiki/2026_AVC_Women%27s_Volleyball_Continental_Championship
+VBM-AF,VBM,Continental,Afrique,Championnat d'Afrique 2026,Places,0.05,9.47,https://en.wikipedia.org/wiki/2026_Men%27s_African_Nations_Volleyball_Championship
+VBF-AF,VBF,Continental,Afrique,Championnat d'Afrique 2026,Places,0.05,9.47,https://en.wikipedia.org/wiki/2026_Women%27s_African_Nations_Volleyball_Championship
+FLOH-WC,FLOH,Mondial,Monde,"Championnat du monde 2026, Tampere – hommes (8 premiers)",Places,0.8,400,https://en.wikipedia.org/wiki/2026_Men%27s_World_Floorball_Championships
+FLOF-WC,FLOF,Mondial,Monde,Championnat du monde 2025 – femmes (8 premières),Places,0.8,400,https://en.wikipedia.org/wiki/2025_Women%27s_World_Floorball_Championships
+WSH-WC,WSH,Mondial,Monde,"Mondiaux de Brasília 2025 (taolu et sanda, hors une médaille neutre non attribuable)",Médailles,0.8,800,https://en.wikipedia.org/wiki/2025_World_Wushu_Championships
+XQ-AGH,XQ,Majeur,Monde,"Jeux asiatiques 2022, Hangzhou – individuel hommes (16 premiers)",Places,0.1,100,https://en.wikipedia.org/wiki/Xiangqi_at_the_2022_Asian_Games_%E2%80%93_Men%27s_individual
+XQ-AGF,XQ,Majeur,Monde,"Jeux asiatiques 2022, Hangzhou – individuel femmes (13 classées)",Places,0.1,100,https://en.wikipedia.org/wiki/Xiangqi_at_the_2022_Asian_Games_%E2%80%93_Women%27s_individual
+PEL-WC,PEL,Mondial,Monde,"Mondiaux 2026, Buenos Aires (20 épreuves, hors para-pelote, Euskadi non retenu comme nation)",Médailles,1,1000,https://en.wikipedia.org/wiki/2026_Basque_Pelota_World_Championships

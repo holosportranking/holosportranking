@@ -1,10 +1,10 @@
 {
  "name": "holosport-ranking",
  "title": "HoloSport Ranking – classement mondial multisport des nations",
- "version": "2026-11 (méthode v1.1)",
- "description": "Édition de novembre 2026. Tableaux complets du calcul HSR.",
+ "version": "2026-12 (méthode v1.1)",
+ "description": "Édition de décembre 2026. Tableaux complets du calcul HSR.",
  "homepage": "https://holosportranking.com/",
- "created": "2026-11-15",
+ "created": "2026-12-15",
  "licenses": [
   {
    "name": "CC-BY-NC-4.0",
@@ -78,7 +78,7 @@
      }
     ]
    },
-   "rows": 152
+   "rows": 158
   },
   {
    "name": "classement_sportif",
@@ -134,7 +134,7 @@
      }
     ]
    },
-   "rows": 152
+   "rows": 158
   },
   {
    "name": "femmes_hommes",
@@ -196,7 +196,7 @@
      }
     ]
    },
-   "rows": 152
+   "rows": 158
   },
   {
    "name": "efficience_economique",
@@ -258,7 +258,7 @@
      }
     ]
    },
-   "rows": 145
+   "rows": 150
   },
   {
    "name": "efficience_demographique",
@@ -320,7 +320,7 @@
      }
     ]
    },
-   "rows": 145
+   "rows": 150
   },
   {
    "name": "points_par_federation",
@@ -382,7 +382,7 @@
      }
     ]
    },
-   "rows": 1500
+   "rows": 1555
   },
   {
    "name": "federations",
@@ -572,7 +572,7 @@
      }
     ]
    },
-   "rows": 138
+   "rows": 139
   },
   {
    "name": "competitions",
@@ -640,7 +640,7 @@
      }
     ]
    },
-   "rows": 249
+   "rows": 258
   },
   {
    "name": "resultats",
@@ -708,7 +708,7 @@
      }
     ]
    },
-   "rows": 2428
+   "rows": 2557
   },
   {
    "name": "classements_mondiaux",
@@ -820,7 +820,7 @@
      }
     ]
    },
-   "rows": 152
+   "rows": 158
   },
   {
    "name": "sous_classements",
@@ -882,7 +882,7 @@
      }
     ]
    },
-   "rows": 550
+   "rows": 570
   },
   {
    "name": "equilibre_femmes_hommes",
@@ -1012,7 +1012,7 @@
      }
     ]
    },
-   "rows": 95
+   "rows": 96
   }
  ]
 }

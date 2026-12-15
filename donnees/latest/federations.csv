@@ -39,7 +39,7 @@ rank,acronym,name,sport,weight_pct,score_10,practice,audience,broadcast,olympic,
 38,ISA,International Surfing Association,Surf,0.9798,3.56,1.3,1.0,5.4,10.0,,,3 - Intermédiaire,Complète,Attribuée,A
 39,IFBB,International Fitness and Bodybuilding Federation,,0.9401,3.46,1.6,0.8,9.0,3.0,,,3 - Intermédiaire,Complète,Non attribuée,–
 40,World Climbing,World Climbing (ex-IFSC),Escalade,0.9323,3.44,1.6,1.0,4.5,10.0,,,3 - Intermédiaire,Complète,Attribuée,A
-41,IWUF,International Wushu Federation,Wushu,0.9205,3.41,1.6,0.8,7.6,5.0,,,3 - Intermédiaire,Complète,Attribuée,B
+41,IWUF,International Wushu Federation,Wushu,0.9205,3.41,1.6,0.8,7.6,5.0,,,3 - Intermédiaire,Complète,Attribuée,A
 42,CIPS,Confédération Internationale de la Pêche Sportive,,0.8894,3.33,4.0,0.5,5.4,3.0,,,3 - Intermédiaire,Complète,Non attribuée,–
 43,IFMA,International Federation of Muaythai Associations,Muay-thaï,0.8624,3.26,1.3,1.2,7.0,5.0,,,3 - Intermédiaire,Complète,Attribuée,B
 44,ILSF,International Life Saving Federation,Sauvetage sportif,0.8357,3.19,0.6,0.3,8.6,5.0,,,3 - Intermédiaire,Complète,Attribuée,A
@@ -91,14 +91,14 @@ rank,acronym,name,sport,weight_pct,score_10,practice,audience,broadcast,olympic,
 90,IAF,International Aikido Federation,,0.3528,1.76,0.6,0.3,4.1,3.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 90,UIM,Union Internationale Motonautique,,0.3528,1.76,0.3,0.5,3.1,5.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 92,WOF,World Obstacle (FISO),,0.3384,1.71,0.6,0.3,5.1,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
-93,WXF,World Xiangqi Federation,Xiangqi,0.3156,1.63,2.0,0.6,2.5,1.0,,,4 - Confidentiel,Allégée,Attribuée,C
+93,WXF,World Xiangqi Federation,Xiangqi,0.3156,1.63,2.0,0.6,2.5,1.0,,,4 - Confidentiel,Allégée,Attribuée,B
 94,IPF (pickleball),International Pickleball Federation,,0.31,1.61,1.6,0.6,3.0,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 95,IFI,International Federation Icestocksport,,0.3017,1.58,0.3,0.2,2.7,5.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 96,ISTF,International Soft Tennis Federation,,0.2962,1.56,0.8,0.4,2.9,3.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 97,IYSF,International Yoga Sports Federation,,0.2907,1.54,1.6,0.3,3.0,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 98,ITSF,International Table Soccer Federation,,0.2825,1.51,1.6,0.3,2.9,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 99,WCA,World Cube Association,,0.2798,1.5,0.2,0.3,4.8,1.0,0.29,,4 - Confidentiel,Allégée,Non attribuée,–
-100,ISTAF,International Sepaktakraw Federation,Sepak takraw,0.2691,1.46,0.6,0.6,2.6,3.0,,,4 - Confidentiel,Allégée,Attribuée,C
+100,ISTAF,International Sepaktakraw Federation,Sepak takraw,0.2691,1.46,0.6,0.6,2.6,3.0,,,4 - Confidentiel,Allégée,Attribuée,B
 100,WMF,World Minigolfsport Federation,,0.2691,1.46,0.6,0.2,3.0,3.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 102,FIK,International Kendo Federation,Kendo,0.2664,1.45,0.5,0.3,3.0,3.0,,,4 - Confidentiel,Allégée,Attribuée,B
 102,IJRU,International Jump Rope Union,,0.2664,1.45,1.0,0.3,3.5,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
@@ -107,7 +107,7 @@ rank,acronym,name,sport,weight_pct,score_10,practice,audience,broadcast,olympic,
 106,FISav,Fédération Internationale de Savate,,0.2428,1.36,0.3,0.2,3.0,3.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 106,IPSF (silat),International Pencak Silat Federation (PERSILAT),Pencak silat,0.2428,1.36,0.8,0.5,3.2,1.0,,,4 - Confidentiel,Allégée,Attribuée,C
 108,IRL,International Rugby League,Rugby à XIII,0.2376,1.34,0.6,1.2,2.7,1.0,,,4 - Confidentiel,Allégée,Attribuée,B
-109,FIPV,Fédération Internationale de Pelote Basque,,0.235,1.33,0.3,0.3,1.6,5.0,,,4 - Confidentiel,Allégée,Non attribuée,–
+109,FIPV,Fédération Internationale de Pelote Basque,Pelote basque,0.235,1.33,0.3,0.3,1.6,5.0,,,4 - Confidentiel,Allégée,Attribuée,B
 110,FIB,Federation of International Bandy,Bandy,0.2173,1.26,0.3,0.3,1.3,5.0,,,4 - Confidentiel,Allégée,Attribuée,B
 111,WFPF,World Freerunning Parkour Federation,,0.2049,1.21,0.6,0.4,3.0,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–
 112,IFKO,International Federation of Kitesports Organisations,,0.2,1.19,0.6,0.3,3.0,1.0,,,4 - Confidentiel,Allégée,Non attribuée,–

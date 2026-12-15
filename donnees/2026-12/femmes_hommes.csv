@@ -1,0 +1,159 @@
+nation,nation_en,iso2,women_score,women_rank,men_score,men_rank,women_share_pct
+Chine,China,CN,3517.3,1,2469.7,4,58.7
+États-Unis,United States,US,3076.2,2,2959,1,51
+Japon,Japan,JP,2206.5,3,2033.8,6,52
+France,France,FR,2027.8,4,2836.5,2,41.7
+Allemagne,Germany,DE,1796.6,5,1959.4,7,47.8
+Royaume-Uni,United Kingdom,GB,1652.3,6,2793.3,3,37.2
+Italie,Italy,IT,1572.7,7,2040.6,5,43.5
+Australie,Australia,AU,1535.1,8,1566.6,8,49.5
+Pays-Bas,Netherlands,NL,1509,9,895.2,11,62.8
+Corée du Sud,South Korea,KR,1475,10,1024.5,10,59
+Canada,Canada,CA,1073.3,11,838.6,12,56.1
+Espagne,Spain,ES,1050.5,12,1457.5,9,41.9
+Brésil,Brazil,BR,901,13,804.9,13,52.8
+Russie,Russia,RU,702.3,14,683.1,16,50.7
+Pologne,Poland,PL,697.4,15,316.7,36,68.8
+Suisse,Switzerland,CH,677.1,16,572.8,23,54.2
+Hongrie,Hungary,HU,671.1,17,552.4,26,54.9
+Nouvelle-Zélande,New Zealand,NZ,652.5,18,644.8,18,50.3
+Inde,India,IN,609.3,19,753.9,14,44.7
+Ukraine,Ukraine,UA,602.7,20,530.5,27,53.2
+Suède,Sweden,SE,565.5,21,736.2,15,43.4
+Turquie,Turkey (Türkiye),TR,504.3,22,266,42,65.5
+Belgique,Belgium,BE,503.9,23,594.9,20,45.9
+Tchéquie,Czech Republic (Czechia),CZ,490.8,24,557.9,25,46.8
+Thaïlande,Thailand,TH,489.9,25,442,30,52.6
+Norvège,Norway,NO,479.4,26,584.2,21,45.1
+Kazakhstan,Kazakhstan,KZ,463.9,27,312.8,37,59.7
+Taipei chinois,Taiwan,,447.2,28,571,24,43.9
+Mexique,Mexico,MX,389.8,29,307.8,39,55.9
+Argentine,Argentina,AR,351.8,30,523,28,40.2
+Égypte,Egypt,EG,341.6,31,474.4,29,41.9
+Danemark,Denmark,DK,314.8,32,653.3,17,32.5
+Autriche,Austria,AT,308.4,33,309.1,38,49.9
+Slovénie,Slovenia,SI,284,34,376.6,32,43
+Afrique du Sud,South Africa,ZA,265.4,35,384.6,31,40.8
+Indonésie,Indonesia,ID,260,36,296.1,40,46.8
+Roumanie,Romania,RO,252.9,37,96.3,68,72.4
+Portugal,Portugal,PT,238.6,38,317.1,35,42.9
+Israël,Israel,IL,228,39,207.7,49,52.3
+Colombie,Colombia,CO,227,40,201.4,51,53
+Iran,Iran,IR,222.1,41,573.8,22,27.9
+Viêt Nam,Vietnam,VN,194.1,42,183.8,54,51.4
+Finlande,Finland,FI,174.7,43,230.8,45,43.1
+Serbie,Serbia,RS,170.9,44,329.4,34,34.2
+Porto Rico,Puerto Rico,PR,168.2,45,106,65,61.3
+Corée du Nord,North Korea,KP,167.9,46,116.8,60,59
+Hong Kong,Hong Kong,HK,163.4,47,145.5,57,52.9
+Irlande,Ireland,IE,160,48,230.4,46,41
+Malaisie,Malaysia,MY,159,49,194.8,52,44.9
+Ouzbékistan,Uzbekistan,UZ,158.8,50,626.4,19,20.2
+Philippines,Philippines,PH,134,51,67.6,74,66.5
+Lettonie,Latvia,LV,129.5,52,204.8,50,38.7
+Kenya,Kenya,KE,129,53,63.6,77,67
+Algérie,Algeria,DZ,125.1,54,59.8,78,67.7
+Croatie,Croatia,HR,122,55,186.2,53,39.6
+Biélorussie,Belarus,BY,107.4,56,100.4,66,51.7
+Tunisie,Tunisia,TN,103.9,57,222.7,47,31.8
+Slovaquie,Slovakia,SK,96.6,58,112.3,61,46.2
+Bulgarie,Bulgaria,BG,90.9,59,238.3,44,27.6
+Lituanie,Lithuania,LT,88.9,60,96.8,67,47.9
+Grèce,Greece,GR,88.4,61,219.3,48,28.7
+Pérou,Peru,PE,81.5,62,108.2,63,43
+Moldavie,Moldova,MD,80.4,63,95.4,69,45.7
+Nigeria,Nigeria,NG,79.4,64,39.9,90,66.6
+Bangladesh,Bangladesh,BD,77.9,65,34.7,96,69.2
+Singapour,Singapore,SG,77.2,66,111.1,62,41
+Indes occidentales,Indes occidentales,,74.9,67,50,83,60
+République dominicaine,Dominican Republic,DO,67.2,68,82.3,71,44.9
+Sri Lanka,Sri Lanka,LK,65,69,58.3,79,52.7
+Cuba,Cuba,CU,64.1,70,148.2,56,30.2
+Mongolie,Mongolia,MN,62.4,71,38,92,62.2
+Jamaïque,Jamaica,JM,54.2,72,155.2,55,25.9
+Équateur,Ecuador,EC,53.1,73,43.1,87,55.2
+Venezuela,Venezuela,VE,48.3,74,138.1,58,25.9
+Pakistan,Pakistan,PK,46.5,75,69.1,73,40.2
+Monténégro,Montenegro,ME,45.2,76,21.7,106,67.6
+Kirghizistan,Kyrgyzstan,KG,44.9,77,66.3,76,40.4
+Éthiopie,Ethiopia,ET,44.2,78,52.8,81,45.6
+Ouganda,Uganda,UG,43.7,79,27.6,100,61.3
+Chili,Chile,CL,41.3,80,67.5,75,38
+Azerbaïdjan,Azerbaijan,AZ,40.8,81,367.2,33,10
+Fidji,Fiji,FJ,40.4,82,75.5,72,34.9
+Émirats arabes unis,United Arab Emirates,AE,40.3,83,38.6,91,51.1
+Panama,Panama,PA,37.9,84,49.4,84,43.4
+Bénin,Benin,BJ,37.9,85,37.9,93,50
+Kosovo,Kosovo,XK,37.2,86,12.8,119,74.4
+Népal,Nepal,NP,37.1,87,24.6,104,60.1
+Macao,Macao,MO,35.6,88,21.1,107,62.8
+Maroc,Morocco,MA,33.9,89,128.9,59,20.8
+Géorgie,Georgia,GE,33.2,90,268.1,41,11
+Turkménistan,Turkmenistan,TM,32.2,91,32.2,97,50
+Guatemala,Guatemala,GT,31,92,25.7,101,54.7
+Jordanie,Jordan,JO,31,93,90.7,70,25.5
+Samoa,Samoa,WS,29.8,94,31.2,99,48.9
+Cambodge,Cambodia,KH,25.4,95,25.4,102,50
+Arabie saoudite,Saudi Arabia,SA,24.7,96,25,103,49.7
+Bahreïn,Bahrain,BH,23.8,97,44.3,86,34.9
+Cameroun,Cameroon,CM,23.6,98,14.5,117,61.9
+Mali,Mali,ML,23.1,99,6.8,130,77.3
+Malawi,Malawi,MW,22.7,100,17,112,57.2
+Birmanie,Myanmar,MM,20.3,101,20.3,108,50
+Islande,Iceland,IS,19.3,102,0.6,150,97
+Arménie,Armenia,AM,18.4,103,245.4,43,7
+Sénégal,Senegal,SN,17.8,104,49.3,85,26.5
+Tonga,Tonga,TO,17,105,42.1,89,28.8
+Trinité-et-Tobago,Trinidad and Tobago,TT,16.4,106,16.4,114,50
+Sainte-Lucie,Saint Lucia,LC,15.2,107,0,153,100
+Zimbabwe,Zimbabwe,ZW,14.9,108,42.2,88,26.1
+Uruguay,Uruguay,UY,14.3,109,35.2,95,28.9
+Luxembourg,Luxembourg,LU,12,110,12,122,50
+Samoa américaines,American Samoa,AS,11.8,111,11.8,123,50
+Salvador,El Salvador,SV,11.1,112,11.5,124,49.1
+Estonie,Estonia,EE,10.8,113,22.7,105,32.2
+Dominique,Dominica,DM,10.8,114,0,154,100
+Liban,Lebanon,LB,9.3,115,14.3,118,39.4
+Barbade,Barbados,BB,9.3,116,9.3,125,50
+Bosnie-Herzégovine,Bosnia and Herzegovina,BA,8.4,117,6.7,131,55.6
+Irak,Iraq,IQ,8.2,118,8.2,127,50
+Koweït,Kuwait,KW,8.2,119,8.2,128,50
+Papouasie-Nouvelle-Guinée,Papua New Guinea,PG,8.1,120,0,158,100
+Côte d'Ivoire,Côte d'Ivoire,CI,7.3,121,51.3,82,12.5
+Mozambique,Mozambique,MZ,6.9,122,0,152,100
+Ghana,Ghana,GH,6.5,123,4,137,61.9
+Îles Vierges,U.S. Virgin Islands,VI,6.4,124,6.2,132,50.8
+Soudan du Sud,South Sudan,SS,6.3,125,12.3,121,33.9
+Namibie,Namibia,NA,6.1,126,8.6,126,41.5
+Brunei,Brunei,BN,4.5,127,4.5,134,50
+Tanzanie,Tanzania,TZ,3.5,128,2.8,139,55.6
+Rwanda,Rwanda,RW,3,129,2.2,143,57.7
+Bahamas,Bahamas,BS,2.5,130,2.6,141,49
+Burkina Faso,Burkina Faso,BF,2.2,131,2.2,142,50
+Yémen,Yemen,YE,2,132,2,145,50
+Saint-Vincent-et-les-Grenadines,Saint Vincent and the Grenadines,VC,1.8,133,1.8,146,50
+Paraguay,Paraguay,PY,1.6,134,15.5,115,9.4
+Îles Vierges britanniques,British Virgin Islands,VG,1.5,135,1.5,147,50
+Monaco,Monaco,MC,1.4,136,106.6,64,1.3
+Lesotho,Lesotho,LS,0.7,137,0.7,148,50
+Chypre,Cyprus,CY,0.7,138,17.9,110,3.8
+Libéria,Liberia,LR,0.7,139,0.7,149,50
+Haïti,Haiti,HT,0.6,140,0,155,100
+Érythrée,Eritrea,ER,0.4,141,0.4,151,50
+Costa Rica,Costa Rica,CR,0.1,142,0,156,100
+Bermudes,Bermuda,BM,0.1,143,0,157,100
+Angola,Angola,AO,0,144,17.8,111,0
+Cap-Vert,Cabo Verde,CV,0,145,12.6,120,0
+Honduras,Honduras,HN,0,146,3.6,138,0
+Qatar,Qatar,QA,0,147,52.9,80,0
+Vanuatu,Vanuatu,VU,0,148,2.6,140,0
+Tahiti,French Polynesia,PF,0,149,4.4,135,0
+Botswana,Botswana,BW,0,150,35.3,94,0
+Grenade,Grenada,GD,0,151,16.7,113,0
+Zambie,Zambia,ZM,0,152,5.1,133,0
+Tadjikistan,Tajikistan,TJ,0,153,31.4,98,0
+Albanie,Albania,AL,0,154,14.6,116,0
+RD Congo,Democratic Republic of the Congo,CD,0,155,2.2,144,0
+Oman,Oman,OM,0,156,4.1,136,0
+Afghanistan,Afghanistan,AF,0,157,19.5,109,0
+Nicaragua,Nicaragua,NI,0,158,7.8,129,0

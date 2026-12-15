@@ -193,10 +193,14 @@ FBF-NA,États-Unis,United States,1,1,,,,2.32
 FBF-NA,Brésil,Brazil,2,2,,,,1.67
 FBF-NA,Canada,Canada,3,4,,,,1.16
 FBF-NA,Mexique,Mexico,3,4,,,,1.16
-FBF-AF,Nigeria,Nigeria,1,1,,,,3.48
-FBF-AF,Maroc,Morocco,2,2,,,,2.51
-FBF-AF,Ghana,Ghana,3,3,,,,1.95
-FBF-AF,Afrique du Sud,South Africa,4,4,,,,1.53
+FBF-AF,Cameroun,Cameroon,1,1,,,,2.37
+FBF-AF,Malawi,Malawi,2,2,,,,1.71
+FBF-AF,Algérie,Algeria,3,3,,,,1.33
+FBF-AF,Maroc,Morocco,4,4,,,,1.04
+FBF-AF,Afrique du Sud,South Africa,5,8,,,,0.76
+FBF-AF,Nigeria,Nigeria,5,8,,,,0.76
+FBF-AF,Côte d'Ivoire,Côte d'Ivoire,5,8,,,,0.76
+FBF-AF,Ghana,Ghana,5,8,,,,0.76
 FBF-AS,Japon,Japan,1,1,,,,4.64
 FBF-AS,Australie,Australia,2,2,,,,3.34
 FBF-AS,Chine,China,3,4,,,,2.32
@@ -221,25 +225,25 @@ VBM-JO,Japon,Japan,5,8,,,,5.6
 VBM-JO,Allemagne,Germany,5,8,,,,5.6
 VBM-JO,Brésil,Brazil,5,8,,,,5.6
 VBM-JO,Slovénie,Slovenia,5,8,,,,5.6
-VBM-EU,Pologne,Poland,1,1,,,,9.65
-VBM-EU,France,France,2,2,,,,6.95
-VBM-EU,Finlande,Finland,3,3,,,,5.4
-VBM-EU,Slovénie,Slovenia,4,4,,,,4.25
-VBM-SA,Brésil,Brazil,1,1,,,,4.93
-VBM-SA,Argentine,Argentina,2,2,,,,3.55
-VBM-SA,Chili,Chile,3,3,,,,2.76
-VBM-NA,États-Unis,United States,1,1,,,,2.76
-VBM-NA,Canada,Canada,2,2,,,,1.99
-VBM-NA,Cuba,Cuba,3,3,,,,1.54
-VBM-NA,République dominicaine,Dominican Republic,4,4,,,,1.21
-VBM-AS,Japon,Japan,1,1,,,,3.75
-VBM-AS,Iran,Iran,2,2,,,,2.7
-VBM-AS,Corée du Sud,South Korea,3,3,,,,2.1
-VBM-AS,Australie,Australia,4,4,,,,1.65
-VBM-AS,Thaïlande,Thailand,5,5,,,,1.2
-VBM-AS,Chine,China,6,6,,,,1.2
-VBM-AS,Taipei chinois,Taiwan,7,7,,,,1.2
-VBM-AS,Inde,India,8,8,,,,1.2
+VBM-EU,Pologne,Poland,1,1,,,,8.13
+VBM-EU,France,France,2,2,,,,5.85
+VBM-EU,Finlande,Finland,3,3,,,,4.55
+VBM-EU,Slovénie,Slovenia,4,4,,,,3.58
+VBM-SA,Brésil,Brazil,1,1,,,,4.16
+VBM-SA,Argentine,Argentina,2,2,,,,2.99
+VBM-SA,Chili,Chile,3,3,,,,2.33
+VBM-NA,États-Unis,United States,1,1,,,,2.32
+VBM-NA,Canada,Canada,2,2,,,,1.67
+VBM-NA,Cuba,Cuba,3,3,,,,1.3
+VBM-NA,République dominicaine,Dominican Republic,4,4,,,,1.02
+VBM-AS,Japon,Japan,1,1,,,,3.16
+VBM-AS,Iran,Iran,2,2,,,,2.27
+VBM-AS,Corée du Sud,South Korea,3,3,,,,1.77
+VBM-AS,Australie,Australia,4,4,,,,1.39
+VBM-AS,Thaïlande,Thailand,5,5,,,,1.01
+VBM-AS,Chine,China,6,6,,,,1.01
+VBM-AS,Taipei chinois,Taiwan,7,7,,,,1.01
+VBM-AS,Inde,India,8,8,,,,1.01
 BVM-WC,Suède,Sweden,1,1,,,,21.93
 BVM-WC,Suède,Sweden,2,2,,,,15.79
 BVM-WC,France,France,3,3,,,,12.28
@@ -263,22 +267,22 @@ VBF-JO,Chine,China,5,8,,,,5.6
 VBF-JO,Serbie,Serbia,5,8,,,,5.6
 VBF-JO,Pologne,Poland,5,8,,,,5.6
 VBF-JO,République dominicaine,Dominican Republic,5,8,,,,5.6
-VBF-EU,Turquie,Turkey (Türkiye),1,1,,,,8.75
-VBF-EU,Italie,Italy,2,2,,,,6.3
-VBF-EU,Serbie,Serbia,3,3,,,,4.9
-VBF-EU,Pologne,Poland,4,4,,,,3.85
-VBF-EU,Pays-Bas,Netherlands,5,5,,,,2.8
-VBF-EU,Grèce,Greece,6,6,,,,2.8
-VBF-EU,Suède,Sweden,7,7,,,,2.8
-VBF-EU,Allemagne,Germany,8,8,,,,2.8
-VBF-SA,Brésil,Brazil,1,1,,,,5.51
-VBF-SA,Argentine,Argentina,2,2,,,,3.97
-VBF-SA,Colombie,Colombia,3,3,,,,3.09
-VBF-SA,Chili,Chile,4,4,,,,2.43
-VBF-NA,Canada,Canada,1,1,,,,3.68
-VBF-NA,États-Unis,United States,2,2,,,,2.65
-VBF-NA,Cuba,Cuba,3,3,,,,2.06
-VBF-NA,République dominicaine,Dominican Republic,4,4,,,,1.62
+VBF-EU,Turquie,Turkey (Türkiye),1,1,,,,5.53
+VBF-EU,Italie,Italy,2,2,,,,3.98
+VBF-EU,Serbie,Serbia,3,3,,,,3.09
+VBF-EU,Pologne,Poland,4,4,,,,2.43
+VBF-EU,Pays-Bas,Netherlands,5,5,,,,1.77
+VBF-EU,Grèce,Greece,6,6,,,,1.77
+VBF-EU,Suède,Sweden,7,7,,,,1.77
+VBF-EU,Allemagne,Germany,8,8,,,,1.77
+VBF-SA,Brésil,Brazil,1,1,,,,3.48
+VBF-SA,Argentine,Argentina,2,2,,,,2.51
+VBF-SA,Colombie,Colombia,3,3,,,,1.95
+VBF-SA,Venezuela,Venezuela,4,4,,,,1.53
+VBF-NA,Canada,Canada,1,1,,,,2.32
+VBF-NA,États-Unis,United States,2,2,,,,1.67
+VBF-NA,Cuba,Cuba,3,3,,,,1.3
+VBF-NA,République dominicaine,Dominican Republic,4,4,,,,1.02
 BVF-WC,Lettonie,Latvia,1,1,,,,21.93
 BVF-WC,États-Unis,United States,2,2,,,,15.79
 BVF-WC,Brésil,Brazil,3,3,,,,12.28
@@ -537,10 +541,14 @@ TNMX-JO,Tchéquie,Czech Republic (Czechia),1,1,,,,36.76
 TNMX-JO,Chine,China,2,2,,,,26.47
 TNMX-JO,Canada,Canada,3,3,,,,20.59
 TNMX-JO,Pays-Bas,Netherlands,4,4,,,,16.18
-TNEH-WC,Italie,Italy,1,1,,,,33.09
-TNEH-WC,Espagne,Spain,2,2,,,,23.82
-TNEH-WC,Allemagne,Germany,3,4,,,,16.54
-TNEH-WC,Belgique,Belgium,3,4,,,,16.54
+TNEH-WC,Italie,Italy,1,1,,,,22.5
+TNEH-WC,Espagne,Spain,2,2,,,,16.2
+TNEH-WC,Tchéquie,Czech Republic (Czechia),3,4,,,,11.25
+TNEH-WC,Royaume-Uni,United Kingdom,3,4,,,,11.25
+TNEH-WC,Corée du Sud,South Korea,5,8,,,,7.2
+TNEH-WC,Canada,Canada,5,8,,,,7.2
+TNEH-WC,Allemagne,Germany,5,8,,,,7.2
+TNEH-WC,Autriche,Austria,5,8,,,,7.2
 TNEF-WC,Tchéquie,Czech Republic (Czechia),1,1,,,,22.5
 TNEF-WC,Ukraine,Ukraine,2,2,,,,16.2
 TNEF-WC,Italie,Italy,3,4,,,,11.25
@@ -905,10 +913,10 @@ CKF-ODI,Sri Lanka,Sri Lanka,5,5,,,,10
 CKF-ODI,Nouvelle-Zélande,New Zealand,6,6,,,,10
 CKF-ODI,Bangladesh,Bangladesh,7,7,,,,10
 CKF-ODI,Pakistan,Pakistan,8,8,,,,10
-CKF-T20,Nouvelle-Zélande,New Zealand,1,1,,,,45.96
-CKF-T20,Afrique du Sud,South Africa,2,2,,,,33.09
+CKF-T20,Australie,Australia,1,1,,,,45.96
+CKF-T20,Royaume-Uni,United Kingdom,2,2,,,,33.09
 CKF-T20,Indes occidentales,Indes occidentales,3,4,,,,22.98
-CKF-T20,Australie,Australia,3,4,,,,22.98
+CKF-T20,Afrique du Sud,South Africa,3,4,,,,22.98
 TKD-JO,Corée du Sud,South Korea,,,2,0,1,56.34
 TKD-JO,Iran,Iran,,,1,2,1,66.02
 TKD-JO,Ouzbékistan,Uzbekistan,,,1,1,0,37.85
@@ -1258,39 +1266,33 @@ LUT-JO,Grèce,Greece,,,0,0,1,5.48
 LUT-JO,Inde,India,,,0,0,1,5.48
 LUT-JO,Norvège,Norway,,,0,0,1,5.48
 LUT-JO,Porto Rico,Puerto Rico,,,0,0,1,5.48
-LUT-WC,Japon,Japan,,,7,3,3,63.62
+LUT-WC,États-Unis,United States,,,7,2,6,69.25
 LUT-WC,Iran,Iran,,,6,4,5,68.54
-LUT-WC,États-Unis,United States,,,4,1,3,37.56
-LUT-WC,Corée du Nord,North Korea,,,3,2,2,32.63
-LUT-WC,Russie,Russia,,,1,4,8,49.06
-LUT-WC,Azerbaïdjan,Azerbaijan,,,1,2,5,30.75
-LUT-WC,Ouzbékistan,Uzbekistan,,,1,1,3,19.95
-LUT-WC,Équateur,Ecuador,,,1,1,0,10.09
-LUT-WC,Géorgie,Georgia,,,1,1,0,10.09
-LUT-WC,Ukraine,Ukraine,,,1,1,0,10.09
-LUT-WC,Arménie,Armenia,,,1,0,3,15.73
-LUT-WC,Kazakhstan,Kazakhstan,,,1,0,2,12.44
-LUT-WC,Grèce,Greece,,,1,0,0,5.87
-LUT-WC,Serbie,Serbia,,,1,0,0,5.87
+LUT-WC,Russie,Russia,,,4,3,7,59.15
+LUT-WC,Japon,Japan,,,3,3,4,43.43
+LUT-WC,Chine,China,,,3,0,3,27.46
+LUT-WC,Azerbaïdjan,Azerbaijan,,,2,2,2,26.76
+LUT-WC,Inde,India,,,1,2,1,17.61
+LUT-WC,Arménie,Armenia,,,1,1,1,13.38
+LUT-WC,Ukraine,Ukraine,,,1,1,1,13.38
+LUT-WC,Biélorussie,Belarus,,,1,0,4,19.01
+LUT-WC,Bulgarie,Bulgaria,,,1,0,2,12.44
 LUT-WC,Kirghizistan,Kyrgyzstan,,,0,2,3,18.31
-LUT-WC,Chine,China,,,0,1,4,17.37
-LUT-WC,Mongolie,Mongolia,,,0,1,3,14.08
-LUT-WC,Turquie,Turkey (Türkiye),,,0,1,2,10.8
-LUT-WC,Hongrie,Hungary,,,0,1,1,7.51
-LUT-WC,Albanie,Albania,,,0,1,0,4.23
-LUT-WC,Bulgarie,Bulgaria,,,0,1,0,4.23
-LUT-WC,France,France,,,0,1,0,4.23
-LUT-WC,Corée du Sud,South Korea,,,0,1,0,4.23
-LUT-WC,Bahreïn,Bahrain,,,0,0,3,9.86
-LUT-WC,Moldavie,Moldova,,,0,0,2,6.57
-LUT-WC,Canada,Canada,,,0,0,1,3.29
-LUT-WC,Croatie,Croatia,,,0,0,1,3.29
+LUT-WC,Moldavie,Moldova,,,0,2,1,11.74
+LUT-WC,Hongrie,Hungary,,,0,2,0,8.45
+LUT-WC,Kazakhstan,Kazakhstan,,,0,1,4,17.37
+LUT-WC,Ouzbékistan,Uzbekistan,,,0,1,2,10.8
+LUT-WC,Mexique,Mexico,,,0,1,0,4.23
+LUT-WC,Équateur,Ecuador,,,0,1,0,4.23
+LUT-WC,Pologne,Poland,,,0,1,0,4.23
+LUT-WC,Turquie,Turkey (Türkiye),,,0,1,0,4.23
+LUT-WC,Géorgie,Georgia,,,0,0,5,16.43
+LUT-WC,Mongolie,Mongolia,,,0,0,3,9.86
+LUT-WC,Corée du Nord,North Korea,,,0,0,2,6.57
+LUT-WC,Tchéquie,Czech Republic (Czechia),,,0,0,1,3.29
 LUT-WC,Cuba,Cuba,,,0,0,1,3.29
-LUT-WC,Finlande,Finland,,,0,0,1,3.29
-LUT-WC,Inde,India,,,0,0,1,3.29
-LUT-WC,Pologne,Poland,,,0,0,1,3.29
 LUT-WC,Roumanie,Romania,,,0,0,1,3.29
-LUT-WC,Slovaquie,Slovakia,,,0,0,1,3.29
+LUT-WC,Suède,Sweden,,,0,0,1,3.29
 HAL-JO,Chine,China,,,5,0,0,109.65
 HAL-JO,Bulgarie,Bulgaria,,,1,0,1,34.21
 HAL-JO,États-Unis,United States,,,1,0,1,34.21
@@ -1311,34 +1313,31 @@ HAL-JO,Équateur,Ecuador,,,0,0,2,24.56
 HAL-JO,Royaume-Uni,United Kingdom,,,0,0,1,12.28
 HAL-JO,Italie,Italy,,,0,0,1,12.28
 HAL-JO,Taipei chinois,Taiwan,,,0,0,1,12.28
-HAL-WC,Corée du Nord,North Korea,,,17,5,1,96.67
-HAL-WC,Thaïlande,Thailand,,,3,2,3,27.96
-HAL-WC,Chine,China,,,3,1,4,27.23
-HAL-WC,Arménie,Armenia,,,3,1,1,19.55
-HAL-WC,États-Unis,United States,,,3,0,6,29.06
-HAL-WC,Corée du Sud,South Korea,,,3,0,3,21.38
-HAL-WC,Ouzbékistan,Uzbekistan,,,3,0,2,18.82
-HAL-WC,Colombie,Colombia,,,2,5,5,38.38
-HAL-WC,Indonésie,Indonesia,,,2,1,2,17.54
-HAL-WC,Turquie,Turkey (Türkiye),,,2,1,2,17.54
-HAL-WC,Bulgarie,Bulgaria,,,2,1,0,12.43
-HAL-WC,Norvège,Norway,,,2,1,0,12.43
-HAL-WC,Iran,Iran,,,1,4,1,20.29
-HAL-WC,Roumanie,Romania,,,1,3,0,14.44
-HAL-WC,République dominicaine,Dominican Republic,,,1,2,0,11.15
-HAL-WC,Bahreïn,Bahrain,,,0,4,2,18.27
-HAL-WC,Égypte,Egypt,,,0,4,2,18.27
-HAL-WC,Cuba,Cuba,,,0,3,0,9.87
-HAL-WC,Nigeria,Nigeria,,,0,3,0,9.87
-HAL-WC,Canada,Canada,,,0,2,1,9.14
-HAL-WC,Inde,India,,,0,2,1,9.14
-HAL-WC,Japon,Japan,,,0,2,1,9.14
-HAL-WC,Chili,Chile,,,0,1,0,3.29
-HAL-WC,Taipei chinois,Taiwan,,,0,0,4,10.23
-HAL-WC,Moldavie,Moldova,,,0,0,3,7.68
-HAL-WC,Australie,Australia,,,0,0,2,5.12
-HAL-WC,France,France,,,0,0,1,2.56
-HAL-WC,Philippines,Philippines,,,0,0,1,2.56
+HAL-WC,Corée du Nord,North Korea,,,20,8,6,133.04
+HAL-WC,Chine,China,,,17,10,6,125.91
+HAL-WC,Bulgarie,Bulgaria,,,3,0,0,13.71
+HAL-WC,Ouzbékistan,Uzbekistan,,,3,0,0,13.71
+HAL-WC,Irak,Iraq,,,2,1,0,12.43
+HAL-WC,Iran,Iran,,,1,3,4,24.67
+HAL-WC,Colombie,Colombia,,,1,2,4,21.38
+HAL-WC,Égypte,Egypt,,,1,2,3,18.82
+HAL-WC,États-Unis,United States,,,0,3,3,17.54
+HAL-WC,Corée du Sud,South Korea,,,0,3,2,14.99
+HAL-WC,Turquie,Turkey (Türkiye),,,0,3,1,12.43
+HAL-WC,Bahreïn,Bahrain,,,0,3,0,9.87
+HAL-WC,Kazakhstan,Kazakhstan,,,0,3,0,9.87
+HAL-WC,Taipei chinois,Taiwan,,,0,2,4,16.81
+HAL-WC,Indonésie,Indonesia,,,0,2,0,6.58
+HAL-WC,Arménie,Armenia,,,0,1,3,10.96
+HAL-WC,Ukraine,Ukraine,,,0,1,1,5.85
+HAL-WC,Roumanie,Romania,,,0,1,0,3.29
+HAL-WC,République dominicaine,Dominican Republic,,,0,0,2,5.12
+HAL-WC,Philippines,Philippines,,,0,0,2,5.12
+HAL-WC,Thaïlande,Thailand,,,0,0,2,5.12
+HAL-WC,Turkménistan,Turkmenistan,,,0,0,2,5.12
+HAL-WC,Moldavie,Moldova,,,0,0,1,2.56
+HAL-WC,Russie,Russia,,,0,0,1,2.56
+HAL-WC,Venezuela,Venezuela,,,0,0,1,2.56
 BOX-JO,Ouzbékistan,Uzbekistan,,,5,0,0,68.76
 BOX-JO,Chine,China,,,3,2,0,61.06
 BOX-JO,Taipei chinois,Taiwan,,,1,0,2,29.15
@@ -1525,29 +1524,38 @@ TIR-JO,Taipei chinois,Taiwan,,,0,0,1,8.19
 TIR-JO,Croatie,Croatia,,,0,0,1,8.19
 TIR-JO,Hongrie,Hungary,,,0,0,1,8.19
 TIR-JO,Kazakhstan,Kazakhstan,,,0,0,1,8.19
-TIR-WC,Chine,China,,,12,7,2,103.61
-TIR-WC,Corée du Sud,South Korea,,,7,3,4,65.04
-TIR-WC,Inde,India,,,3,6,4,54.54
-TIR-WC,Suisse,Switzerland,,,3,5,4,50.43
-TIR-WC,Norvège,Norway,,,3,4,3,43.13
-TIR-WC,France,France,,,3,0,3,26.7
-TIR-WC,Allemagne,Germany,,,2,2,1,22.82
-TIR-WC,Autriche,Austria,,,2,1,2,21.91
-TIR-WC,Tchéquie,Czech Republic (Czechia),,,2,1,0,15.52
-TIR-WC,Ukraine,Ukraine,,,1,1,3,19.4
-TIR-WC,Pologne,Poland,,,1,0,2,12.09
-TIR-WC,Hongrie,Hungary,,,0,1,2,10.5
-TIR-WC,Turquie,Turkey (Türkiye),,,0,1,2,10.5
-TIR-WC,Danemark,Denmark,,,0,1,1,7.3
-TIR-WC,Azerbaïdjan,Azerbaijan,,,0,1,0,4.11
-TIR-WC,Hong Kong,Hong Kong,,,0,1,0,4.11
-TIR-WC,Italie,Italy,,,0,1,0,4.11
-TIR-WC,Roumanie,Romania,,,0,1,0,4.11
-TIR-WC,Suède,Sweden,,,0,1,0,4.11
-TIR-WC,Kazakhstan,Kazakhstan,,,0,0,2,6.39
-TIR-WC,Royaume-Uni,United Kingdom,,,0,0,1,3.19
-TIR-WC,Islande,Iceland,,,0,0,1,3.19
-TIR-WC,Russie,Russia,,,0,0,1,3.19
+TIR-WC,Chine,China,,,13,6,8,116.6
+TIR-WC,Italie,Italy,,,3,0,1,19.04
+TIR-WC,Inde,India,,,2,7,4,49.64
+TIR-WC,Corée du Sud,South Korea,,,2,5,3,38.94
+TIR-WC,Tchéquie,Czech Republic (Czechia),,,2,2,4,30.38
+TIR-WC,Norvège,Norway,,,2,2,1,21.39
+TIR-WC,France,France,,,2,1,1,17.54
+TIR-WC,Suisse,Switzerland,,,2,1,0,14.55
+TIR-WC,Russie,Russia,,,2,0,1,13.69
+TIR-WC,Koweït,Kuwait,,,2,0,1,13.69
+TIR-WC,Lettonie,Latvia,,,2,0,0,10.7
+TIR-WC,Danemark,Denmark,,,1,1,1,12.2
+TIR-WC,Finlande,Finland,,,1,1,1,12.2
+TIR-WC,Ukraine,Ukraine,,,1,1,1,12.2
+TIR-WC,Allemagne,Germany,,,1,1,0,9.2
+TIR-WC,Slovaquie,Slovakia,,,1,1,0,9.2
+TIR-WC,Turquie,Turkey (Türkiye),,,1,0,3,14.33
+TIR-WC,Serbie,Serbia,,,1,0,1,8.34
+TIR-WC,Hongrie,Hungary,,,0,2,2,13.69
+TIR-WC,Royaume-Uni,United Kingdom,,,0,2,1,10.7
+TIR-WC,Croatie,Croatia,,,0,1,1,6.85
+TIR-WC,Viêt Nam,Vietnam,,,0,1,1,6.85
+TIR-WC,Arménie,Armenia,,,0,1,0,3.85
+TIR-WC,Iran,Iran,,,0,1,0,3.85
+TIR-WC,Pérou,Peru,,,0,1,0,3.85
+TIR-WC,Égypte,Egypt,,,0,1,0,3.85
+TIR-WC,Pologne,Poland,,,0,1,0,3.85
+TIR-WC,Guatemala,Guatemala,,,0,1,0,3.85
+TIR-WC,Japon,Japan,,,0,0,2,5.99
+TIR-WC,Kazakhstan,Kazakhstan,,,0,0,1,3
+TIR-WC,Roumanie,Romania,,,0,0,1,3
+TIR-WC,Ouzbékistan,Uzbekistan,,,0,0,1,3
 AVI-JO,Pays-Bas,Netherlands,,,4,3,1,105.26
 AVI-JO,Royaume-Uni,United Kingdom,,,3,2,3,95.86
 AVI-JO,Roumanie,Romania,,,2,3,0,65.16
@@ -1722,12 +1730,12 @@ HGF-JO,Allemagne,Germany,7,7,,,,10
 HGF-JO,Italie,Italy,8,8,,,,10
 HGF-WC,États-Unis,United States,1,1,,,,31.25
 HGF-WC,Canada,Canada,2,2,,,,22.5
-HGF-WC,Finlande,Finland,3,3,,,,17.5
-HGF-WC,Tchéquie,Czech Republic (Czechia),4,4,,,,13.75
-HGF-WC,Suisse,Switzerland,5,5,,,,10
-HGF-WC,Suède,Sweden,6,6,,,,10
-HGF-WC,Japon,Japan,7,7,,,,10
-HGF-WC,Allemagne,Germany,8,8,,,,10
+HGF-WC,Suède,Sweden,3,3,,,,17.5
+HGF-WC,Finlande,Finland,4,4,,,,13.75
+HGF-WC,Allemagne,Germany,5,5,,,,10
+HGF-WC,Suisse,Switzerland,6,6,,,,10
+HGF-WC,Tchéquie,Czech Republic (Czechia),7,7,,,,10
+HGF-WC,Danemark,Denmark,8,8,,,,10
 EQU-JO,Allemagne,Germany,,,4,1,0,172.51
 EQU-JO,Royaume-Uni,United Kingdom,,,2,0,3,134.5
 EQU-JO,France,France,,,0,1,1,46.78
@@ -1769,22 +1777,25 @@ ESC-JO,Canada,Canada,,,0,0,1,10.23
 ESC-JO,Tchéquie,Czech Republic (Czechia),,,0,0,1,10.23
 ESC-JO,Égypte,Egypt,,,0,0,1,10.23
 ESC-JO,Pologne,Poland,,,0,0,1,10.23
-ESC-WC,France,France,,,2,3,1,76.82
-ESC-WC,États-Unis,United States,,,2,1,0,44.27
-ESC-WC,Italie,Italy,,,2,0,4,69.01
-ESC-WC,Japon,Japan,,,2,0,1,41.67
-ESC-WC,Russie,Russia,,,1,2,0,39.71
-ESC-WC,Ukraine,Ukraine,,,1,0,2,34.51
-ESC-WC,Géorgie,Georgia,,,1,0,0,16.28
-ESC-WC,Hong Kong,Hong Kong,,,1,0,0,16.28
-ESC-WC,Hongrie,Hungary,,,0,3,3,62.5
-ESC-WC,Corée du Sud,South Korea,,,0,1,2,29.95
-ESC-WC,Estonie,Estonia,,,0,1,1,20.83
-ESC-WC,Pologne,Poland,,,0,1,0,11.72
-ESC-WC,Chine,China,,,0,0,1,9.11
-ESC-WC,Égypte,Egypt,,,0,0,1,9.11
-ESC-WC,Kazakhstan,Kazakhstan,,,0,0,1,9.11
-ESC-WC,Roumanie,Romania,,,0,0,1,9.11
+ESC-WC,Italie,Italy,,,4,4,0,111.98
+ESC-WC,Corée du Sud,South Korea,,,1,2,1,48.83
+ESC-WC,France,France,,,1,1,2,46.22
+ESC-WC,Hongrie,Hungary,,,1,0,2,34.51
+ESC-WC,Tchéquie,Czech Republic (Czechia),,,1,0,0,16.28
+ESC-WC,Allemagne,Germany,,,1,0,0,16.28
+ESC-WC,Kazakhstan,Kazakhstan,,,1,0,0,16.28
+ESC-WC,Russie,Russia,,,1,0,0,16.28
+ESC-WC,Suisse,Switzerland,,,1,0,0,16.28
+ESC-WC,Chine,China,,,0,1,1,20.83
+ESC-WC,Ukraine,Ukraine,,,0,1,1,20.83
+ESC-WC,États-Unis,United States,,,0,1,1,20.83
+ESC-WC,Estonie,Estonia,,,0,1,0,11.72
+ESC-WC,Hong Kong,Hong Kong,,,0,1,0,11.72
+ESC-WC,Japon,Japan,,,0,0,4,36.46
+ESC-WC,Égypte,Egypt,,,0,0,2,18.23
+ESC-WC,Roumanie,Romania,,,0,0,2,18.23
+ESC-WC,Pologne,Poland,,,0,0,1,9.11
+ESC-WC,Arabie saoudite,Saudi Arabia,,,0,0,1,9.11
 BOU-WG,Tunisie,Tunisia,,,2,0,0,146.2
 BOU-WG,Chine,China,,,1,2,0,178.36
 BOU-WG,Italie,Italy,,,1,1,1,166.67
@@ -1805,22 +1816,22 @@ ESCA-JO,Chine,China,,,0,2,0,78.95
 ESCA-JO,États-Unis,United States,,,0,1,1,70.18
 ESCA-JO,Japon,Japan,,,0,1,0,39.47
 ESCA-JO,Autriche,Austria,,,0,0,2,61.4
-WSH-WG,Chine,China,,,5,1,0,209.06
-WSH-WG,Iran,Iran,,,2,1,1,119.88
-WSH-WG,Hong Kong,Hong Kong,,,2,1,0,99.42
-WSH-WG,Malaisie,Malaysia,,,1,1,1,83.33
-WSH-WG,Égypte,Egypt,,,1,0,1,57.02
-WSH-WG,Corée du Sud,South Korea,,,1,0,0,36.55
-WSH-WG,Viêt Nam,Vietnam,,,0,2,1,73.1
-WSH-WG,Singapour,Singapore,,,0,1,3,87.72
-WSH-WG,Japon,Japan,,,0,1,1,46.78
-WSH-WG,Brunei,Brunei,,,0,1,0,26.32
-WSH-WG,Inde,India,,,0,1,0,26.32
-WSH-WG,Indonésie,Indonesia,,,0,1,0,26.32
-WSH-WG,Ouzbékistan,Uzbekistan,,,0,1,0,26.32
-WSH-WG,Taipei chinois,Taiwan,,,0,0,2,40.94
-WSH-WG,Philippines,Philippines,,,0,0,1,20.47
-WSH-WG,Espagne,Spain,,,0,0,1,20.47
+WSH-WG,Chine,China,,,5,1,0,41.81
+WSH-WG,Iran,Iran,,,2,1,1,23.98
+WSH-WG,Hong Kong,Hong Kong,,,2,1,0,19.88
+WSH-WG,Malaisie,Malaysia,,,1,1,1,16.67
+WSH-WG,Égypte,Egypt,,,1,0,1,11.4
+WSH-WG,Corée du Sud,South Korea,,,1,0,0,7.31
+WSH-WG,Viêt Nam,Vietnam,,,0,2,1,14.62
+WSH-WG,Singapour,Singapore,,,0,1,3,17.54
+WSH-WG,Japon,Japan,,,0,1,1,9.36
+WSH-WG,Brunei,Brunei,,,0,1,0,5.26
+WSH-WG,Inde,India,,,0,1,0,5.26
+WSH-WG,Indonésie,Indonesia,,,0,1,0,5.26
+WSH-WG,Ouzbékistan,Uzbekistan,,,0,1,0,5.26
+WSH-WG,Taipei chinois,Taiwan,,,0,0,2,8.19
+WSH-WG,Philippines,Philippines,,,0,0,1,4.09
+WSH-WG,Espagne,Spain,,,0,0,1,4.09
 MTH-WG,Chine,China,,,2,0,1,187.13
 MTH-WG,Russie,Russia,,,1,0,0,73.1
 MTH-WG,Mexique,Mexico,,,1,0,0,73.1
@@ -1958,12 +1969,18 @@ NET-WC,Zimbabwe,Zimbabwe,13,13,,,,31.77
 NET-WC,Barbade,Barbados,14,14,,,,31.77
 NET-WC,Singapour,Singapore,15,15,,,,31.77
 NET-WC,Sri Lanka,Sri Lanka,16,16,,,,31.77
-DARH-WC,Royaume-Uni,United Kingdom,1,1,,,,128.67
-DARH-WC,Pays-Bas,Netherlands,2,2,,,,92.65
-DARH-WC,Royaume-Uni,United Kingdom,3,4,,,,64.34
-DARH-WC,Royaume-Uni,United Kingdom,3,4,,,,64.34
-DARF-WC,Royaume-Uni,United Kingdom,1,1,,,,150
-DARF-WC,Pays-Bas,Netherlands,2,2,,,,150
+DARH-WC,Royaume-Uni,United Kingdom,1,1,,,,91.91
+DARH-WC,Pays-Bas,Netherlands,2,2,,,,66.18
+DARH-WC,Royaume-Uni,United Kingdom,3,4,,,,45.96
+DARH-WC,Royaume-Uni,United Kingdom,3,4,,,,45.96
+DARF-WC,Pays-Bas,Netherlands,1,1,,,,125
+DARF-WC,Allemagne,Germany,2,2,,,,90
+DARF-WC,Japon,Japan,3,4,,,,62.5
+DARF-WC,Pays-Bas,Netherlands,3,4,,,,62.5
+DARF-WC,Royaume-Uni,United Kingdom,5,8,,,,40
+DARF-WC,Finlande,Finland,5,8,,,,40
+DARF-WC,Turquie,Turkey (Türkiye),5,8,,,,40
+DARF-WC,États-Unis,United States,5,8,,,,40
 GO-WC,Chine,China,1,1,,,,150
 GO-WC,Japon,Japan,2,2,,,,150
 GO-WC,Tchéquie,Czech Republic (Czechia),3,3,,,,150
@@ -2069,14 +2086,14 @@ SKIA-JO,France,France,,,1,1,1,333.33
 SKIA-JO,Suisse,Switzerland,,,1,1,0,251.46
 SKIA-JO,Espagne,Spain,,,1,0,2,309.94
 SKIA-JO,Russie,Russia,,,0,1,0,105.26
-FLOH-WG,Suède,Sweden,1,1,,,,150
-FLOH-WG,Finlande,Finland,2,2,,,,146.51
-FLOH-WG,Tchéquie,Czech Republic (Czechia),3,3,,,,113.95
-FLOH-WG,Suisse,Switzerland,4,4,,,,89.53
-FLOF-WG,Finlande,Finland,1,1,,,,150
-FLOF-WG,Suède,Sweden,2,2,,,,146.51
-FLOF-WG,Suisse,Switzerland,3,3,,,,113.95
-FLOF-WG,Tchéquie,Czech Republic (Czechia),4,4,,,,89.53
+FLOH-WG,Suède,Sweden,1,1,,,,36.76
+FLOH-WG,Finlande,Finland,2,2,,,,26.47
+FLOH-WG,Tchéquie,Czech Republic (Czechia),3,3,,,,20.59
+FLOH-WG,Suisse,Switzerland,4,4,,,,16.18
+FLOF-WG,Finlande,Finland,1,1,,,,36.76
+FLOF-WG,Suède,Sweden,2,2,,,,26.47
+FLOF-WG,Suisse,Switzerland,3,3,,,,20.59
+FLOF-WG,Tchéquie,Czech Republic (Czechia),4,4,,,,16.18
 LUGE-JO,Allemagne,Germany,,,3,1,1,375.44
 LUGE-JO,Italie,Italy,,,2,0,2,273.68
 LUGE-JO,Autriche,Austria,,,0,3,1,238.6
@@ -2110,9 +2127,14 @@ KOR-WGB,Pays-Bas,Netherlands,2,2,,,,150
 KOR-WGB,Belgique,Belgium,3,3,,,,150
 XQ-WC,Viêt Nam,Vietnam,1,1,,,,150
 XQ-WC,Chine,China,2,2,,,,150
-SEP-WC,Viêt Nam,Vietnam,1,1,,,,150
-SEP-WC,Thaïlande,Thailand,2,2,,,,150
-SEP-WC,Inde,India,3,3,,,,150
+SEP-WC,Thaïlande,Thailand,,,4,1,0,237.42
+SEP-WC,Viêt Nam,Vietnam,,,1,2,1,150.91
+SEP-WC,Birmanie,Myanmar,,,1,2,1,150.91
+SEP-WC,Inde,India,,,1,1,5,227.36
+SEP-WC,Japon,Japan,,,0,1,1,64.39
+SEP-WC,Malaisie,Malaysia,,,0,0,3,84.51
+SEP-WC,Iran,Iran,,,0,0,2,56.34
+SEP-WC,Singapour,Singapore,,,0,0,1,28.17
 KEN-WC,Japon,Japan,1,1,,,,150
 KEN-WC,Corée du Sud,South Korea,2,2,,,,146.51
 KEN-WC,France,France,3,4,,,,101.74
@@ -2144,9 +2166,9 @@ SIL-WC,Indonésie,Indonesia,,,11,7,5,397.47
 SIL-WC,Viêt Nam,Vietnam,,,10,3,3,291.98
 SIL-WC,Malaisie,Malaysia,,,6,9,4,310.55
 RLGH-WC,Australie,Australia,1,1,,,,150
-RLGH-WC,Samoa,Samoa,2,2,,,,146.51
-RLGH-WC,Nouvelle-Zélande,New Zealand,3,4,,,,101.74
-RLGH-WC,Royaume-Uni,United Kingdom,3,4,,,,101.74
+RLGH-WC,Nouvelle-Zélande,New Zealand,2,2,,,,146.51
+RLGH-WC,Tonga,Tonga,3,4,,,,101.74
+RLGH-WC,Samoa,Samoa,3,4,,,,101.74
 RLGF-WC,Australie,Australia,1,1,,,,150
 RLGF-WC,Nouvelle-Zélande,New Zealand,2,2,,,,146.51
 RLGF-WC,Samoa,Samoa,3,4,,,,101.74
@@ -2331,28 +2353,28 @@ SRF-WC,Brésil,Brazil,5,5,,,,40
 SRF-WC,États-Unis,United States,6,6,,,,40
 SRF-WC,Portugal,Portugal,7,7,,,,40
 SRF-WC,Argentine,Argentina,8,8,,,,40
-PMH-WC,Égypte,Egypt,1,1,,,,109.65
-PMH-WC,France,France,2,2,,,,78.95
-PMH-WC,Tchéquie,Czech Republic (Czechia),3,3,,,,61.4
-PMF-WC,Égypte,Egypt,1,1,,,,109.65
-PMF-WC,Hongrie,Hungary,2,2,,,,78.95
-PMF-WC,Italie,Italy,3,3,,,,61.4
-TRI-WC,Australie,Australia,1,1,,,,62.5
-TRI-WC,Brésil,Brazil,2,2,,,,45
+PMH-WC,Tchéquie,Czech Republic (Czechia),1,1,,,,109.65
+PMH-WC,Russie,Russia,2,2,,,,78.95
+PMH-WC,Corée du Sud,South Korea,3,3,,,,61.4
+PMF-WC,Hongrie,Hungary,1,1,,,,109.65
+PMF-WC,Égypte,Egypt,2,2,,,,78.95
+PMF-WC,Royaume-Uni,United Kingdom,3,3,,,,61.4
+TRI-WC,Portugal,Portugal,1,1,,,,62.5
+TRI-WC,Australie,Australia,2,2,,,,45
 TRI-WC,Portugal,Portugal,3,3,,,,35
-TRI-WC,Allemagne,Germany,4,4,,,,27.5
-TRI-WC,Espagne,Spain,5,5,,,,20
-TRI-WC,Hongrie,Hungary,6,6,,,,20
-TRI-WC,Italie,Italy,7,7,,,,20
-TRI-WC,Suisse,Switzerland,8,8,,,,20
-TRI-WC,Allemagne,Germany,1,1,,,,62.5
-TRI-WC,France,France,2,2,,,,45
+TRI-WC,France,France,4,4,,,,27.5
+TRI-WC,Brésil,Brazil,5,5,,,,20
+TRI-WC,Royaume-Uni,United Kingdom,6,6,,,,20
+TRI-WC,Espagne,Spain,7,7,,,,20
+TRI-WC,Australie,Australia,8,8,,,,20
+TRI-WC,France,France,1,1,,,,62.5
+TRI-WC,Royaume-Uni,United Kingdom,2,2,,,,45
 TRI-WC,Royaume-Uni,United Kingdom,3,3,,,,35
-TRI-WC,États-Unis,United States,4,4,,,,27.5
-TRI-WC,Italie,Italy,5,5,,,,20
-TRI-WC,Luxembourg,Luxembourg,6,6,,,,20
-TRI-WC,France,France,7,7,,,,20
-TRI-WC,Russie,Russia,8,8,,,,20
+TRI-WC,Allemagne,Germany,4,4,,,,27.5
+TRI-WC,France,France,5,5,,,,20
+TRI-WC,Suède,Sweden,6,6,,,,20
+TRI-WC,Luxembourg,Luxembourg,7,7,,,,20
+TRI-WC,États-Unis,United States,8,8,,,,20
 SKB-WC,Japon,Japan,,,2,2,1,233.64
 SKB-WC,Espagne,Spain,,,1,0,0,58.41
 SKB-WC,Royaume-Uni,United Kingdom,,,1,0,0,58.41
@@ -2385,21 +2407,21 @@ DISC-WUC,Canada,Canada,,,0,1,0,84.21
 DISC-WUC,Australie,Australia,,,0,0,2,130.99
 DISC-WUC,France,France,,,0,0,1,65.5
 FLAG-WC,États-Unis,United States,1,1,,,,100
-FLAG-WC,Autriche,Austria,2,2,,,,72
-FLAG-WC,Suisse,Switzerland,3,3,,,,56
+FLAG-WC,Italie,Italy,2,2,,,,72
+FLAG-WC,Canada,Canada,3,3,,,,56
 FLAG-WC,Mexique,Mexico,4,4,,,,44
-FLAG-WC,France,France,5,5,,,,32
-FLAG-WC,Italie,Italy,6,6,,,,32
-FLAG-WC,Canada,Canada,7,7,,,,32
-FLAG-WC,Danemark,Denmark,8,8,,,,32
-FLAG-WC,États-Unis,United States,1,1,,,,100
-FLAG-WC,Mexique,Mexico,2,2,,,,72
-FLAG-WC,Japon,Japan,3,3,,,,56
-FLAG-WC,Autriche,Austria,4,4,,,,44
-FLAG-WC,Canada,Canada,5,5,,,,32
-FLAG-WC,Espagne,Spain,6,6,,,,32
-FLAG-WC,Royaume-Uni,United Kingdom,7,7,,,,32
-FLAG-WC,Italie,Italy,8,8,,,,32
+FLAG-WC,Samoa américaines,American Samoa,5,5,,,,32
+FLAG-WC,Japon,Japan,6,6,,,,32
+FLAG-WC,Panama,Panama,7,7,,,,32
+FLAG-WC,Allemagne,Germany,8,8,,,,32
+FLAG-WC,Canada,Canada,1,1,,,,100
+FLAG-WC,États-Unis,United States,2,2,,,,72
+FLAG-WC,Mexique,Mexico,3,3,,,,56
+FLAG-WC,Royaume-Uni,United Kingdom,4,4,,,,44
+FLAG-WC,Allemagne,Germany,5,5,,,,32
+FLAG-WC,Autriche,Austria,6,6,,,,32
+FLAG-WC,Panama,Panama,7,7,,,,32
+FLAG-WC,Espagne,Spain,8,8,,,,32
 LAXF-WC,États-Unis,United States,1,1,,,,119.05
 LAXF-WC,Canada,Canada,2,2,,,,85.71
 LAXF-WC,Israël,Israel,3,3,,,,66.67
@@ -2411,19 +2433,126 @@ LAXF-WC,Argentine,Argentina,9,9,,,,19.05
 LAXF-WC,Philippines,Philippines,10,10,,,,19.05
 LAXF-WC,Irlande,Ireland,11,11,,,,19.05
 LAXF-WC,Royaume-Uni,United Kingdom,12,12,,,,19.05
-DARH-WCUP,Royaume-Uni,United Kingdom,1,1,,,,66.29
-DARH-WCUP,Pays-Bas,Netherlands,2,2,,,,47.73
-DARH-WCUP,Royaume-Uni,United Kingdom,3,4,,,,33.14
-DARH-WCUP,Royaume-Uni,United Kingdom,3,4,,,,33.14
-DARH-WCUP,Irlande,Ireland,5,8,,,,21.21
-DARH-WCUP,Royaume-Uni,United Kingdom,5,8,,,,21.21
-DARH-WCUP,Lettonie,Latvia,5,8,,,,21.21
-DARH-WCUP,Allemagne,Germany,5,8,,,,21.21
-DARH-WCUP,Espagne,Spain,9,16,,,,10.61
-DARH-WCUP,États-Unis,United States,9,16,,,,10.61
-DARH-WCUP,Norvège,Norway,9,16,,,,10.61
-DARH-WCUP,Pologne,Poland,9,16,,,,10.61
-DARH-WCUP,France,France,9,16,,,,10.61
-DARH-WCUP,Belgique,Belgium,9,16,,,,10.61
-DARH-WCUP,Tchéquie,Czech Republic (Czechia),9,16,,,,10.61
-DARH-WCUP,Suède,Sweden,9,16,,,,10.61
+DARH-WCUP,Royaume-Uni,United Kingdom,1,1,,,,47.35
+DARH-WCUP,Pays-Bas,Netherlands,2,2,,,,34.09
+DARH-WCUP,Royaume-Uni,United Kingdom,3,4,,,,23.67
+DARH-WCUP,Royaume-Uni,United Kingdom,3,4,,,,23.67
+DARH-WCUP,Irlande,Ireland,5,8,,,,15.15
+DARH-WCUP,Royaume-Uni,United Kingdom,5,8,,,,15.15
+DARH-WCUP,Lettonie,Latvia,5,8,,,,15.15
+DARH-WCUP,Allemagne,Germany,5,8,,,,15.15
+DARH-WCUP,Espagne,Spain,9,16,,,,7.58
+DARH-WCUP,États-Unis,United States,9,16,,,,7.58
+DARH-WCUP,Norvège,Norway,9,16,,,,7.58
+DARH-WCUP,Pologne,Poland,9,16,,,,7.58
+DARH-WCUP,France,France,9,16,,,,7.58
+DARH-WCUP,Belgique,Belgium,9,16,,,,7.58
+DARH-WCUP,Tchéquie,Czech Republic (Czechia),9,16,,,,7.58
+DARH-WCUP,Suède,Sweden,9,16,,,,7.58
+VBF-AS,Thaïlande,Thailand,1,1,,,,3.16
+VBF-AS,Chine,China,2,2,,,,2.27
+VBF-AS,Japon,Japan,3,3,,,,1.77
+VBF-AS,Taipei chinois,Taiwan,4,4,,,,1.39
+VBF-AS,Viêt Nam,Vietnam,5,5,,,,1.01
+VBF-AS,Iran,Iran,6,6,,,,1.01
+VBF-AS,Indonésie,Indonesia,7,7,,,,1.01
+VBF-AS,Corée du Sud,South Korea,8,8,,,,1.01
+VBM-AF,Tunisie,Tunisia,1,1,,,,2.37
+VBM-AF,Cameroun,Cameroon,2,2,,,,1.71
+VBM-AF,Algérie,Algeria,3,3,,,,1.33
+VBM-AF,Maroc,Morocco,4,4,,,,1.04
+VBM-AF,Égypte,Egypt,5,5,,,,0.76
+VBM-AF,Rwanda,Rwanda,6,6,,,,0.76
+VBM-AF,Ghana,Ghana,7,7,,,,0.76
+VBM-AF,Nigeria,Nigeria,8,8,,,,0.76
+VBF-AF,Égypte,Egypt,1,1,,,,2.37
+VBF-AF,Kenya,Kenya,2,2,,,,1.71
+VBF-AF,Cameroun,Cameroon,3,3,,,,1.33
+VBF-AF,Rwanda,Rwanda,4,4,,,,1.04
+VBF-AF,Tunisie,Tunisia,5,5,,,,0.76
+VBF-AF,Algérie,Algeria,6,6,,,,0.76
+VBF-AF,Ghana,Ghana,7,7,,,,0.76
+VBF-AF,Ouganda,Uganda,8,8,,,,0.76
+FLOH-WC,Tchéquie,Czech Republic (Czechia),1,1,,,,100
+FLOH-WC,Suède,Sweden,2,2,,,,72
+FLOH-WC,Finlande,Finland,3,3,,,,56
+FLOH-WC,Suisse,Switzerland,4,4,,,,44
+FLOH-WC,Lettonie,Latvia,5,5,,,,32
+FLOH-WC,Slovaquie,Slovakia,6,6,,,,32
+FLOH-WC,Norvège,Norway,7,7,,,,32
+FLOH-WC,Slovénie,Slovenia,8,8,,,,32
+FLOF-WC,Suisse,Switzerland,1,1,,,,100
+FLOF-WC,Tchéquie,Czech Republic (Czechia),2,2,,,,72
+FLOF-WC,Finlande,Finland,3,3,,,,56
+FLOF-WC,Suède,Sweden,4,4,,,,44
+FLOF-WC,Lettonie,Latvia,5,5,,,,32
+FLOF-WC,Norvège,Norway,6,6,,,,32
+FLOF-WC,Slovaquie,Slovakia,7,7,,,,32
+FLOF-WC,Danemark,Denmark,8,8,,,,32
+WSH-WC,Chine,China,,,15,1,0,123.97
+WSH-WC,Iran,Iran,,,6,2,2,67.51
+WSH-WC,Malaisie,Malaysia,,,5,1,2,53.94
+WSH-WC,Russie,Russia,,,3,0,4,41.32
+WSH-WC,Hong Kong,Hong Kong,,,3,7,5,85.49
+WSH-WC,Viêt Nam,Vietnam,,,2,2,3,40.38
+WSH-WC,Corée du Sud,South Korea,,,2,2,3,40.38
+WSH-WC,Macao,Macao,,,1,3,3,38.17
+WSH-WC,Indonésie,Indonesia,,,1,2,3,32.49
+WSH-WC,Japon,Japan,,,1,1,4,31.23
+WSH-WC,Égypte,Egypt,,,1,1,1,17.98
+WSH-WC,Taipei chinois,Taiwan,,,0,3,1,21.45
+WSH-WC,Inde,India,,,0,3,1,21.45
+WSH-WC,Singapour,Singapore,,,0,3,1,21.45
+WSH-WC,Turkménistan,Turkmenistan,,,0,2,2,20.19
+WSH-WC,France,France,,,0,2,0,11.36
+WSH-WC,Kazakhstan,Kazakhstan,,,0,2,0,11.36
+WSH-WC,Philippines,Philippines,,,0,1,6,32.18
+WSH-WC,Brésil,Brazil,,,0,1,2,14.51
+WSH-WC,Turquie,Turkey (Türkiye),,,0,1,1,10.09
+WSH-WC,Italie,Italy,,,0,1,0,5.68
+WSH-WC,États-Unis,United States,,,0,0,3,13.25
+WSH-WC,Mexique,Mexico,,,0,0,2,8.83
+WSH-WC,Algérie,Algeria,,,0,0,1,4.42
+WSH-WC,Arménie,Armenia,,,0,0,1,4.42
+WSH-WC,Brunei,Brunei,,,0,0,1,4.42
+WSH-WC,Kirghizistan,Kyrgyzstan,,,0,0,1,4.42
+WSH-WC,Roumanie,Romania,,,0,0,1,4.42
+WSH-WC,Suisse,Switzerland,,,0,0,1,4.42
+WSH-WC,Tunisie,Tunisia,,,0,0,1,4.42
+WSH-WC,Yémen,Yemen,,,0,0,1,4.42
+XQ-AGH,Chine,China,1,1,,,,66.29
+XQ-AGH,Chine,China,2,2,,,,47.74
+XQ-AGH,Viêt Nam,Vietnam,3,3,,,,37.13
+XQ-AGH,Singapour,Singapore,4,4,,,,29.15
+XQ-AGH,Hong Kong,Hong Kong,5,5,,,,21.21
+XQ-AGH,Viêt Nam,Vietnam,6,6,,,,21.21
+XQ-AGH,Malaisie,Malaysia,7,7,,,,21.21
+XQ-AGH,Malaisie,Malaysia,8,8,,,,21.21
+XQ-AGH,Taipei chinois,Taiwan,9,9,,,,10.6
+XQ-AGH,Singapour,Singapore,10,10,,,,10.6
+XQ-AGH,Taipei chinois,Taiwan,11,11,,,,10.6
+XQ-AGH,Hong Kong,Hong Kong,12,12,,,,10.6
+XQ-AGH,Cambodge,Cambodia,13,13,,,,10.6
+XQ-AGH,Macao,Macao,14,14,,,,10.6
+XQ-AGH,Thaïlande,Thailand,15,15,,,,10.6
+XQ-AGH,Thaïlande,Thailand,16,16,,,,10.6
+XQ-AGF,Chine,China,1,1,,,,72.9
+XQ-AGF,Chine,China,2,2,,,,52.5
+XQ-AGF,Singapour,Singapore,3,3,,,,40.84
+XQ-AGF,Malaisie,Malaysia,4,4,,,,32.09
+XQ-AGF,Taipei chinois,Taiwan,5,5,,,,23.34
+XQ-AGF,Taipei chinois,Taiwan,6,6,,,,23.34
+XQ-AGF,Viêt Nam,Vietnam,7,7,,,,23.34
+XQ-AGF,Hong Kong,Hong Kong,8,8,,,,23.34
+XQ-AGF,Macao,Macao,9,9,,,,11.65
+XQ-AGF,Viêt Nam,Vietnam,10,10,,,,11.65
+XQ-AGF,Singapour,Singapore,11,11,,,,11.65
+XQ-AGF,Thaïlande,Thailand,12,12,,,,11.65
+XQ-AGF,Thaïlande,Thailand,13,13,,,,11.65
+PEL-WC,Espagne,Spain,,,7,9,2,387.06
+PEL-WC,Argentine,Argentina,,,5,0,1,147.4
+PEL-WC,Mexique,Mexico,,,4,0,7,209.97
+PEL-WC,France,France,,,1,4,6,191.94
+PEL-WC,États-Unis,United States,,,0,1,1,33.93
+PEL-WC,Cuba,Cuba,,,0,0,1,14.85
+PEL-WC,Uruguay,Uruguay,,,0,0,1,14.85

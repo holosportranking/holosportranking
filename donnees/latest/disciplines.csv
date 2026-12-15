@@ -89,7 +89,7 @@ ESC,FIE,Mixte,Escrime – toutes armes,Principale,1,0,0.5,0.5,0,0
 BOU,WPBF,Mixte,Sports de boules,Principale,1,0,0,1,0,0
 SRF,ISA,Mixte,Surf,Principale,1,0,0.5,0.5,0,0
 ESCA,World Climbing,Mixte,Escalade,Principale,1,0,0.5,0.5,0,0
-WSH,IWUF,Mixte,Wushu,Principale,1,0,0,1,0,0
+WSH,IWUF,Mixte,Wushu,Principale,1,0,0,0.8,0.2,0
 MTH,IFMA,Mixte,Muay-thaï,Principale,1,0,0,1,0,0
 SAU,ILSF,Mixte,Sauvetage sportif,Principale,1,0,0,0.8,0.2,0
 NAP,CMAS,Mixte,Nage avec palmes,Principale,1,0,0,1,0,0
@@ -118,14 +118,14 @@ PADF,FIP,Femmes,Padel – femmes,Principale,0.5,0,0.5,0.5,0,0
 WAK,IWWF,Mixte,Ski nautique et wakeboard,Principale,1,0,0.5,0.5,0,0
 FA,IPF,Mixte,Force athlétique,Principale,1,0,0.5,0.5,0,0
 SKIA,ISMF,Mixte,Ski-alpinisme,Principale,1,0,0.5,0.5,0,0
-FLOH,IFF,Hommes,Floorball – hommes,Principale,0.5,0,0.5,0.5,0,0
-FLOF,IFF,Femmes,Floorball – femmes,Principale,0.5,0,0.5,0.5,0,0
+FLOH,IFF,Hommes,Floorball – hommes,Principale,0.5,0,0,0.8,0.2,0
+FLOF,IFF,Femmes,Floorball – femmes,Principale,0.5,0,0,0.8,0.2,0
 LUGE,FIL,Mixte,Luge,Principale,1,0,0.5,0.5,0,0
 KABH,IKF (kabaddi),Hommes,Kabaddi – hommes,Principale,0.5,0,0.5,0.5,0,0
 KABF,IKF (kabaddi),Femmes,Kabaddi – femmes,Principale,0.5,0,0.5,0.5,0,0
 ORI,IOF,Mixte,Course d'orientation,Principale,1,0,0.5,0.5,0,0
 KOR,IKF,Mixte,Korfball,Principale,1,0,0.5,0.5,0,0
-XQ,WXF,Mixte,Xiangqi,Principale,1,0,0.5,0.5,0,0
+XQ,WXF,Mixte,Xiangqi,Principale,1,0,0,0.8,0.2,0
 SEP,ISTAF,Mixte,Sepak takraw,Principale,1,0,0.5,0.5,0,0
 KEN,FIK,Mixte,Kendo,Principale,1,0,0.5,0.5,0,0
 FAU,IFA,Mixte,Balle au poing,Principale,1,0,0.5,0.5,0,0
@@ -137,3 +137,4 @@ BANF,FIB,Femmes,Bandy – femmes,Principale,0.5,0,0.5,0.5,0,0
 VOV,WVF,Mixte,Vovinam,Principale,1,0,0.5,0.5,0,0
 KHOH,IKKF,Hommes,Kho kho – hommes,Principale,0.5,0,0.5,0.5,0,0
 KHOF,IKKF,Femmes,Kho kho – femmes,Principale,0.5,0,0.5,0.5,0,0
+PEL,FIPV,Mixte,Pelote basque,Principale,1,0,0.5,0.5,0,0

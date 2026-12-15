@@ -1,0 +1,97 @@
+rank,nation,nation_en,iso2,projected_medals,projected_gold,main_sports
+1,États-Unis,États-Unis,US,115,39,World Aquatics | World Athletics | World Gymnastics
+2,Chine,Chine,CN,90,28,World Aquatics | World Gymnastics | ISSF
+3,Japon,Japon,JP,60,18,IJF | UWW | World Gymnastics
+4,France,France,FR,59,22,UCI | World Aquatics | IJF
+5,Royaume-Uni,Royaume-Uni,GB,52,17,World Athletics | World Aquatics | World Rowing
+6,Australie,Australie,AU,50,19,World Aquatics | ICF | World Athletics
+7,Italie,Italie,IT,47,18,UCI | World Aquatics | FIE
+8,Allemagne,Allemagne,DE,41,13,FEI | World Athletics | World Aquatics
+9,Pays-Bas,Pays-Bas,NL,36,13,UCI | World Rowing | World Aquatics
+10,Corée du Sud,Corée du Sud,KR,31,12,World Archery | ISSF | World Taekwondo
+11,Espagne,Espagne,ES,30,11,World Aquatics | World Athletics | IJF
+12,Canada,Canada,CA,25,8,World Aquatics | World Athletics | ICF
+13,Hongrie,Hongrie,HU,23,7,World Aquatics | ICF | FIE
+14,Russie,Russie,RU,21,6,World Aquatics | UWW | IJF
+15,Brésil,Brésil,BR,19,7,World Gymnastics | World Athletics | World Taekwondo
+16,Ouzbékistan,Ouzbékistan,UZ,17,5,World Boxing | World Taekwondo | IJF
+17,Pologne,Pologne,PL,16,6,UCI | World Athletics | ICF
+18,Belgique,Belgique,BE,16,4,UCI | World Athletics | FIBA
+19,Nouvelle-Zélande,Nouvelle-Zélande,NZ,14,4,ICF | World Rowing | World Athletics
+20,Iran,Iran,IR,13,3,UWW | World Taekwondo | IWF
+20,Kazakhstan,Kazakhstan,KZ,13,3,World Boxing | IJF | UWW
+22,Suisse,Suisse,CH,11,3,UCI | World Athletics | ISSF
+22,Ukraine,Ukraine,UA,11,3,World Athletics | UWW | FIE
+24,Inde,Inde,IN,11,2,ISSF | UWW | World Boxing
+25,Tchéquie,Tchéquie,CZ,10,5,ICF | ITF | World Athletics
+26,Danemark,Danemark,DK,10,3,UCI | BWF | IHF
+26,Mexique,Mexique,MX,10,3,World Aquatics | World Archery | World Athletics
+26,Roumanie,Roumanie,RO,10,3,World Rowing | World Aquatics | ITTF
+29,Azerbaïdjan,Azerbaïdjan,AZ,10,2,IJF | UWW | World Taekwondo
+30,Irlande,Irlande,IE,9,3,World Aquatics | World Boxing | World Rowing
+30,Kenya,Kenya,KE,9,3,World Athletics
+30,Suède,Suède,SE,9,3,World Athletics | World Aquatics | World Sailing
+33,Slovénie,Slovénie,SI,9,2,World Climbing | UCI | FIVB
+34,Turquie,Turquie,TR,8,3,World Boxing | World Taekwondo | FIVB
+35,Géorgie,Géorgie,GE,8,2,IJF | UWW | IWF
+36,Croatie,Croatie,HR,8,1,World Aquatics | World Athletics | World Taekwondo
+37,Cuba,Cuba,CU,7,3,UWW | World Athletics | World Boxing
+37,Israël,Israël,IL,7,3,IJF | World Gymnastics | World Sailing
+37,Taipei chinois,Taipei chinois,,7,3,World Boxing | ITTF | BWF
+40,Afrique du Sud,Afrique du Sud,ZA,7,2,World Aquatics | World Athletics | ICC
+40,Jamaïque,Jamaïque,JM,7,2,World Athletics
+42,Serbie,Serbie,RS,7,1,World Aquatics | FIBA | World Taekwondo
+43,Égypte,Égypte,EG,6,4,World Squash | World Taekwondo | IWF
+44,Arménie,Arménie,AM,6,2,World Gymnastics | UWW | IWF
+44,Bulgarie,Bulgarie,BG,6,2,UWW | FIVB | World Gymnastics
+44,Corée du Nord,Corée du Nord,KP,6,2,IWF | World Aquatics | UWW
+44,Éthiopie,Éthiopie,ET,6,2,World Athletics
+44,Norvège,Norvège,NO,6,2,World Athletics | IHF | World Gymnastics
+44,Portugal,Portugal,PT,6,2,FIFA | World Athletics | UCI
+50,Colombie,Colombie,CO,5,1,IWF | World Athletics | World Gymnastics
+50,Grèce,Grèce,GR,5,1,World Rowing | World Athletics | World Aquatics
+50,Kirghizistan,Kirghizistan,KG,5,1,UWW | World Boxing
+53,Algérie,Algérie,DZ,4,1,World Gymnastics | World Athletics | World Boxing
+53,Autriche,Autriche,AT,4,1,IJF | World Sailing | World Climbing
+53,Équateur,Équateur,EC,4,1,World Athletics | UWW | IWF
+53,Tunisie,Tunisie,TN,4,1,World Taekwondo | World Athletics | World Aquatics
+57,Thaïlande,Thaïlande,TH,3,2,BWF | World Taekwondo | IWF
+58,Bahreïn,Bahreïn,BH,3,1,World Athletics | UWW | IWF
+58,Hong Kong,Hong Kong,HK,3,1,FIE | World Aquatics
+60,Biélorussie,Biélorussie,BY,3,0,World Aquatics | ICF | UWW
+60,Indonésie,Indonésie,ID,3,0,BWF | IWF | World Climbing
+60,Mongolie,Mongolie,MN,3,0,IJF | UWW | World Boxing
+63,Argentine,Argentine,AR,2,1,FIFA | FIH
+63,Botswana,Botswana,BW,2,1,World Athletics
+63,Philippines,Philippines,PH,2,1,World Gymnastics | World Boxing
+66,Chili,Chili,CL,2,0,UWW | ISSF
+66,Finlande,Finlande,FI,2,0,World Athletics | ISSF
+66,Lettonie,Lettonie,LV,2,0,FIBA | ISSF
+66,Moldavie,Moldavie,MD,2,0,IJF | UWW
+66,Pérou,Pérou,PE,2,0,World Skate | ISA
+66,Porto Rico,Porto Rico,PR,2,0,World Athletics | WBSC
+66,République dominicaine,République dominicaine,DO,2,0,World Athletics | World Boxing
+73,Guatemala,Guatemala,GT,1,1,ISSF
+73,Nigeria,Nigeria,NG,1,1,World Athletics
+73,Ouganda,Ouganda,UG,1,1,World Athletics
+76,Albanie,Albanie,AL,1,0,UWW
+76,Côte d'Ivoire,Côte d'Ivoire,CI,1,0,World Taekwondo
+76,Dominique,Dominique,DM,1,0,World Athletics
+76,Émirats arabes unis,Émirats arabes unis,AE,1,0,IJF
+76,Estonie,Estonie,EE,1,0,World Athletics
+76,Grenade,Grenade,GD,1,0,World Athletics
+76,Indes occidentales,Indes occidentales,,1,0,ICC
+76,Jordanie,Jordanie,JO,1,0,World Taekwondo
+76,Kosovo,Kosovo,XK,1,0,IJF
+76,Koweït,Koweït,KW,1,0,ISSF
+76,Lituanie,Lituanie,LT,1,0,World Athletics
+76,Malaisie,Malaisie,MY,1,0,BWF
+76,Maroc,Maroc,MA,1,0,World Athletics
+76,Panama,Panama,PA,1,0,World Boxing
+76,Qatar,Qatar,QA,1,0,World Athletics
+76,Sainte-Lucie,Sainte-Lucie,LC,1,0,World Athletics
+76,Singapour,Singapour,SG,1,0,World Sailing
+76,Slovaquie,Slovaquie,SK,1,0,ICF
+76,Tadjikistan,Tadjikistan,TJ,1,0,IJF
+76,Trinité-et-Tobago,Trinité-et-Tobago,TT,1,0,World Athletics
+76,Venezuela,Venezuela,VE,1,0,WBSC
