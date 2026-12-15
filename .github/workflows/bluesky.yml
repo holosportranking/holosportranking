@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: 'cejour, defi, semaine, newsletter ou connexion (vérifie les identifiants sans publier)'
+        description: 'cejour, defi, semaine, newsletter, edition ou connexion (vérifie les identifiants sans publier)'
         required: true
         default: 'cejour'
 permissions:

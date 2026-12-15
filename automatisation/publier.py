@@ -114,9 +114,9 @@ def avec_liens(t):
     return out, fac
 
 
-def fil_newsletter():
-    """posts du fil de la newsletter de la semaine, ou None (rien de prêt pour aujourd'hui)"""
-    f = os.path.join(DON, "newsletter.json")
+def fil_newsletter(nom="newsletter.json"):
+    """posts du fil du jour (newsletter.json : newsletter du lundi ; edition.json : édition mensuelle), ou None"""
+    f = os.path.join(DON, nom)
     if not os.path.exists(f):
         return None
     N = json.load(open(f, encoding="utf-8"))
@@ -222,6 +222,11 @@ def main():
         posts = fil_newsletter()
         if not posts:
             print("Pas de newsletter à publier aujourd'hui."); return
+        publier_fil(posts, test); return
+    if kind == "edition":
+        posts = fil_newsletter("edition.json")
+        if not posts:
+            print("Pas de fil d'édition à publier aujourd'hui."); return
         publier_fil(posts, test); return
     if kind not in ("cejour", "defi", "semaine"):
         sys.exit(__doc__)
