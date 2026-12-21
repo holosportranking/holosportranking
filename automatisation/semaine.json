@@ -1,5 +1,571 @@
 [
  {
+  "id": "2026-12-21",
+  "publie": "2026-12-21",
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "chiffre": {
+   "v": "90 %",
+   "fr": {
+    "t": "des points du handball sont détenus par des nations européennes",
+    "x": "Dans l'édition en cours, les 1 000 points de la fédération de handball (IHF) viennent des championnats du monde 2025 et des Jeux de Paris 2024, chez les hommes comme chez les femmes. 14 nations se les partagent, dont 12 européennes, qui en détiennent 900 ; seuls le Brésil (60 points) et l'Égypte (40) font exception. Le Danemark mène avec 180 points, devant la Norvège (145), la France (135) et l'Allemagne (130). Pondéré par le poids de la fédération (1,608), le handball fait 29,9 % du score du Danemark (289,4 points de score sur 968,1). Le titre européen gagné par la France le 20 décembre à Katowice, 28-18 contre l'Allemagne, n'entre pas dans ce calcul : le championnat d'Europe ne fait pas partie des compétitions comptées dans l'édition en cours."
+   },
+   "en": {
+    "t": "of handball points are held by European nations",
+    "x": "In the current edition, the 1,000 points of the handball federation (IHF) come from the 2025 World Championships and the Paris 2024 Games, for both men and women. 14 nations share them, 12 of them European, holding 900; only Brazil (60 points) and Egypt (40) are exceptions. Denmark leads with 180 points, ahead of Norway (145), France (135) and Germany (130). Weighted by the federation's weight (1.608), handball makes up 29.9% of Denmark's score (289.4 of 968.1 score points). The European title won by France on 20 December in Katowice, 28-18 against Germany, is not part of this calculation: the European Championship is not among the competitions counted in the current edition."
+   },
+   "es": {
+    "t": "de los puntos del balonmano están en manos de naciones europeas",
+    "x": "En la edición actual, los 1.000 puntos de la federación de balonmano (IHF) proceden de los Campeonatos del Mundo de 2025 y de los Juegos de París 2024, tanto masculinos como femeninos. 14 naciones se los reparten, 12 de ellas europeas, que tienen 900; solo Brasil (60 puntos) y Egipto (40) son la excepción. Dinamarca lidera con 180 puntos, por delante de Noruega (145), Francia (135) y Alemania (130). Ponderado por el peso de la federación (1,608), el balonmano supone el 29,9 % de la puntuación de Dinamarca (289,4 de 968,1 puntos de puntuación). El título europeo ganado por Francia el 20 de diciembre en Katowice, 28-18 ante Alemania, no entra en este cálculo: el Campeonato de Europa no forma parte de las competiciones contabilizadas en la edición actual."
+   },
+   "de": {
+    "t": "der Handball-Punkte gehören europäischen Nationen",
+    "x": "In der aktuellen Ausgabe stammen die 1.000 Punkte des Handballverbands (IHF) aus den Weltmeisterschaften 2025 und den Spielen von Paris 2024, bei Männern wie Frauen. 14 Nationen teilen sie sich, davon 12 europäische, die 900 halten; nur Brasilien (60 Punkte) und Ägypten (40) bilden die Ausnahme. Dänemark führt mit 180 Punkten vor Norwegen (145), Frankreich (135) und Deutschland (130). Gewichtet mit dem Gewicht des Verbands (1,608) macht Handball 29,9 % der Punktzahl Dänemarks aus (289,4 von 968,1 Punkten). Der EM-Titel, den Frankreich am 20. Dezember in Kattowitz mit 28:18 gegen Deutschland gewann, fließt nicht in diese Rechnung ein: Die Europameisterschaft gehört nicht zu den in der aktuellen Ausgabe gezählten Wettbewerben."
+   },
+   "pt": {
+    "t": "dos pontos do handebol pertencem a nações europeias",
+    "x": "Na edição atual, os 1.000 pontos da federação de handebol (IHF) vêm dos Campeonatos Mundiais de 2025 e dos Jogos de Paris 2024, no masculino e no feminino. 14 nações os dividem, 12 delas europeias, que detêm 900; só o Brasil (60 pontos) e o Egito (40) são exceção. A Dinamarca lidera com 180 pontos, à frente da Noruega (145), da França (135) e da Alemanha (130). Ponderado pelo peso da federação (1,608), o handebol representa 29,9% da pontuação da Dinamarca (289,4 de 968,1 pontos de pontuação). O título europeu conquistado pela França em 20 de dezembro em Katowice, 28-18 contra a Alemanha, não entra neste cálculo: o Campeonato Europeu não faz parte das competições contabilizadas na edição atual."
+   },
+   "it": {
+    "t": "dei punti della pallamano appartengono a nazioni europee",
+    "x": "Nell'edizione in corso, i 1.000 punti della federazione di pallamano (IHF) provengono dai Campionati del mondo 2025 e dai Giochi di Parigi 2024, sia maschili sia femminili. Se li dividono 14 nazioni, 12 delle quali europee, che ne detengono 900; fanno eccezione solo il Brasile (60 punti) e l'Egitto (40). La Danimarca è in testa con 180 punti, davanti a Norvegia (145), Francia (135) e Germania (130). Ponderata con il peso della federazione (1,608), la pallamano vale il 29,9% del punteggio della Danimarca (289,4 su 968,1 punti di punteggio). Il titolo europeo vinto dalla Francia il 20 dicembre a Katowice, 28-18 contro la Germania, non rientra in questo calcolo: il Campionato europeo non fa parte delle competizioni conteggiate nell'edizione in corso."
+   },
+   "lien": "#sport/handball",
+   "lien_fr": "Voir le détail du handball",
+   "lien_en": "See the handball breakdown",
+   "lien_es": "Ver el detalle del balonmano",
+   "lien_de": "Details zum Handball ansehen",
+   "lien_pt": "Ver o detalhe do handebol",
+   "lien_it": "Vedi il dettaglio della pallamano",
+   "sources": [
+    {
+     "fr": "HSR, édition de décembre 2026 (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "en": "HSR, December 2026 edition (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "es": "HSR, edición de diciembre de 2026 (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "de": "HSR, Ausgabe Dezember 2026 (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "pt": "HSR, edição de dezembro de 2026 (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "it": "HSR, edizione di dicembre 2026 (competitions.csv, classement_nations.csv, resultats_competitions.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    },
+    {
+     "fr": "Finale de l'Euro féminin de handball, France-Allemagne 28-18 (Katowice, 20 décembre 2026) : EHF",
+     "en": "Women's EHF EURO final, France v Germany 28-18 (Katowice, 20 December 2026): EHF",
+     "es": "Final del Europeo femenino de balonmano, Francia-Alemania 28-18 (Katowice, 20 de diciembre de 2026): EHF",
+     "de": "Finale der Handball-EM der Frauen, Frankreich – Deutschland 28:18 (Kattowitz, 20. Dezember 2026): EHF",
+     "pt": "Final do Europeu feminino de handebol, França-Alemanha 28-18 (Katowice, 20 de dezembro de 2026): EHF",
+     "it": "Finale dell'Europeo femminile di pallamano, Francia-Germania 28-18 (Katowice, 20 dicembre 2026): EHF",
+     "u": "https://ehfeuro.eurohandball.com/women/2026/news/en/glauser-helps-france-return-to-the-european-throne-after-eight-years/"
+    }
+   ]
+  },
+  "agenda": [
+   {
+    "debut": "2026-12-11",
+    "fin": "2027-01-03",
+    "c": "DARH-WC",
+    "nations": [
+     "Royaume-Uni",
+     "Pays-Bas",
+     "Allemagne",
+     "Pologne",
+     "Irlande",
+     "Tchéquie",
+     "Espagne",
+     "Autriche",
+     "Philippines"
+    ],
+    "fr": {
+     "nom": "Championnat du monde PDC de fléchettes",
+     "sport": "Fléchettes",
+     "lieu": "Londres (Royaume-Uni)",
+     "x": "À l'Alexandra Palace, le deuxième tour du championnat du monde PDC se termine du lundi 21 au mercredi 23 décembre ; après la pause de Noël, le troisième tour commence le dimanche 27 décembre, avant les quarts de finale le 1er janvier, les demi-finales le 2 et la finale le dimanche 3 janvier 2027. Dans HSR, l'édition 2026 rapporte aujourd'hui 183,8 points de la fédération des fléchettes (WDF) au Royaume-Uni, nation du tenant du titre, et 66,2 aux Pays-Bas. La victoire vaut 91,9 points de la fédération, soit 49,0 points de score. Un titre ferait passer l'Irlande de la 45e à la 41e place du classement sportif et les Philippines de la 63e à la 59e, et l'Espagne gagnerait une place en performance réelle (de la 9e à la 8e). L'édition 2026-2027 devrait remplacer celle de 2026 une fois la finale jouée."
+    },
+    "en": {
+     "nom": "PDC World Darts Championship",
+     "sport": "Darts",
+     "lieu": "London (United Kingdom)",
+     "x": "At Alexandra Palace, the second round of the PDC World Championship finishes from Monday 21 to Wednesday 23 December; after the Christmas break, the third round starts on Sunday 27 December, ahead of the quarter-finals on 1 January, the semi-finals on the 2nd and the final on Sunday 3 January 2027. In HSR, the 2026 edition currently gives 183.8 darts federation (WDF) points to the United Kingdom, nation of the defending champion, and 66.2 to the Netherlands. Victory is worth 91.9 federation points, or 49.0 score points. A title would lift Ireland from 45th to 41st in the sporting ranking and the Philippines from 63rd to 59th, and Spain would gain one place in overall performance (from 9th to 8th). The 2026/27 edition should replace the 2026 one once the final has been played."
+    },
+    "es": {
+     "nom": "Campeonato del Mundo PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "En el Alexandra Palace, la segunda ronda del Campeonato del Mundo PDC termina del lunes 21 al miércoles 23 de diciembre; tras la pausa navideña, la tercera ronda empieza el domingo 27 de diciembre, antes de los cuartos de final el 1 de enero, las semifinales el 2 y la final el domingo 3 de enero de 2027. En HSR, la edición de 2026 da hoy 183,8 puntos de la federación de dardos (WDF) al Reino Unido, nación del vigente campeón, y 66,2 a los Países Bajos. La victoria vale 91,9 puntos de la federación, es decir, 49,0 puntos de puntuación. Un título haría subir a Irlanda del puesto 45 al 41 de la clasificación deportiva y a Filipinas del 63 al 59, y España ganaría un puesto en el rendimiento real (del 9.º al 8.º). La edición 2026-2027 debería sustituir a la de 2026 una vez jugada la final."
+    },
+    "de": {
+     "nom": "PDC-Darts-Weltmeisterschaft",
+     "sport": "Darts",
+     "lieu": "London (Vereinigtes Königreich)",
+     "x": "Im Alexandra Palace wird die zweite Runde der PDC-Weltmeisterschaft von Montag, 21., bis Mittwoch, 23. Dezember, zu Ende gespielt; nach der Weihnachtspause beginnt die dritte Runde am Sonntag, 27. Dezember, vor den Viertelfinals am 1. Januar, den Halbfinals am 2. und dem Finale am Sonntag, 3. Januar 2027. In HSR bringt die Ausgabe 2026 derzeit dem Vereinigten Königreich, der Nation des Titelverteidigers, 183,8 Punkte des Darts-Verbands (WDF) und den Niederlanden 66,2 Punkte. Der Sieg ist 91,9 Verbandspunkte wert, also 49,0 Punkte. Ein Titel brächte Irland in der Sportrangliste von Platz 45 auf Platz 41 und die Philippinen von Platz 63 auf Platz 59, und Spanien gewänne in der tatsächlichen Leistung einen Platz (von Platz 9 auf Platz 8). Die Ausgabe 2026/27 dürfte die von 2026 ersetzen, sobald das Finale gespielt ist."
+    },
+    "pt": {
+     "nom": "Campeonato Mundial PDC de dardos",
+     "sport": "Dardos",
+     "lieu": "Londres (Reino Unido)",
+     "x": "No Alexandra Palace, a segunda rodada do Campeonato Mundial PDC termina de segunda-feira, 21, a quarta-feira, 23 de dezembro; após a pausa de Natal, a terceira rodada começa no domingo, 27 de dezembro, antes das quartas de final em 1º de janeiro, das semifinais no dia 2 e da final no domingo, 3 de janeiro de 2027. Na HSR, a edição de 2026 dá hoje 183,8 pontos da federação de dardos (WDF) ao Reino Unido, nação do atual campeão, e 66,2 aos Países Baixos. A vitória vale 91,9 pontos da federação, ou seja, 49,0 pontos de pontuação. Um título faria a Irlanda subir do 45º para o 41º lugar na classificação esportiva e as Filipinas do 63º para o 59º, e a Espanha ganharia uma posição no desempenho real (do 9º para o 8º). A edição 2026-2027 deverá substituir a de 2026 assim que a final for disputada."
+    },
+    "it": {
+     "nom": "Campionato del mondo PDC di freccette",
+     "sport": "Freccette",
+     "lieu": "Londra (Regno Unito)",
+     "x": "All'Alexandra Palace, il secondo turno del Campionato del mondo PDC si conclude da lunedì 21 a mercoledì 23 dicembre; dopo la pausa natalizia, il terzo turno inizia domenica 27 dicembre, prima dei quarti di finale il 1º gennaio, delle semifinali il 2 e della finale domenica 3 gennaio 2027. In HSR, l'edizione 2026 vale oggi 183,8 punti della federazione delle freccette (WDF) per il Regno Unito, nazione del campione in carica, e 66,2 per i Paesi Bassi. La vittoria vale 91,9 punti della federazione, cioè 49,0 punti di punteggio. Un titolo farebbe salire l'Irlanda dal 45º al 41º posto nella classifica sportiva e le Filippine dal 63º al 59º, e la Spagna guadagnerebbe un posto nella prestazione reale (dal 9º all'8º). L'edizione 2026-2027 dovrebbe sostituire quella del 2026 una volta giocata la finale."
+    },
+    "sources": [
+     {
+      "fr": "Programme et résultats du championnat du monde PDC 2027 (deuxième tour) : Flashscore",
+      "en": "2027 PDC World Championship schedule and results (second round): Flashscore",
+      "es": "Programa y resultados del Campeonato del Mundo PDC 2027 (segunda ronda): Flashscore",
+      "de": "Spielplan und Ergebnisse der PDC-Weltmeisterschaft 2027 (zweite Runde): Flashscore",
+      "pt": "Programação e resultados do Campeonato Mundial PDC 2027 (segunda rodada): Flashscore",
+      "it": "Programma e risultati del Campionato del mondo PDC 2027 (secondo turno): Flashscore",
+      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+     },
+     {
+      "fr": "Dates du championnat du monde PDC 2026-2027 : Sky Sports",
+      "en": "2026/27 PDC World Championship dates: Sky Sports",
+      "es": "Fechas del Campeonato del Mundo PDC 2026-2027: Sky Sports",
+      "de": "Termine der PDC-Weltmeisterschaft 2026/27: Sky Sports",
+      "pt": "Datas do Campeonato Mundial PDC 2026-2027: Sky Sports",
+      "it": "Date del Campionato del mondo PDC 2026-2027: Sky Sports",
+      "u": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time"
+     },
+     {
+      "fr": "HSR, édition de décembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "en": "HSR, December 2026 edition (classement_nations.csv, resultats_competitions.csv)",
+      "es": "HSR, edición de diciembre de 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "de": "HSR, Ausgabe Dezember 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "pt": "HSR, edição de dezembro de 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "it": "HSR, edizione di dicembre 2026 (classement_nations.csv, resultats_competitions.csv)",
+      "u": "https://holosportranking.com/#donnees"
+     }
+    ],
+    "enjeux": {
+     "c": "DARH-WC",
+     "comp": "Championnat du monde PDC 2026 – hommes",
+     "f": "WDF",
+     "pts": 250,
+     "p1": 91.9,
+     "val": 49.0,
+     "w": 0.53,
+     "nations": [
+      {
+       "n": "Royaume-Uni",
+       "engage": true,
+       "pts": 183.8,
+       "s0": 4,
+       "p0": 2,
+       "s_win": 4,
+       "p_win": 2,
+       "s_zero": 4,
+       "p_zero": 2,
+       "ds_win": -48.7,
+       "ds_zero": -97.4
+      },
+      {
+       "n": "Pays-Bas",
+       "engage": true,
+       "pts": 66.2,
+       "s0": 11,
+       "p0": 8,
+       "s_win": 11,
+       "p_win": 8,
+       "s_zero": 11,
+       "p_zero": 8,
+       "ds_win": 13.6,
+       "ds_zero": -35.1
+      },
+      {
+       "n": "Allemagne",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 6,
+       "p0": 7,
+       "s_win": 6,
+       "p_win": 7,
+       "s_zero": 6,
+       "p_zero": 7,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Pologne",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 25,
+       "p0": 24,
+       "s_win": 23,
+       "p_win": 24,
+       "s_zero": 25,
+       "p_zero": 24,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Irlande",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 45,
+       "p0": 53,
+       "s_win": 41,
+       "p_win": 49,
+       "s_zero": 45,
+       "p_zero": 53,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Tchéquie",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 23,
+       "p0": 19,
+       "s_win": 22,
+       "p_win": 19,
+       "s_zero": 23,
+       "p_zero": 19,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Espagne",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 9,
+       "p0": 9,
+       "s_win": 9,
+       "p_win": 8,
+       "s_zero": 9,
+       "p_zero": 9,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Autriche",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 37,
+       "p0": 36,
+       "s_win": 35,
+       "p_win": 36,
+       "s_zero": 37,
+       "p_zero": 36,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      },
+      {
+       "n": "Philippines",
+       "engage": true,
+       "pts": 0.0,
+       "s0": 63,
+       "p0": 68,
+       "s_win": 59,
+       "p_win": 64,
+       "s_zero": 63,
+       "p_zero": 68,
+       "ds_win": 48.7,
+       "ds_zero": -0.0
+      }
+     ]
+    },
+    "fed": "WDF",
+    "pts": 250.0,
+    "tenant": [
+     "Royaume-Uni"
+    ]
+   }
+  ],
+  "ensuite": [
+   {
+    "debut": "2027-01-07",
+    "fin": "2027-02-05",
+    "c": "FBM-AS",
+    "fr": {
+     "nom": "Coupe d'Asie des nations",
+     "sport": "Football",
+     "lieu": "Arabie saoudite (Riyad, Djeddah, Khobar)"
+    },
+    "en": {
+     "nom": "AFC Asian Cup",
+     "sport": "Football",
+     "lieu": "Saudi Arabia (Riyadh, Jeddah, Al-Khobar)"
+    },
+    "es": {
+     "nom": "Copa Asiática",
+     "sport": "Fútbol",
+     "lieu": "Arabia Saudí (Riad, Yeda, Al Jobar)"
+    },
+    "de": {
+     "nom": "Asienmeisterschaft",
+     "sport": "Fußball",
+     "lieu": "Saudi-Arabien (Riad, Dschidda, al-Chubar)"
+    },
+    "pt": {
+     "nom": "Copa da Ásia",
+     "sport": "Futebol",
+     "lieu": "Arábia Saudita (Riad, Jidá, Al-Khobar)"
+    },
+    "it": {
+     "nom": "Coppa d'Asia",
+     "sport": "Calcio",
+     "lieu": "Arabia Saudita (Riad, Gedda, al-Khobar)"
+    },
+    "sources": [
+     {
+      "fr": "Al Jazeera, 26 octobre 2026",
+      "en": "Al Jazeera, 26 October 2026",
+      "es": "Al Jazeera, 26 de octubre de 2026",
+      "de": "Al Jazeera, 26. Oktober 2026",
+      "pt": "Al Jazeera, 26 de outubro de 2026",
+      "it": "Al Jazeera, 26 ottobre 2026",
+      "u": "https://www.aljazeera.com/sports/2026/10/26/saudi-arabia-confirms-january-start-for-asian-cup-2027-despite-attacks"
+     }
+    ],
+    "fed": "FIFA",
+    "pts": 12.0,
+    "tenant": [
+     "Qatar"
+    ]
+   },
+   {
+    "debut": "2027-01-13",
+    "fin": "2027-01-31",
+    "c": "HBH-WC",
+    "fr": {
+     "nom": "Championnat du monde masculin de handball",
+     "sport": "Handball",
+     "lieu": "Allemagne (Munich, Stuttgart, Kiel, Magdebourg, Hanovre, Cologne)"
+    },
+    "en": {
+     "nom": "Men's Handball World Championship",
+     "sport": "Handball",
+     "lieu": "Germany (Munich, Stuttgart, Kiel, Magdeburg, Hanover, Cologne)"
+    },
+    "es": {
+     "nom": "Campeonato del Mundo masculino de balonmano",
+     "sport": "Balonmano",
+     "lieu": "Alemania (Múnich, Stuttgart, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "de": {
+     "nom": "Handball-Weltmeisterschaft der Männer",
+     "sport": "Handball",
+     "lieu": "Deutschland (München, Stuttgart, Kiel, Magdeburg, Hannover, Köln)"
+    },
+    "pt": {
+     "nom": "Campeonato Mundial masculino de handebol",
+     "sport": "Handebol",
+     "lieu": "Alemanha (Munique, Stuttgart, Kiel, Magdeburgo, Hanôver, Colônia)"
+    },
+    "it": {
+     "nom": "Campionato del mondo maschile di pallamano",
+     "sport": "Pallamano",
+     "lieu": "Germania (Monaco di Baviera, Stoccarda, Kiel, Magdeburgo, Hannover, Colonia)"
+    },
+    "sources": [
+     {
+      "fr": "IHF",
+      "en": "IHF",
+      "es": "IHF",
+      "de": "IHF",
+      "pt": "IHF",
+      "it": "IHF",
+      "u": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship"
+     }
+    ],
+    "fed": "IHF",
+    "pts": 250.0,
+    "tenant": [
+     "Danemark"
+    ]
+   },
+   {
+    "debut": "2027-01-17",
+    "fin": "2027-01-31",
+    "c": "TNSH-OPE",
+    "c2": "TNSF-OPE",
+    "fr": {
+     "nom": "Open d'Australie (tableau principal)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australie)"
+    },
+    "en": {
+     "nom": "Australian Open (main draw)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "es": {
+     "nom": "Abierto de Australia (cuadro principal)",
+     "sport": "Tenis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "de": {
+     "nom": "Australian Open (Hauptfeld)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australien)"
+    },
+    "pt": {
+     "nom": "Aberto da Austrália (chave principal)",
+     "sport": "Tênis",
+     "lieu": "Melbourne (Austrália)"
+    },
+    "it": {
+     "nom": "Australian Open (tabellone principale)",
+     "sport": "Tennis",
+     "lieu": "Melbourne (Australia)"
+    },
+    "sources": [
+     {
+      "fr": "Ministry of Sport",
+      "en": "Ministry of Sport",
+      "es": "Ministry of Sport",
+      "de": "Ministry of Sport",
+      "pt": "Ministry of Sport",
+      "it": "Ministry of Sport",
+      "u": "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/"
+     }
+    ],
+    "fed": "ITF",
+    "pts": 46.4,
+    "tenant": [
+     "Espagne",
+     "États-Unis"
+    ]
+   }
+  ],
+  "duel": {
+   "a": "France",
+   "b": "Allemagne",
+   "fr": {
+    "x": "Le 20 décembre, à Katowice (Pologne), la France a battu l'Allemagne 28-18 en finale du championnat d'Europe féminin de handball et retrouvé le titre continental huit ans après. Dans HSR, la France mène aussi : 1re de la performance réelle contre 7e, 3e du classement sportif (4 856,5 points de score contre 3 756), elle marque dans 52 fédérations contre 47 et devance l'Allemagne dans 35 sports, contre 25. Son avance vient surtout du cyclisme, du surf, du badminton, du biathlon et du rugby à XV. L'Allemagne reprend l'avantage en bobsleigh et skeleton, en équitation, en luge, en hockey sur gazon et en nage avec palmes, et elle est 1re mondiale dans 5 sports, contre 3 pour la France."
+   },
+   "en": {
+    "x": "On 20 December in Katowice (Poland), France beat Germany 28-18 in the final of the Women's European Handball Championship, regaining the continental title after eight years. In HSR, France also leads: 1st in overall performance against 7th, 3rd in the sporting ranking (4,856.5 score points against 3,756), it scores in 52 federations against 47 and is ahead of Germany in 35 sports, against 25. Its lead comes mainly from cycling, surfing, badminton, biathlon and rugby union. Germany takes the advantage in bobsleigh and skeleton, equestrian, luge, field hockey and finswimming, and it is world number one in 5 sports, against 3 for France."
+   },
+   "es": {
+    "x": "El 20 de diciembre, en Katowice (Polonia), Francia venció a Alemania por 28-18 en la final del Campeonato de Europa femenino de balonmano y recuperó el título continental ocho años después. En HSR, Francia también va por delante: 1.ª del rendimiento real frente a la 7.ª, 3.ª de la clasificación deportiva (4.856,5 puntos de puntuación frente a 3.756), puntúa en 52 federaciones frente a 47 y supera a Alemania en 35 deportes, frente a 25. Su ventaja procede sobre todo del ciclismo, el surf, el bádminton, el biatlón y el rugby. Alemania toma la delantera en bobsleigh y skeleton, hípica, luge, hockey sobre hierba y natación con aletas, y es número uno mundial en 5 deportes, frente a 3 de Francia."
+   },
+   "de": {
+    "x": "Am 20. Dezember schlug Frankreich in Kattowitz (Polen) Deutschland im Finale der Handball-Europameisterschaft der Frauen mit 28:18 und holte sich den Kontinentaltitel nach acht Jahren zurück. Auch in HSR führt Frankreich: Platz 1 der tatsächlichen Leistung gegenüber Platz 7, Platz 3 der Sportrangliste (4.856,5 Punkte gegenüber 3.756); es punktet in 52 Verbänden gegenüber 47 und liegt in 35 Sportarten vor Deutschland, gegenüber 25. Sein Vorsprung stammt vor allem aus Radsport, Surfen, Badminton, Biathlon und Rugby Union. Deutschland liegt bei Bob und Skeleton, im Pferdesport, im Rennrodeln, im Hockey und im Flossenschwimmen vorn und ist in 5 Sportarten Weltspitze, Frankreich in 3."
+   },
+   "pt": {
+    "x": "Em 20 de dezembro, em Katowice (Polônia), a França venceu a Alemanha por 28-18 na final do Campeonato Europeu feminino de handebol e reconquistou o título continental oito anos depois. Na HSR, a França também lidera: 1ª no desempenho real contra 7ª, 3ª na classificação esportiva (4.856,5 pontos de pontuação contra 3.756), pontua em 52 federações contra 47 e supera a Alemanha em 35 esportes, contra 25. Sua vantagem vem sobretudo do ciclismo, do surfe, do badminton, do biatlo e do rugby union. A Alemanha leva vantagem no bobsled e skeleton, no hipismo, no luge, no hóquei sobre grama e na natação com barbatanas, e é número um mundial em 5 esportes, contra 3 da França."
+   },
+   "it": {
+    "x": "Il 20 dicembre, a Katowice (Polonia), la Francia ha battuto la Germania 28-18 nella finale del Campionato europeo femminile di pallamano, riconquistando il titolo continentale dopo otto anni. Anche in HSR la Francia è avanti: 1ª nella prestazione reale contro la 7ª, 3ª nella classifica sportiva (4.856,5 punti di punteggio contro 3.756), fa punti in 52 federazioni contro 47 e precede la Germania in 35 sport, contro 25. Il suo vantaggio viene soprattutto da ciclismo, surf, badminton, biathlon e rugby a 15. La Germania passa in vantaggio nel bob e skeleton, nell'equitazione, nello slittino, nell'hockey su prato e nel nuoto pinnato, ed è prima al mondo in 5 sport, contro 3 per la Francia."
+   },
+   "sources": [
+    {
+     "fr": "Finale de l'Euro féminin de handball, France-Allemagne 28-18 (Katowice, 20 décembre 2026) : EHF",
+     "en": "Women's EHF EURO final, France v Germany 28-18 (Katowice, 20 December 2026): EHF",
+     "es": "Final del Europeo femenino de balonmano, Francia-Alemania 28-18 (Katowice, 20 de diciembre de 2026): EHF",
+     "de": "Finale der Handball-EM der Frauen, Frankreich – Deutschland 28:18 (Kattowitz, 20. Dezember 2026): EHF",
+     "pt": "Final do Europeu feminino de handebol, França-Alemanha 28-18 (Katowice, 20 de dezembro de 2026): EHF",
+     "it": "Finale dell'Europeo femminile di pallamano, Francia-Germania 28-18 (Katowice, 20 dicembre 2026): EHF",
+     "u": "https://ehfeuro.eurohandball.com/women/2026/news/en/glauser-helps-france-return-to-the-european-throne-after-eight-years/"
+    },
+    {
+     "fr": "HSR, édition de décembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "en": "HSR, December 2026 edition (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "es": "HSR, edición de diciembre de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "de": "HSR, Ausgabe Dezember 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "pt": "HSR, edição de dezembro de 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "it": "HSR, edizione di dicembre 2026 (performance_reelle.csv, classement_nations.csv, classement_femmes_hommes.csv)",
+     "u": "https://holosportranking.com/#donnees"
+    }
+   ],
+   "ia": {
+    "pr": 1,
+    "pri": 98.19,
+    "s": 3,
+    "sc": 4856.5,
+    "ee": 4,
+    "ed": 5,
+    "rf": 4,
+    "rh": 2,
+    "nf": 52,
+    "lead": 3
+   },
+   "ib": {
+    "pr": 7,
+    "pri": 94.88,
+    "s": 6,
+    "sc": 3756,
+    "ee": 9,
+    "ed": 14,
+    "rf": 5,
+    "rh": 7,
+    "nf": 47,
+    "lead": 5
+   },
+   "wa": 35,
+   "wb": 25,
+   "eq": 1,
+   "fa": [
+    {
+     "f": "UCI",
+     "pa": 129.4,
+     "pb": 26.4,
+     "ds": 244.3
+    },
+    {
+     "f": "ISA",
+     "pa": 226.1,
+     "pb": 0,
+     "ds": 221.5
+    },
+    {
+     "f": "BWF",
+     "pa": 93.2,
+     "pb": 0,
+     "ds": 207.9
+    },
+    {
+     "f": "IBU",
+     "pa": 397.7,
+     "pb": 73.3,
+     "ds": 176.2
+    },
+    {
+     "f": "World Rugby",
+     "pa": 128.8,
+     "pb": 0.1,
+     "ds": 161.3
+    }
+   ],
+   "fb": [
+    {
+     "f": "IBSF",
+     "pa": 0,
+     "pb": 644.1,
+     "ds": 334.9
+    },
+    {
+     "f": "FEI",
+     "pa": 96.0,
+     "pb": 329.5,
+     "ds": 257.3
+    },
+    {
+     "f": "FIL",
+     "pa": 0,
+     "pb": 375.4,
+     "ds": 161.7
+    },
+    {
+     "f": "FIH",
+     "pa": 12.9,
+     "pb": 126.6,
+     "ds": 138.6
+    },
+    {
+     "f": "CMAS",
+     "pa": 0,
+     "pb": 139.3,
+     "ds": 113.3
+    }
+   ]
+  }
+ },
+ {
   "id": "2026-12-14",
   "publie": "2026-12-14",
   "du": "2026-12-14",
@@ -584,7 +1150,7 @@
     "pr": 3,
     "pri": 95.81,
     "s": 1,
-    "sc": 6035.3,
+    "sc": 6033.9,
     "ee": 5,
     "ed": 22,
     "rf": 2,
@@ -2052,11 +2618,11 @@
    },
    "ib": {
     "pr": 9,
-    "pri": 92.92,
+    "pri": 93.09,
     "s": 9,
-    "sc": 2508,
+    "sc": 2532.8,
     "ee": 13,
-    "ed": 16,
+    "ed": 15,
     "rf": 12,
     "rh": 9,
     "nf": 37,
@@ -2111,6 +2677,12 @@
      "ds": 140.3
     },
     {
+     "f": "FIPV",
+     "pa": 0,
+     "pb": 493.0,
+     "ds": 115.9
+    },
+    {
      "f": "FIH",
      "pa": 0,
      "pb": 93.6,
@@ -2121,12 +2693,6 @@
      "pa": 21.3,
      "pb": 48.4,
      "ds": 97.8
-    },
-    {
-     "f": "FIPV",
-     "pa": 0,
-     "pb": 387.1,
-     "ds": 91.0
     }
    ]
   }

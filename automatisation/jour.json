@@ -5630,54 +5630,54 @@
    }
   },
   "cejour": {
-   "q": "Q127949",
-   "wq": "Q239528",
-   "annee": 2012,
-   "n": "Singapour",
-   "iso": "sg",
+   "q": "Q601603",
+   "wq": "Q693132",
+   "annee": 2013,
+   "n": "Brésil",
+   "iso": "br",
    "fr": {
-    "t": "Championnat d'Asie du Sud-Est de football 2012",
-    "w": "Équipe de Singapour de football",
-    "date": "22 décembre 2012",
-    "x": "Classement sportif HSR actuel : Singapour, 66e.",
-    "sport": "Football"
+    "t": "Championnat du monde féminin de handball 2013",
+    "w": "Équipe du Brésil féminine de handball",
+    "date": "22 décembre 2013",
+    "x": "Classement HSR actuel en handball : Brésil, 6e (60,0 points sur 1000).",
+    "sport": "Handball"
    },
    "en": {
-    "t": "2012 AFF Suzuki Cup",
-    "w": "Singapore men's national football team",
-    "date": "22 December 2012",
-    "x": "Current HSR sporting ranking: Singapore, 66th.",
-    "sport": "Association football"
+    "t": "2013 World Women's Handball Championship",
+    "w": "Brazil women's national handball team",
+    "date": "22 December 2013",
+    "x": "Current HSR handball ranking: Brazil, 6th (60.0 points out of 1,000).",
+    "sport": "Handball"
    },
-   "lien": "#sport/football",
-   "src": "https://www.wikidata.org/wiki/Q127949",
+   "lien": "#sport/handball",
+   "src": "https://www.wikidata.org/wiki/Q601603",
    "es": {
-    "t": "Copa AFF Suzuki 2012",
-    "w": "Singapur",
-    "date": "22 de diciembre de 2012",
-    "x": "Clasificación deportiva HSR actual: Singapur, 66.ª.",
-    "sport": "Fútbol"
+    "t": "Campeonato Mundial de Balonmano Femenino de 2013",
+    "w": "Brasil",
+    "date": "22 de diciembre de 2013",
+    "x": "Clasificación HSR actual de balonmano: Brasil, 6.ª (60,0 puntos sobre 1000).",
+    "sport": "Balonmano"
    },
    "de": {
-    "t": "ASEAN-Fußballmeisterschaft 2012",
-    "w": "Singapur",
-    "date": "22. Dezember 2012",
-    "x": "Aktuelle HSR-Sportrangliste: Singapur, 66.",
-    "sport": "Fußball"
+    "t": "Handball-Weltmeisterschaft der Frauen 2013",
+    "w": "Brasilien",
+    "date": "22. Dezember 2013",
+    "x": "Aktuelle HSR-Rangliste Handball: Brasilien, 6. (60,0 Punkte von 1000).",
+    "sport": "Handball"
    },
    "pt": {
-    "t": "Copa AFF Suzuki de 2012",
-    "w": "Singapura",
-    "date": "22 de dezembro de 2012",
-    "x": "Classificação esportiva HSR atual: Singapura, 66.ª.",
-    "sport": "Futebol"
+    "t": "Campeonato Mundial de Handebol Feminino de 2013",
+    "w": "Brasil",
+    "date": "22 de dezembro de 2013",
+    "x": "Classificação HSR atual de handebol: Brasil, 6.ª (60,0 pontos em 1000).",
+    "sport": "Andebol"
    },
    "it": {
-    "t": "AFF Suzuki Cup 2012",
-    "w": "Singapore",
-    "date": "22 dicembre 2012",
-    "x": "Classifica sportiva HSR attuale: Singapore, 66ª.",
-    "sport": "Calcio"
+    "t": "Campionato mondiale di pallamano femminile 2013",
+    "w": "Brasile",
+    "date": "22 dicembre 2013",
+    "x": "Classifica HSR attuale – pallamano: Brasile, 6ª (60,0 punti su 1000).",
+    "sport": "Pallamano"
    }
   },
   "share": {
@@ -5707,27 +5707,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2026-12-22/cejour/",
-    "bsky": "Ce jour-là, le 22 décembre 2012 : Championnat d'Asie du Sud-Est de football 2012. Vainqueur : Équipe de Singapour de football.\nhttps://holosportranking.com/jour/2026-12-22/cejour/"
+    "bsky": "Ce jour-là, le 22 décembre 2013 : Championnat du monde féminin de handball 2013. Vainqueur : Équipe du Brésil féminine de handball.\nhttps://holosportranking.com/jour/2026-12-22/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2026-12-22/cejour/",
-    "bsky": "On this day, 22 December 2012: 2012 AFF Suzuki Cup. Winner: Singapore men's national football team.\nhttps://holosportranking.com/en/jour/2026-12-22/cejour/"
+    "bsky": "On this day, 22 December 2013: 2013 World Women's Handball Championship. Winner: Brazil women's national handball team.\nhttps://holosportranking.com/en/jour/2026-12-22/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2026-12-22/cejour/",
-    "bsky": "Un día como hoy, el 22 de diciembre de 2012: Copa AFF Suzuki 2012. Ganador: Singapur.\nhttps://holosportranking.com/es/jour/2026-12-22/cejour/"
+    "bsky": "Un día como hoy, el 22 de diciembre de 2013: Campeonato Mundial de Balonmano Femenino de 2013. Ganador: Brasil.\nhttps://holosportranking.com/es/jour/2026-12-22/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2026-12-22/cejour/",
-    "bsky": "An diesem Tag, 22. Dezember 2012: ASEAN-Fußballmeisterschaft 2012. Sieger: Singapur.\nhttps://holosportranking.com/de/jour/2026-12-22/cejour/"
+    "bsky": "An diesem Tag, 22. Dezember 2013: Handball-Weltmeisterschaft der Frauen 2013. Sieger: Brasilien.\nhttps://holosportranking.com/de/jour/2026-12-22/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2026-12-22/cejour/",
-    "bsky": "Neste dia, 22 de dezembro de 2012: Copa AFF Suzuki de 2012. Vencedor: Singapura.\nhttps://holosportranking.com/pt/jour/2026-12-22/cejour/"
+    "bsky": "Neste dia, 22 de dezembro de 2013: Campeonato Mundial de Handebol Feminino de 2013. Vencedor: Brasil.\nhttps://holosportranking.com/pt/jour/2026-12-22/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2026-12-22/cejour/",
-    "bsky": "Accadde oggi, 22 dicembre 2012: AFF Suzuki Cup 2012. Vincitore: Singapore.\nhttps://holosportranking.com/it/jour/2026-12-22/cejour/"
+    "bsky": "Accadde oggi, 22 dicembre 2013: Campionato mondiale di pallamano femminile 2013. Vincitore: Brasile.\nhttps://holosportranking.com/it/jour/2026-12-22/cejour/"
    }
   }
  },
@@ -9215,54 +9215,54 @@
    }
   },
   "cejour": {
-   "q": "Q1154992",
-   "wq": "Q319008",
-   "annee": 2011,
-   "n": "Chine",
-   "iso": "cn",
+   "q": "Q113486090",
+   "wq": "Q239549",
+   "annee": 2023,
+   "n": "Thaïlande",
+   "iso": "th",
    "fr": {
-    "t": "Masters 2011",
-    "w": "Ding Junhui (Chine)",
-    "date": "16 janvier 2011",
-    "x": "Classement HSR actuel en snooker : Chine, 2e (340,5 points sur 1000).",
-    "sport": "Snooker"
+    "t": "Championnat d'Asie du Sud-Est de football 2022",
+    "w": "Équipe de Thaïlande de football",
+    "date": "16 janvier 2023",
+    "x": "Classement sportif HSR actuel : Thaïlande, 27e.",
+    "sport": "Football"
    },
    "en": {
-    "t": "2011 Masters",
-    "w": "Ding Junhui (China)",
-    "date": "16 January 2011",
-    "x": "Current HSR snooker ranking: China, 2nd (340.5 points out of 1,000).",
-    "sport": "Snooker"
+    "t": "2022 AFF Championship",
+    "w": "Thailand men's national football team",
+    "date": "16 January 2023",
+    "x": "Current HSR sporting ranking: Thailand, 27th.",
+    "sport": "Association football"
    },
-   "lien": "#sport/snooker",
-   "src": "https://www.wikidata.org/wiki/Q1154992",
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q113486090",
    "es": {
-    "t": "Masters de 2011",
-    "w": "Ding Junhui (China)",
-    "date": "16 de enero de 2011",
-    "x": "Clasificación HSR actual de snooker: China, 2.ª (340,5 puntos sobre 1000).",
-    "sport": "Snooker"
+    "t": "Copa Mitsubishi Electric AFF 2022",
+    "w": "Tailandia",
+    "date": "16 de enero de 2023",
+    "x": "Clasificación deportiva HSR actual: Tailandia, 27.ª.",
+    "sport": "Fútbol"
    },
    "de": {
-    "t": "Masters 2011",
-    "w": "Ding Junhui (China)",
-    "date": "16. Januar 2011",
-    "x": "Aktuelle HSR-Rangliste Snooker: China, 2. (340,5 Punkte von 1000).",
-    "sport": "Snooker"
+    "t": "Fußball-Südostasienmeisterschaft 2022",
+    "w": "Thailand",
+    "date": "16. Januar 2023",
+    "x": "Aktuelle HSR-Sportrangliste: Thailand, 27.",
+    "sport": "Fußball"
    },
    "pt": {
-    "t": "2011 Masters",
-    "w": "Ding Junhui (China)",
-    "date": "16 de janeiro de 2011",
-    "x": "Classificação HSR atual de snooker: China, 2.ª (340,5 pontos em 1000).",
-    "sport": "Sinuca inglesa"
+    "t": "Campeonato da ASEAN 2022",
+    "w": "Tailândia",
+    "date": "16 de janeiro de 2023",
+    "x": "Classificação esportiva HSR atual: Tailândia, 27.ª.",
+    "sport": "Futebol"
    },
    "it": {
-    "t": "2011 Masters",
-    "w": "Ding Junhui (Cina)",
-    "date": "16 gennaio 2011",
-    "x": "Classifica HSR attuale – snooker: Cina, 2ª (340,5 punti su 1000).",
-    "sport": "Snooker"
+    "t": "AFF Cup 2022",
+    "w": "Thailandia",
+    "date": "16 gennaio 2023",
+    "x": "Classifica sportiva HSR attuale: Thailandia, 27ª.",
+    "sport": "Calcio"
    }
   },
   "share": {
@@ -9292,27 +9292,27 @@
    },
    "cejour_fr": {
     "u": "https://holosportranking.com/jour/2027-01-16/cejour/",
-    "bsky": "Ce jour-là, le 16 janvier 2011 : Masters 2011. Vainqueur : Ding Junhui (Chine).\nhttps://holosportranking.com/jour/2027-01-16/cejour/"
+    "bsky": "Ce jour-là, le 16 janvier 2023 : Championnat d'Asie du Sud-Est de football 2022. Vainqueur : Équipe de Thaïlande de football.\nhttps://holosportranking.com/jour/2027-01-16/cejour/"
    },
    "cejour_en": {
     "u": "https://holosportranking.com/en/jour/2027-01-16/cejour/",
-    "bsky": "On this day, 16 January 2011: 2011 Masters. Winner: Ding Junhui (China).\nhttps://holosportranking.com/en/jour/2027-01-16/cejour/"
+    "bsky": "On this day, 16 January 2023: 2022 AFF Championship. Winner: Thailand men's national football team.\nhttps://holosportranking.com/en/jour/2027-01-16/cejour/"
    },
    "cejour_es": {
     "u": "https://holosportranking.com/es/jour/2027-01-16/cejour/",
-    "bsky": "Un día como hoy, el 16 de enero de 2011: Masters de 2011. Ganador: Ding Junhui (China).\nhttps://holosportranking.com/es/jour/2027-01-16/cejour/"
+    "bsky": "Un día como hoy, el 16 de enero de 2023: Copa Mitsubishi Electric AFF 2022. Ganador: Tailandia.\nhttps://holosportranking.com/es/jour/2027-01-16/cejour/"
    },
    "cejour_de": {
     "u": "https://holosportranking.com/de/jour/2027-01-16/cejour/",
-    "bsky": "An diesem Tag, 16. Januar 2011: Masters 2011. Sieger: Ding Junhui (China).\nhttps://holosportranking.com/de/jour/2027-01-16/cejour/"
+    "bsky": "An diesem Tag, 16. Januar 2023: Fußball-Südostasienmeisterschaft 2022. Sieger: Thailand.\nhttps://holosportranking.com/de/jour/2027-01-16/cejour/"
    },
    "cejour_pt": {
     "u": "https://holosportranking.com/pt/jour/2027-01-16/cejour/",
-    "bsky": "Neste dia, 16 de janeiro de 2011: 2011 Masters. Vencedor: Ding Junhui (China).\nhttps://holosportranking.com/pt/jour/2027-01-16/cejour/"
+    "bsky": "Neste dia, 16 de janeiro de 2023: Campeonato da ASEAN 2022. Vencedor: Tailândia.\nhttps://holosportranking.com/pt/jour/2027-01-16/cejour/"
    },
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2027-01-16/cejour/",
-    "bsky": "Accadde oggi, 16 gennaio 2011: 2011 Masters. Vincitore: Ding Junhui (Cina).\nhttps://holosportranking.com/it/jour/2027-01-16/cejour/"
+    "bsky": "Accadde oggi, 16 gennaio 2023: AFF Cup 2022. Vincitore: Thailandia.\nhttps://holosportranking.com/it/jour/2027-01-16/cejour/"
    }
   }
  },
@@ -9659,6 +9659,1044 @@
    "cejour_it": {
     "u": "https://holosportranking.com/it/jour/2027-01-18/cejour/",
     "bsky": "Accadde oggi, 18 gennaio 2014: Rally di Monte Carlo 2014. Vincitore: Sébastien Ogier (Francia).\nhttps://holosportranking.com/it/jour/2027-01-18/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-19",
+  "defi": {
+   "type": "q_best_sport",
+   "opts": [
+    {
+     "fr": "Basketball",
+     "en": "Basketball",
+     "n": null,
+     "es": "Baloncesto",
+     "de": "Basketball",
+     "pt": "Basquete",
+     "it": "Pallacanestro"
+    },
+    {
+     "fr": "Football",
+     "en": "Football",
+     "n": null,
+     "es": "Fútbol",
+     "de": "Fußball",
+     "pt": "Futebol",
+     "it": "Calcio"
+    },
+    {
+     "fr": "Lutte",
+     "en": "Wrestling",
+     "n": null,
+     "es": "Lucha",
+     "de": "Ringen",
+     "pt": "Luta olímpica",
+     "it": "Lotta"
+    },
+    {
+     "fr": "Volleyball",
+     "en": "Volleyball",
+     "n": null,
+     "es": "Voleibol",
+     "de": "Volleyball",
+     "pt": "Vôlei",
+     "it": "Pallavolo"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Colombie : quel sport rapporte le plus de points au score de cette nation ?",
+    "x": "Football : 93 points de score, devant haltérophilie (70) et nage avec palmes (56)."
+   },
+   "en": {
+    "q": "Colombia: which sport brings the most points to this nation's score?",
+    "x": "Football: 93 score points, ahead of weightlifting (70) and finswimming (56)."
+   },
+   "lien": "#nation/colombie",
+   "edition": "décembre 2026",
+   "k": "sport",
+   "es": {
+    "q": "Colombia: ¿qué deporte aporta más puntos a la puntuación de esta nación?",
+    "x": "Fútbol: 93 puntos de puntuación, por delante de halterofilia (70) y natación con aletas (56)."
+   },
+   "de": {
+    "q": "Kolumbien: Welche Sportart bringt dieser Nation die meisten Punkte?",
+    "x": "Fußball: 93 Punkte, vor Gewichtheben (70) und Flossenschwimmen (56)."
+   },
+   "pt": {
+    "q": "Colômbia: qual esporte rende mais pontos à pontuação desta nação?",
+    "x": "Futebol: 93 pontos de pontuação, à frente de levantamento de peso (70) e natação com barbatanas (56)."
+   },
+   "it": {
+    "q": "Colombia: quale sport porta più punti al punteggio di questa nazione?",
+    "x": "Calcio: 93 punti di punteggio, davanti a sollevamento pesi (70) e nuoto pinnato (56)."
+   }
+  },
+  "cejour": {
+   "q": "Q12454",
+   "wq": "Q172728",
+   "annee": 1958,
+   "n": "Royaume-Uni",
+   "iso": "gb",
+   "fr": {
+    "t": "Grand Prix automobile d'Argentine 1958",
+    "w": "Stirling Moss (Royaume-Uni)",
+    "date": "19 janvier 1958",
+    "x": "Classement sportif HSR actuel : Royaume-Uni, 4e.",
+    "sport": "Course automobile"
+   },
+   "en": {
+    "t": "1958 Argentine Grand Prix",
+    "w": "Stirling Moss (United Kingdom)",
+    "date": "19 January 1958",
+    "x": "Current HSR sporting ranking: United Kingdom, 4th.",
+    "sport": "Auto racing"
+   },
+   "lien": "#nation/royaume-uni",
+   "src": "https://www.wikidata.org/wiki/Q12454",
+   "es": {
+    "t": "Gran Premio de Argentina de 1958",
+    "w": "Stirling Moss (Reino Unido)",
+    "date": "19 de enero de 1958",
+    "x": "Clasificación deportiva HSR actual: Reino Unido, 4.ª.",
+    "sport": "Automovilismo"
+   },
+   "de": {
+    "t": "Großer Preis von Argentinien 1958",
+    "w": "Stirling Moss (Vereinigtes Königreich)",
+    "date": "19. Januar 1958",
+    "x": "Aktuelle HSR-Sportrangliste: Vereinigtes Königreich, 4.",
+    "sport": "Automobilsport"
+   },
+   "pt": {
+    "t": "Grande Prémio da Argentina de 1958",
+    "w": "Stirling Moss (Reino Unido)",
+    "date": "19 de janeiro de 1958",
+    "x": "Classificação esportiva HSR atual: Reino Unido, 4.ª.",
+    "sport": "Automobilismo"
+   },
+   "it": {
+    "t": "Gran Premio d'Argentina 1958",
+    "w": "Stirling Moss (Regno Unito)",
+    "date": "19 gennaio 1958",
+    "x": "Classifica sportiva HSR attuale: Regno Unito, 4ª.",
+    "sport": "Corsa automobilistica"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-19/defi/",
+    "bsky": "Le défi du jour HSR : Colombie : quel sport rapporte le plus de points au score de cette nation ?\nA) Basketball B) Football C) Lutte D) Volleyball\nRéponse : https://holosportranking.com/jour/2027-01-19/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-19/defi/",
+    "bsky": "Daily challenge HSR: Colombia: which sport brings the most points to this nation's score?\nA) Basketball B) Football C) Wrestling D) Volleyball\nAnswer: https://holosportranking.com/en/jour/2027-01-19/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-19/defi/",
+    "bsky": "El reto del día HSR: Colombia: ¿qué deporte aporta más puntos a la puntuación de esta nación?\nA) Baloncesto B) Fútbol C) Lucha D) Voleibol\nRespuesta: https://holosportranking.com/es/jour/2027-01-19/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-19/defi/",
+    "bsky": "Die Frage des Tages HSR: Kolumbien: Welche Sportart bringt dieser Nation die meisten Punkte?\nA) Basketball B) Fußball C) Ringen D) Volleyball\nAntwort: https://holosportranking.com/de/jour/2027-01-19/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-19/defi/",
+    "bsky": "O desafio do dia HSR: Colômbia: qual esporte rende mais pontos à pontuação desta nação?\nA) Basquete B) Futebol C) Luta olímpica D) Vôlei\nResposta: https://holosportranking.com/pt/jour/2027-01-19/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-19/defi/",
+    "bsky": "La sfida del giorno HSR: Colombia: quale sport porta più punti al punteggio di questa nazione?\nA) Pallacanestro B) Calcio C) Lotta D) Pallavolo\nRisposta: https://holosportranking.com/it/jour/2027-01-19/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-19/cejour/",
+    "bsky": "Ce jour-là, le 19 janvier 1958 : Grand Prix automobile d'Argentine 1958. Vainqueur : Stirling Moss (Royaume-Uni).\nhttps://holosportranking.com/jour/2027-01-19/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-19/cejour/",
+    "bsky": "On this day, 19 January 1958: 1958 Argentine Grand Prix. Winner: Stirling Moss (United Kingdom).\nhttps://holosportranking.com/en/jour/2027-01-19/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-19/cejour/",
+    "bsky": "Un día como hoy, el 19 de enero de 1958: Gran Premio de Argentina de 1958. Ganador: Stirling Moss (Reino Unido).\nhttps://holosportranking.com/es/jour/2027-01-19/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-19/cejour/",
+    "bsky": "An diesem Tag, 19. Januar 1958: Großer Preis von Argentinien 1958. Sieger: Stirling Moss (Vereinigtes Königreich).\nhttps://holosportranking.com/de/jour/2027-01-19/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-19/cejour/",
+    "bsky": "Neste dia, 19 de janeiro de 1958: Grande Prémio da Argentina de 1958. Vencedor: Stirling Moss (Reino Unido).\nhttps://holosportranking.com/pt/jour/2027-01-19/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-19/cejour/",
+    "bsky": "Accadde oggi, 19 gennaio 1958: Gran Premio d'Argentina 1958. Vincitore: Stirling Moss (Regno Unito).\nhttps://holosportranking.com/it/jour/2027-01-19/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-20",
+  "defi": {
+   "type": "q_demo",
+   "opts": [
+    {
+     "fr": "Égypte",
+     "en": "Egypt",
+     "n": "Égypte",
+     "es": "Egipto",
+     "de": "Ägypten",
+     "pt": "Egito",
+     "it": "Egitto"
+    },
+    {
+     "fr": "Canada",
+     "en": "Canada",
+     "n": "Canada",
+     "es": "Canadá",
+     "de": "Kanada",
+     "pt": "Canadá",
+     "it": "Canada"
+    },
+    {
+     "fr": "Fidji",
+     "en": "Fiji",
+     "n": "Fidji",
+     "es": "Fiyi",
+     "de": "Fidschi",
+     "pt": "Fiji",
+     "it": "Figi"
+    },
+    {
+     "fr": "Brésil",
+     "en": "Brazil",
+     "n": "Brésil",
+     "es": "Brasil",
+     "de": "Brasilien",
+     "pt": "Brasil",
+     "it": "Brasile"
+    }
+   ],
+   "ok": 1,
+   "fr": {
+    "q": "Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?",
+    "x": "Efficience démographique : Canada 21e, Fidji 35e, Brésil 52e, Égypte 66e. Canada : indice 298 (100 = ce qu'on attend d'un pays de cette population)."
+   },
+   "en": {
+    "q": "Which of these nations achieves the most relative to its population?",
+    "x": "Demographic efficiency: Canada 21st, Fiji 35th, Brazil 52nd, Egypt 66th. Index of Canada: 298 (100 = what is expected from a country of this population)."
+   },
+   "lien": "#demographie",
+   "edition": "décembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones obtiene más resultados en relación con su población?",
+    "x": "Eficiencia demográfica: Canadá 21.ª, Fiyi 35.ª, Brasil 52.ª, Egipto 66.ª. Índice de Canadá: 298 (100 = lo esperado de un país con esa población)."
+   },
+   "de": {
+    "q": "Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?",
+    "x": "Demografische Effizienz: Kanada 21., Fidschi 35., Brasilien 52., Ägypten 66. Index von Kanada: 298 (100 = was man von einem Land dieser Bevölkerungsgröße erwartet)."
+   },
+   "pt": {
+    "q": "Qual destas nações obtém mais resultados em relação à sua população?",
+    "x": "Eficiência demográfica: Canadá 21.ª, Fiji 35.ª, Brasil 52.ª, Egito 66.ª. Canadá: índice 298 (100 = o esperado de um país com essa população)."
+   },
+   "it": {
+    "q": "Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?",
+    "x": "Efficienza demografica: Canada 21ª, Figi 35ª, Brasile 52ª, Egitto 66ª. Canada: indice 298 (100 = quanto ci si aspetta da un paese con questa popolazione)."
+   }
+  },
+  "cejour": {
+   "q": "Q2527577",
+   "wq": "Q1423587",
+   "annee": 2012,
+   "n": "Tunisie",
+   "iso": "tn",
+   "fr": {
+    "t": "Championnat d'Afrique des nations masculin de handball 2012",
+    "w": "Équipe de Tunisie masculine de handball",
+    "date": "20 janvier 2012",
+    "x": "Classement sportif HSR actuel : Tunisie, 51e.",
+    "sport": "Handball"
+   },
+   "en": {
+    "t": "2012 African Men's Handball Championship",
+    "w": "Tunisia men's national handball team",
+    "date": "20 January 2012",
+    "x": "Current HSR sporting ranking: Tunisia, 51st.",
+    "sport": "Handball"
+   },
+   "lien": "#sport/handball",
+   "src": "https://www.wikidata.org/wiki/Q2527577",
+   "es": {
+    "t": "Campeonato Africano de Balonmano Masculino de 2012",
+    "w": "Túnez",
+    "date": "20 de enero de 2012",
+    "x": "Clasificación deportiva HSR actual: Túnez, 51.ª.",
+    "sport": "Balonmano"
+   },
+   "de": {
+    "t": "2012 African Men's Handball Championship",
+    "w": "Tunesien",
+    "date": "20. Januar 2012",
+    "x": "Aktuelle HSR-Sportrangliste: Tunesien, 51.",
+    "sport": "Handball"
+   },
+   "pt": {
+    "t": "2012 African Men's Handball Championship",
+    "w": "Tunísia",
+    "date": "20 de janeiro de 2012",
+    "x": "Classificação esportiva HSR atual: Tunísia, 51.ª.",
+    "sport": "Andebol"
+   },
+   "it": {
+    "t": "Campionato africano di pallamano maschile 2012",
+    "w": "Tunisia",
+    "date": "20 gennaio 2012",
+    "x": "Classifica sportiva HSR attuale: Tunisia, 51ª.",
+    "sport": "Pallamano"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-20/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations obtient le plus de résultats par rapport à sa population ?\nA) Égypte B) Canada C) Fidji D) Brésil\nRéponse : https://holosportranking.com/jour/2027-01-20/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-20/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations achieves the most relative to its population?\nA) Egypt B) Canada C) Fiji D) Brazil\nAnswer: https://holosportranking.com/en/jour/2027-01-20/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-20/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones obtiene más resultados en relación con su población?\nA) Egipto B) Canadá C) Fiyi D) Brasil\nRespuesta: https://holosportranking.com/es/jour/2027-01-20/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-20/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen erzielt im Verhältnis zu ihrer Bevölkerung die meisten Erfolge?\nA) Ägypten B) Kanada C) Fidschi D) Brasilien\nAntwort: https://holosportranking.com/de/jour/2027-01-20/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-20/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações obtém mais resultados em relação à sua população?\nA) Egito B) Canadá C) Fiji D) Brasil\nResposta: https://holosportranking.com/pt/jour/2027-01-20/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-20/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni ottiene più risultati rispetto alla sua popolazione?\nA) Egitto B) Canada C) Figi D) Brasile\nRisposta: https://holosportranking.com/it/jour/2027-01-20/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-20/cejour/",
+    "bsky": "Ce jour-là, le 20 janvier 2012 : Championnat d'Afrique des nations masculin de handball 2012. Vainqueur : Équipe de Tunisie masculine de handball.\nhttps://holosportranking.com/jour/2027-01-20/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-20/cejour/",
+    "bsky": "On this day, 20 January 2012: 2012 African Men's Handball Championship. Winner: Tunisia men's national handball team.\nhttps://holosportranking.com/en/jour/2027-01-20/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-20/cejour/",
+    "bsky": "Un día como hoy, el 20 de enero de 2012: Campeonato Africano de Balonmano Masculino de 2012. Ganador: Túnez.\nhttps://holosportranking.com/es/jour/2027-01-20/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-20/cejour/",
+    "bsky": "An diesem Tag, 20. Januar 2012: 2012 African Men's Handball Championship. Sieger: Tunesien.\nhttps://holosportranking.com/de/jour/2027-01-20/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-20/cejour/",
+    "bsky": "Neste dia, 20 de janeiro de 2012: 2012 African Men's Handball Championship. Vencedor: Tunísia.\nhttps://holosportranking.com/pt/jour/2027-01-20/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-20/cejour/",
+    "bsky": "Accadde oggi, 20 gennaio 2012: Campionato africano di pallamano maschile 2012. Vincitore: Tunisia.\nhttps://holosportranking.com/it/jour/2027-01-20/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-21",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Espagne",
+     "en": "Spain",
+     "n": "Espagne",
+     "es": "España",
+     "de": "Spanien",
+     "pt": "Espanha",
+     "it": "Spagna"
+    },
+    {
+     "fr": "Corée du Sud",
+     "en": "South Korea",
+     "n": "Corée du Sud",
+     "es": "Corea del Sur",
+     "de": "Südkorea",
+     "pt": "Coreia do Sul",
+     "it": "Corea del Sud"
+    },
+    {
+     "fr": "Azerbaïdjan",
+     "en": "Azerbaijan",
+     "n": "Azerbaïdjan",
+     "es": "Azerbaiyán",
+     "de": "Aserbaidschan",
+     "pt": "Azerbaijão",
+     "it": "Azerbaigian"
+    },
+    {
+     "fr": "Japon",
+     "en": "Japan",
+     "n": "Japon",
+     "es": "Japón",
+     "de": "Japan",
+     "pt": "Japão",
+     "it": "Giappone"
+    }
+   ],
+   "ok": 3,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en judo dans le classement HSR ?",
+    "x": "Classement HSR en judo : 1re Japon (202,3 points sur 1000), 2e France (109,9), 3e Azerbaïdjan (78,4)."
+   },
+   "en": {
+    "q": "Which nation is world number one in judo in the HSR ranking?",
+    "x": "HSR judo ranking: 1st Japan (202.3 points out of 1,000), 2nd France (109.9), 3rd Azerbaijan (78.4)."
+   },
+   "lien": "#sport/judo",
+   "edition": "décembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en judo en la clasificación HSR?",
+    "x": "Clasificación HSR de judo: 1.ª Japón (202,3 puntos sobre 1000), 2.ª Francia (109,9), 3.ª Azerbaiyán (78,4)."
+   },
+   "de": {
+    "q": "Judo: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Judo: 1. Japan (202,3 Punkte von 1000), 2. Frankreich (109,9), 3. Aserbaidschan (78,4)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em judô na classificação HSR?",
+    "x": "Classificação HSR de judô: 1.ª Japão (202,3 pontos em 1000), 2.ª França (109,9), 3.ª Azerbaijão (78,4)."
+   },
+   "it": {
+    "q": "Judo: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – judo: 1ª Giappone (202,3 punti su 1000), 2ª Francia (109,9), 3ª Azerbaigian (78,4)."
+   }
+  },
+  "cejour": {
+   "q": "Q729693",
+   "wq": "Q257411",
+   "annee": 1962,
+   "n": "Éthiopie",
+   "iso": "et",
+   "fr": {
+    "t": "Coupe d'Afrique des nations de football 1962",
+    "w": "Équipe d'Éthiopie de football",
+    "date": "21 janvier 1962",
+    "x": "Classement sportif HSR actuel : Éthiopie, 84e.",
+    "sport": "Football"
+   },
+   "en": {
+    "t": "1962 African Cup of Nations",
+    "w": "Ethiopia men's national football team",
+    "date": "21 January 1962",
+    "x": "Current HSR sporting ranking: Ethiopia, 84th.",
+    "sport": "Association football"
+   },
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q729693",
+   "es": {
+    "t": "Copa Africana de Naciones 1962",
+    "w": "Etiopía",
+    "date": "21 de enero de 1962",
+    "x": "Clasificación deportiva HSR actual: Etiopía, 84.ª.",
+    "sport": "Fútbol"
+   },
+   "de": {
+    "t": "Fußball-Afrikameisterschaft 1962",
+    "w": "Äthiopien",
+    "date": "21. Januar 1962",
+    "x": "Aktuelle HSR-Sportrangliste: Äthiopien, 84.",
+    "sport": "Fußball"
+   },
+   "pt": {
+    "t": "Campeonato Africano das Nações de 1962",
+    "w": "Etiópia",
+    "date": "21 de janeiro de 1962",
+    "x": "Classificação esportiva HSR atual: Etiópia, 84.ª.",
+    "sport": "Futebol"
+   },
+   "it": {
+    "t": "Coppa delle Nazioni Africane 1962",
+    "w": "Etiopia",
+    "date": "21 gennaio 1962",
+    "x": "Classifica sportiva HSR attuale: Etiopia, 84ª.",
+    "sport": "Calcio"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-21/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en judo dans le classement HSR ?\nA) Espagne B) Corée du Sud C) Azerbaïdjan D) Japon\nRéponse : https://holosportranking.com/jour/2027-01-21/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-21/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in judo in the HSR ranking?\nA) Spain B) South Korea C) Azerbaijan D) Japan\nAnswer: https://holosportranking.com/en/jour/2027-01-21/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-21/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en judo en la clasificación HSR?\nA) España B) Corea del Sur C) Azerbaiyán D) Japón\nRespuesta: https://holosportranking.com/es/jour/2027-01-21/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-21/defi/",
+    "bsky": "Die Frage des Tages HSR: Judo: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Spanien B) Südkorea C) Aserbaidschan D) Japan\nAntwort: https://holosportranking.com/de/jour/2027-01-21/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-21/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em judô na classificação HSR?\nA) Espanha B) Coreia do Sul C) Azerbaijão D) Japão\nResposta: https://holosportranking.com/pt/jour/2027-01-21/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-21/defi/",
+    "bsky": "La sfida del giorno HSR: Judo: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Spagna B) Corea del Sud C) Azerbaigian D) Giappone\nRisposta: https://holosportranking.com/it/jour/2027-01-21/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-21/cejour/",
+    "bsky": "Ce jour-là, le 21 janvier 1962 : Coupe d'Afrique des nations de football 1962. Vainqueur : Équipe d'Éthiopie de football.\nhttps://holosportranking.com/jour/2027-01-21/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-21/cejour/",
+    "bsky": "On this day, 21 January 1962: 1962 African Cup of Nations. Winner: Ethiopia men's national football team.\nhttps://holosportranking.com/en/jour/2027-01-21/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-21/cejour/",
+    "bsky": "Un día como hoy, el 21 de enero de 1962: Copa Africana de Naciones 1962. Ganador: Etiopía.\nhttps://holosportranking.com/es/jour/2027-01-21/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-21/cejour/",
+    "bsky": "An diesem Tag, 21. Januar 1962: Fußball-Afrikameisterschaft 1962. Sieger: Äthiopien.\nhttps://holosportranking.com/de/jour/2027-01-21/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-21/cejour/",
+    "bsky": "Neste dia, 21 de janeiro de 1962: Campeonato Africano das Nações de 1962. Vencedor: Etiópia.\nhttps://holosportranking.com/pt/jour/2027-01-21/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-21/cejour/",
+    "bsky": "Accadde oggi, 21 gennaio 1962: Coppa delle Nazioni Africane 1962. Vincitore: Etiopia.\nhttps://holosportranking.com/it/jour/2027-01-21/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-22",
+  "defi": {
+   "type": "q_count",
+   "opts": [
+    {
+     "fr": "20",
+     "en": "20",
+     "n": null,
+     "es": "20",
+     "de": "20",
+     "pt": "20",
+     "it": "20"
+    },
+    {
+     "fr": "35",
+     "en": "35",
+     "n": null,
+     "es": "35",
+     "de": "35",
+     "pt": "35",
+     "it": "35"
+    },
+    {
+     "fr": "15",
+     "en": "15",
+     "n": null,
+     "es": "15",
+     "de": "15",
+     "pt": "15",
+     "it": "15"
+    },
+    {
+     "fr": "26",
+     "en": "26",
+     "n": null,
+     "es": "26",
+     "de": "26",
+     "pt": "26",
+     "it": "26"
+    }
+   ],
+   "ok": 0,
+   "fr": {
+    "q": "Turquie : dans combien de fédérations sportives cette nation marque-t-elle des points ?",
+    "x": "20 fédérations sur les 81 dont HSR répartit les points. Rang au classement sportif : 33e."
+   },
+   "en": {
+    "q": "Türkiye: in how many sports federations does this nation score points?",
+    "x": "20 federations out of the 81 whose points HSR distributes. Rank in the sporting ranking: 33rd."
+   },
+   "lien": "#nation/turquie",
+   "edition": "décembre 2026",
+   "k": "num",
+   "es": {
+    "q": "Turquía: ¿en cuántas federaciones deportivas puntúa esta nación?",
+    "x": "20 federaciones de las 81 cuyos puntos reparte HSR. Puesto en la clasificación deportiva: 33.º."
+   },
+   "de": {
+    "q": "Türkei: In wie vielen Sportverbänden punktet diese Nation?",
+    "x": "20 von 81 Verbänden, deren Punkte HSR verteilt. Rang in der Sportrangliste: 33."
+   },
+   "pt": {
+    "q": "Turquia: em quantas federações esportivas esta nação marca pontos?",
+    "x": "20 federações das 81 cujos pontos a HSR distribui. Posição na classificação esportiva: 33.º."
+   },
+   "it": {
+    "q": "Turchia: in quante federazioni sportive questa nazione fa punti?",
+    "x": "20 federazioni sulle 81 di cui HSR ripartisce i punti. Posizione nella classifica sportiva: 33º."
+   }
+  },
+  "cejour": {
+   "q": "Q2093048",
+   "wq": "Q757014",
+   "annee": 1995,
+   "n": "Brésil",
+   "iso": "br",
+   "fr": {
+    "t": "Sudamericano Femenino 1995",
+    "w": "Équipe du Brésil féminine de football",
+    "date": "22 janvier 1995",
+    "x": "Classement HSR actuel en football : Brésil, 2e (104,3 points sur 1000).",
+    "sport": "Football"
+   },
+   "en": {
+    "t": "1995 South American Women's Football Championship",
+    "w": "Brazil women's national football team",
+    "date": "22 January 1995",
+    "x": "Current HSR football ranking: Brazil, 2nd (104.3 points out of 1,000).",
+    "sport": "Association football"
+   },
+   "lien": "#sport/football",
+   "src": "https://www.wikidata.org/wiki/Q2093048",
+   "es": {
+    "t": "Campeonato Sudamericano Femenino de 1995",
+    "w": "Brasil",
+    "date": "22 de enero de 1995",
+    "x": "Clasificación HSR actual de fútbol: Brasil, 2.ª (104,3 puntos sobre 1000).",
+    "sport": "Fútbol"
+   },
+   "de": {
+    "t": "Fußball-Südamerikameisterschaft der Frauen 1995",
+    "w": "Brasilien",
+    "date": "22. Januar 1995",
+    "x": "Aktuelle HSR-Rangliste Fußball: Brasilien, 2. (104,3 Punkte von 1000).",
+    "sport": "Fußball"
+   },
+   "pt": {
+    "t": "Campeonato Sul-Americano de Futebol Feminino de 1995",
+    "w": "Brasil",
+    "date": "22 de janeiro de 1995",
+    "x": "Classificação HSR atual de futebol: Brasil, 2.ª (104,3 pontos em 1000).",
+    "sport": "Futebol"
+   },
+   "it": {
+    "t": "Campionato sudamericano di calcio femminile 1995",
+    "w": "Brasile",
+    "date": "22 gennaio 1995",
+    "x": "Classifica HSR attuale – calcio: Brasile, 2ª (104,3 punti su 1000).",
+    "sport": "Calcio"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-22/defi/",
+    "bsky": "Le défi du jour HSR : Turquie : dans combien de fédérations sportives cette nation marque-t-elle des points ?\nA) 20 B) 35 C) 15 D) 26\nRéponse : https://holosportranking.com/jour/2027-01-22/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-22/defi/",
+    "bsky": "Daily challenge HSR: Türkiye: in how many sports federations does this nation score points?\nA) 20 B) 35 C) 15 D) 26\nAnswer: https://holosportranking.com/en/jour/2027-01-22/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-22/defi/",
+    "bsky": "El reto del día HSR: Turquía: ¿en cuántas federaciones deportivas puntúa esta nación?\nA) 20 B) 35 C) 15 D) 26\nRespuesta: https://holosportranking.com/es/jour/2027-01-22/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-22/defi/",
+    "bsky": "Die Frage des Tages HSR: Türkei: In wie vielen Sportverbänden punktet diese Nation?\nA) 20 B) 35 C) 15 D) 26\nAntwort: https://holosportranking.com/de/jour/2027-01-22/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-22/defi/",
+    "bsky": "O desafio do dia HSR: Turquia: em quantas federações esportivas esta nação marca pontos?\nA) 20 B) 35 C) 15 D) 26\nResposta: https://holosportranking.com/pt/jour/2027-01-22/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-22/defi/",
+    "bsky": "La sfida del giorno HSR: Turchia: in quante federazioni sportive questa nazione fa punti?\nA) 20 B) 35 C) 15 D) 26\nRisposta: https://holosportranking.com/it/jour/2027-01-22/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-22/cejour/",
+    "bsky": "Ce jour-là, le 22 janvier 1995 : Sudamericano Femenino 1995. Vainqueur : Équipe du Brésil féminine de football.\nhttps://holosportranking.com/jour/2027-01-22/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-22/cejour/",
+    "bsky": "On this day, 22 January 1995: 1995 South American Women's Football Championship. Winner: Brazil women's national football team.\nhttps://holosportranking.com/en/jour/2027-01-22/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-22/cejour/",
+    "bsky": "Un día como hoy, el 22 de enero de 1995: Campeonato Sudamericano Femenino de 1995. Ganador: Brasil.\nhttps://holosportranking.com/es/jour/2027-01-22/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-22/cejour/",
+    "bsky": "An diesem Tag, 22. Januar 1995: Fußball-Südamerikameisterschaft der Frauen 1995. Sieger: Brasilien.\nhttps://holosportranking.com/de/jour/2027-01-22/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-22/cejour/",
+    "bsky": "Neste dia, 22 de janeiro de 1995: Campeonato Sul-Americano de Futebol Feminino de 1995. Vencedor: Brasil.\nhttps://holosportranking.com/pt/jour/2027-01-22/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-22/cejour/",
+    "bsky": "Accadde oggi, 22 gennaio 1995: Campionato sudamericano di calcio femminile 1995. Vincitore: Brasile.\nhttps://holosportranking.com/it/jour/2027-01-22/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-23",
+  "defi": {
+   "type": "q_fem",
+   "opts": [
+    {
+     "fr": "Mexique",
+     "en": "Mexico",
+     "n": "Mexique",
+     "es": "México",
+     "de": "Mexiko",
+     "pt": "México",
+     "it": "Messico"
+    },
+    {
+     "fr": "Espagne",
+     "en": "Spain",
+     "n": "Espagne",
+     "es": "España",
+     "de": "Spanien",
+     "pt": "Espanha",
+     "it": "Spagna"
+    },
+    {
+     "fr": "Italie",
+     "en": "Italy",
+     "n": "Italie",
+     "es": "Italia",
+     "de": "Italien",
+     "pt": "Itália",
+     "it": "Italia"
+    },
+    {
+     "fr": "Japon",
+     "en": "Japan",
+     "n": "Japon",
+     "es": "Japón",
+     "de": "Japan",
+     "pt": "Japão",
+     "it": "Giappone"
+    }
+   ],
+   "ok": 3,
+   "fr": {
+    "q": "Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?",
+    "x": "Classement féminin : Japon 3e, Italie 7e, Espagne 12e, Mexique 29e."
+   },
+   "en": {
+    "q": "Which of these nations ranks highest in the HSR women's ranking?",
+    "x": "Women's ranking: Japan 3rd, Italy 7th, Spain 12th, Mexico 29th."
+   },
+   "lien": "#genre",
+   "edition": "décembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?",
+    "x": "Clasificación femenina: Japón 3.ª, Italia 7.ª, España 12.ª, México 29.ª."
+   },
+   "de": {
+    "q": "Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?",
+    "x": "Frauenrangliste: Japan 3., Italien 7., Spanien 12., Mexiko 29."
+   },
+   "pt": {
+    "q": "Qual destas nações está mais bem classificada na classificação feminina HSR?",
+    "x": "Classificação feminina: Japão 3.ª, Itália 7.ª, Espanha 12.ª, México 29.ª."
+   },
+   "it": {
+    "q": "Quale di queste nazioni è meglio classificata nella classifica femminile HSR?",
+    "x": "Classifica femminile: Giappone 3ª, Italia 7ª, Spagna 12ª, Messico 29ª."
+   }
+  },
+  "cejour": {
+   "q": "Q692193",
+   "wq": "Q207723",
+   "annee": 2002,
+   "n": "Ukraine",
+   "iso": "ua",
+   "fr": {
+    "t": "Championnat du monde de la Fédération internationale des échecs 2001-2002",
+    "w": "Ruslan Ponomariov (Ukraine)",
+    "date": "23 janvier 2002",
+    "x": "Classement HSR actuel en échecs : Ukraine, 11e (26,6 points sur 1000).",
+    "sport": "Échecs"
+   },
+   "en": {
+    "t": "FIDE World Chess Championship 2002",
+    "w": "Ruslan Ponomariov (Ukraine)",
+    "date": "23 January 2002",
+    "x": "Current HSR chess ranking: Ukraine, 11th (26.6 points out of 1,000).",
+    "sport": "Chess"
+   },
+   "lien": "#sport/echecs",
+   "src": "https://www.wikidata.org/wiki/Q692193",
+   "es": {
+    "t": "Campeonato Mundial de Ajedrez 2001/02",
+    "w": "Ruslán Ponomariov (Ucrania)",
+    "date": "23 de enero de 2002",
+    "x": "Clasificación HSR actual de ajedrez: Ucrania, 11.ª (26,6 puntos sobre 1000).",
+    "sport": "Ajedrez"
+   },
+   "de": {
+    "t": "FIDE-Schachweltmeisterschaft 2002",
+    "w": "Ruslan Ponomarjow (Ukraine)",
+    "date": "23. Januar 2002",
+    "x": "Aktuelle HSR-Rangliste Schach: Ukraine, 11. (26,6 Punkte von 1000).",
+    "sport": "Schach"
+   },
+   "pt": {
+    "t": "Campeonato Mundial de Xadrez de 2002",
+    "w": "Ruslan Ponomariov (Ucrânia)",
+    "date": "23 de janeiro de 2002",
+    "x": "Classificação HSR atual de xadrez: Ucrânia, 11.ª (26,6 pontos em 1000).",
+    "sport": "Xadrez"
+   },
+   "it": {
+    "t": "Campionato del mondo di scacchi FIDE 2002",
+    "w": "Ruslan Ponomarёv (Ucraina)",
+    "date": "23 gennaio 2002",
+    "x": "Classifica HSR attuale – scacchi: Ucraina, 11ª (26,6 punti su 1000).",
+    "sport": "Scacchi"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-23/defi/",
+    "bsky": "Le défi du jour HSR : Laquelle de ces nations est la mieux classée dans le classement féminin HSR ?\nA) Mexique B) Espagne C) Italie D) Japon\nRéponse : https://holosportranking.com/jour/2027-01-23/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-23/defi/",
+    "bsky": "Daily challenge HSR: Which of these nations ranks highest in the HSR women's ranking?\nA) Mexico B) Spain C) Italy D) Japan\nAnswer: https://holosportranking.com/en/jour/2027-01-23/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-23/defi/",
+    "bsky": "El reto del día HSR: ¿Cuál de estas naciones está mejor clasificada en la clasificación femenina HSR?\nA) México B) España C) Italia D) Japón\nRespuesta: https://holosportranking.com/es/jour/2027-01-23/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-23/defi/",
+    "bsky": "Die Frage des Tages HSR: Welche dieser Nationen steht in der HSR-Frauenrangliste am weitesten vorn?\nA) Mexiko B) Spanien C) Italien D) Japan\nAntwort: https://holosportranking.com/de/jour/2027-01-23/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-23/defi/",
+    "bsky": "O desafio do dia HSR: Qual destas nações está mais bem classificada na classificação feminina HSR?\nA) México B) Espanha C) Itália D) Japão\nResposta: https://holosportranking.com/pt/jour/2027-01-23/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-23/defi/",
+    "bsky": "La sfida del giorno HSR: Quale di queste nazioni è meglio classificata nella classifica femminile HSR?\nA) Messico B) Spagna C) Italia D) Giappone\nRisposta: https://holosportranking.com/it/jour/2027-01-23/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-23/cejour/",
+    "bsky": "Ce jour-là, le 23 janvier 2002 : Championnat du monde de la Fédération internationale des échecs 2001-2002. Vainqueur : Ruslan Ponomariov (Ukraine).\nhttps://holosportranking.com/jour/2027-01-23/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-23/cejour/",
+    "bsky": "On this day, 23 January 2002: FIDE World Chess Championship 2002. Winner: Ruslan Ponomariov (Ukraine).\nhttps://holosportranking.com/en/jour/2027-01-23/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-23/cejour/",
+    "bsky": "Un día como hoy, el 23 de enero de 2002: Campeonato Mundial de Ajedrez 2001/02. Ganador: Ruslán Ponomariov (Ucrania).\nhttps://holosportranking.com/es/jour/2027-01-23/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-23/cejour/",
+    "bsky": "An diesem Tag, 23. Januar 2002: FIDE-Schachweltmeisterschaft 2002. Sieger: Ruslan Ponomarjow (Ukraine).\nhttps://holosportranking.com/de/jour/2027-01-23/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-23/cejour/",
+    "bsky": "Neste dia, 23 de janeiro de 2002: Campeonato Mundial de Xadrez de 2002. Vencedor: Ruslan Ponomariov (Ucrânia).\nhttps://holosportranking.com/pt/jour/2027-01-23/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-23/cejour/",
+    "bsky": "Accadde oggi, 23 gennaio 2002: Campionato del mondo di scacchi FIDE 2002. Vincitore: Ruslan Ponomarёv (Ucraina).\nhttps://holosportranking.com/it/jour/2027-01-23/cejour/"
+   }
+  }
+ },
+ {
+  "d": "2027-01-24",
+  "defi": {
+   "type": "q_leader",
+   "opts": [
+    {
+     "fr": "Suède",
+     "en": "Sweden",
+     "n": "Suède",
+     "es": "Suecia",
+     "de": "Schweden",
+     "pt": "Suécia",
+     "it": "Svezia"
+    },
+    {
+     "fr": "Norvège",
+     "en": "Norway",
+     "n": "Norvège",
+     "es": "Noruega",
+     "de": "Norwegen",
+     "pt": "Noruega",
+     "it": "Norvegia"
+    },
+    {
+     "fr": "Danemark",
+     "en": "Denmark",
+     "n": "Danemark",
+     "es": "Dinamarca",
+     "de": "Dänemark",
+     "pt": "Dinamarca",
+     "it": "Danimarca"
+    },
+    {
+     "fr": "Brésil",
+     "en": "Brazil",
+     "n": "Brésil",
+     "es": "Brasil",
+     "de": "Brasilien",
+     "pt": "Brasil",
+     "it": "Brasile"
+    }
+   ],
+   "ok": 2,
+   "fr": {
+    "q": "Quelle nation est 1re mondiale en handball dans le classement HSR ?",
+    "x": "Classement HSR en handball : 1re Danemark (180,0 points sur 1000), 2e Norvège (145,0), 3e France (135,0)."
+   },
+   "en": {
+    "q": "Which nation is world number one in handball in the HSR ranking?",
+    "x": "HSR handball ranking: 1st Denmark (180.0 points out of 1,000), 2nd Norway (145.0), 3rd France (135.0)."
+   },
+   "lien": "#sport/handball",
+   "edition": "décembre 2026",
+   "k": "nation",
+   "es": {
+    "q": "¿Qué nación es la n.º 1 mundial en balonmano en la clasificación HSR?",
+    "x": "Clasificación HSR de balonmano: 1.ª Dinamarca (180,0 puntos sobre 1000), 2.ª Noruega (145,0), 3.ª Francia (135,0)."
+   },
+   "de": {
+    "q": "Handball: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?",
+    "x": "HSR-Rangliste Handball: 1. Dänemark (180,0 Punkte von 1000), 2. Norwegen (145,0), 3. Frankreich (135,0)."
+   },
+   "pt": {
+    "q": "Qual nação é a n.º 1 mundial em handebol na classificação HSR?",
+    "x": "Classificação HSR de handebol: 1.ª Dinamarca (180,0 pontos em 1000), 2.ª Noruega (145,0), 3.ª França (135,0)."
+   },
+   "it": {
+    "q": "Pallamano: quale nazione è n. 1 al mondo nella classifica HSR?",
+    "x": "Classifica HSR – pallamano: 1ª Danimarca (180,0 punti su 1000), 2ª Norvegia (145,0), 3ª Francia (135,0)."
+   }
+  },
+  "cejour": {
+   "q": "Q60526712",
+   "wq": "Q468045",
+   "annee": 2020,
+   "n": "Chine",
+   "iso": "cn",
+   "fr": {
+    "t": "Championnat du monde féminin d'échecs 2020",
+    "w": "Ju Wenjun (Chine)",
+    "date": "24 janvier 2020",
+    "x": "Classement HSR actuel en échecs : Chine, 1re (287,5 points sur 1000).",
+    "sport": "Échecs"
+   },
+   "en": {
+    "t": "Women's World Chess Championship 2020",
+    "w": "Ju Wenjun (China)",
+    "date": "24 January 2020",
+    "x": "Current HSR chess ranking: China, 1st (287.5 points out of 1,000).",
+    "sport": "Chess"
+   },
+   "lien": "#sport/echecs",
+   "src": "https://www.wikidata.org/wiki/Q60526712",
+   "es": {
+    "t": "Campeonato Mundial Femenino de Ajedrez 2020",
+    "w": "Ju Wenjun (China)",
+    "date": "24 de enero de 2020",
+    "x": "Clasificación HSR actual de ajedrez: China, 1.ª (287,5 puntos sobre 1000).",
+    "sport": "Ajedrez"
+   },
+   "de": {
+    "t": "Schachweltmeisterschaft der Frauen 2020",
+    "w": "Ju Wenjun (China)",
+    "date": "24. Januar 2020",
+    "x": "Aktuelle HSR-Rangliste Schach: China, 1. (287,5 Punkte von 1000).",
+    "sport": "Schach"
+   },
+   "pt": {
+    "t": "Campeonato Mundial Feminino de Xadrez de 2020",
+    "w": "Ju Wenjun (China)",
+    "date": "24 de janeiro de 2020",
+    "x": "Classificação HSR atual de xadrez: China, 1.ª (287,5 pontos em 1000).",
+    "sport": "Xadrez"
+   },
+   "it": {
+    "t": "Campionato del mondo femminile di scacchi 2020",
+    "w": "Ju Wenjun (Cina)",
+    "date": "24 gennaio 2020",
+    "x": "Classifica HSR attuale – scacchi: Cina, 1ª (287,5 punti su 1000).",
+    "sport": "Scacchi"
+   }
+  },
+  "share": {
+   "defi_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-24/defi/",
+    "bsky": "Le défi du jour HSR : Quelle nation est 1re mondiale en handball dans le classement HSR ?\nA) Suède B) Norvège C) Danemark D) Brésil\nRéponse : https://holosportranking.com/jour/2027-01-24/defi/"
+   },
+   "defi_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-24/defi/",
+    "bsky": "Daily challenge HSR: Which nation is world number one in handball in the HSR ranking?\nA) Sweden B) Norway C) Denmark D) Brazil\nAnswer: https://holosportranking.com/en/jour/2027-01-24/defi/"
+   },
+   "defi_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-24/defi/",
+    "bsky": "El reto del día HSR: ¿Qué nación es la n.º 1 mundial en balonmano en la clasificación HSR?\nA) Suecia B) Noruega C) Dinamarca D) Brasil\nRespuesta: https://holosportranking.com/es/jour/2027-01-24/defi/"
+   },
+   "defi_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-24/defi/",
+    "bsky": "Die Frage des Tages HSR: Handball: Welche Nation ist in der HSR-Rangliste die Nr. 1 der Welt?\nA) Schweden B) Norwegen C) Dänemark D) Brasilien\nAntwort: https://holosportranking.com/de/jour/2027-01-24/defi/"
+   },
+   "defi_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-24/defi/",
+    "bsky": "O desafio do dia HSR: Qual nação é a n.º 1 mundial em handebol na classificação HSR?\nA) Suécia B) Noruega C) Dinamarca D) Brasil\nResposta: https://holosportranking.com/pt/jour/2027-01-24/defi/"
+   },
+   "defi_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-24/defi/",
+    "bsky": "La sfida del giorno HSR: Pallamano: quale nazione è n. 1 al mondo nella classifica HSR?\nA) Svezia B) Norvegia C) Danimarca D) Brasile\nRisposta: https://holosportranking.com/it/jour/2027-01-24/defi/"
+   },
+   "cejour_fr": {
+    "u": "https://holosportranking.com/jour/2027-01-24/cejour/",
+    "bsky": "Ce jour-là, le 24 janvier 2020 : Championnat du monde féminin d'échecs 2020. Vainqueur : Ju Wenjun (Chine).\nhttps://holosportranking.com/jour/2027-01-24/cejour/"
+   },
+   "cejour_en": {
+    "u": "https://holosportranking.com/en/jour/2027-01-24/cejour/",
+    "bsky": "On this day, 24 January 2020: Women's World Chess Championship 2020. Winner: Ju Wenjun (China).\nhttps://holosportranking.com/en/jour/2027-01-24/cejour/"
+   },
+   "cejour_es": {
+    "u": "https://holosportranking.com/es/jour/2027-01-24/cejour/",
+    "bsky": "Un día como hoy, el 24 de enero de 2020: Campeonato Mundial Femenino de Ajedrez 2020. Ganador: Ju Wenjun (China).\nhttps://holosportranking.com/es/jour/2027-01-24/cejour/"
+   },
+   "cejour_de": {
+    "u": "https://holosportranking.com/de/jour/2027-01-24/cejour/",
+    "bsky": "An diesem Tag, 24. Januar 2020: Schachweltmeisterschaft der Frauen 2020. Sieger: Ju Wenjun (China).\nhttps://holosportranking.com/de/jour/2027-01-24/cejour/"
+   },
+   "cejour_pt": {
+    "u": "https://holosportranking.com/pt/jour/2027-01-24/cejour/",
+    "bsky": "Neste dia, 24 de janeiro de 2020: Campeonato Mundial Feminino de Xadrez de 2020. Vencedor: Ju Wenjun (China).\nhttps://holosportranking.com/pt/jour/2027-01-24/cejour/"
+   },
+   "cejour_it": {
+    "u": "https://holosportranking.com/it/jour/2027-01-24/cejour/",
+    "bsky": "Accadde oggi, 24 gennaio 2020: Campionato del mondo femminile di scacchi 2020. Vincitore: Ju Wenjun (Cina).\nhttps://holosportranking.com/it/jour/2027-01-24/cejour/"
    }
   }
  }
